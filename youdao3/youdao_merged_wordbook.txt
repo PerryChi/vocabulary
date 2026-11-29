@@ -1,0 +1,1118 @@
+No.   Word             IPA                      POS    Meaning / Translation
+1     canal            /kəˈnæl/                 n.     运河，灌溉渠，水道；（体内的）管，道；【名】 （Canal）（英、法、西、意、葡）卡纳尔，（土）贾纳尔（人名）
+2     canal            /kəˈnæl/                 v.     在……开凿运河
+3     scratch          /skrætʃ/                 v.     （用指甲）挠，轻抓；（用指甲或利器）抓破，划破；划出，刮出（痕迹）；（用爪子）抓，刨；（鸟、哺乳动物，尤指鸡）用嘴（或爪子）扒地找食物；寻觅（难找的人或物）（scratch for）；艰难生活（scratch along）；勾掉，划去（写下的字）；<非正式> 仓促写下；（用尖利物）刮擦出声音；<非正式> 取消，撤销（想法或计划）；<非正式>（使）退出比赛；（用刮擦技法）播放唱片
+4     scratch          /skrætʃ/                 n.     （某人皮肤上的）划痕，划伤；刮痕，划痕；抓，挠；刮擦声；唱片的嚓嚓声（指唱片纹道与唱针的摩擦噪声）；刮擦（多用于快板乐中，用手制止唱片转动，使其来回移动发出有节奏的嚓嚓声的技巧）；（高尔夫）零让步（表明选手不弱，能在场上达到规定击球的次数）；<非正式> 钱
+5     scratch          /skrætʃ/                 adj.   （球队或一群人等）仓促拼凑的，匆匆组成的；（高尔夫球员）无让杆的，无让步优待的；碰巧的；打草稿用的
+6     inhabitant       /ɪnˈhæbɪtənt/            n.     （某地的）居民，栖息动物
+7     courage          /ˈkʌridʒ/                n.     勇气，胆量；【名】 （Courage）（英）卡里奇，（法）库拉热（人名）
+8     magician         /məˈdʒiʃən/              n.     魔术师，变戏法的人；巫师，术士；奇才，能手
+9     foundry          /ˈfaundri/               n.     铸造，铸造类；[机] 铸造厂
+10    semiconductor    /ˌsemikənˈdʌktə/         n.     半导体；半导体装置
+11    hierarchy        /ˈhaiərɑːki/             n.     等级制度；统治集团；等级体系
+12    hypothetical     /ˌhaipəuˈθetikəl/        adj.   （基于）假设的，假定的
+13    hypothetical     /ˌhaipəuˈθetikəl/        n.     假设命题，假设陈述
+14    hypothetically   /ˌhaɪpəˈθetɪklɪ/         adv.   假设地；假想地
+15    vaccine          /ˈvæksiːn/               n.     疫苗；（计算机）杀毒软件
+16    vaccine          /ˈvæksiːn/               adj.   疫苗的，菌苗的
+17    obfuscate        /ɒbˈfʌskeit/             vt.    使模糊；使迷乱；弄暗
+18    jailbreak        /ˈdʒeilbreik/            n.     越狱
+19    approximate      /əˈprɒksɪmət/            adj.   大概的，近似的
+20    approximate      /əˈprɒksɪmeɪt/           v.     类似，接近；模仿，模拟；粗略估计
+21    patent           /ˈpeɪtənt/               n.     专利（权），专利证书；专利发明
+22    patent           /ˈpeɪtənt/               adj.   受专利保护的，专利的；专利生产的，专利经销的；显而易见的，赤裸裸的；（寄生虫感染）明显的，显著的；（脉管、导管或孔）开放的，不闭合的
+23    patent           /ˈpeɪtənt/               v.     获得……的专利权；授予专利
+24    arabic           /ˈærəbik/                adj.   阿拉伯的；阿拉伯人的
+25    arabic           /ˈærəbik/                n.     阿拉伯语
+26    breed            /briːd/                  v.     交配繁殖；饲养，培育；养育，培养；引起，酿成；（通过核反应）增殖可裂变物质
+27    breed            /briːd/                  n.     品种；（人的）类型，种类；【名】 （Breed）（美）布里德（人名）
+28    troubleshooting  /ˈtrʌbl.ʃuːtiŋ/          n.     解决纷争；发现并修理故障
+29    troubleshooting  /ˈtrʌbl.ʃuːtiŋ/          v.     检修（troubleshoot 的 ing 形式）；当调解人
+30    inquiry          /inˈkwaiəri/             n.     调查；质询；探究
+31    edible           /ˈedibl/                 adj.   可食用的
+32    edible           /ˈedibl/                 n.     食物
+33    concise          /kənˈsais/               adj.   简明的，简洁的
+34    extract          /ˈekstrækt/              n.     选段，引文；提取物，汁
+35    extract          /ɪkˈstrækt/              v.     提取，提炼；取出，拔出；摘录；索取，设法得到；开（方），求（根）
+36    extract          /ikˈstrækt/              vt.    提取；取出；摘录；榨取
+37    shannon          /ˈʃænən/                 n.     香农
+38    hallucination    /hə.luːsiˈneiʃən/        n.     幻觉，幻想；错觉
+39    delusion         /diˈluːʒən/              n.     错觉；妄想
+40    tensor           /ˈtensə/                 n.     [数] 张量；[解剖] 张肌
+41    perplexity       /pəˈpleksiti/            n.     困惑，茫然；令人困惑的情形，令人费解的事物
+42    stagflation      /stægˈfleiʃən/           n.     [经] 滞胀，不景气状况下之物价上涨
+43    stagnation       /stægˈneiʃən/            n.     （一国经济的）不景气，停滞；（水）不流动
+44    entropy          /ˈentrəpi/               n.     [热] 熵（热力学函数）
+45    spam             /spæm/                   n.     垃圾电邮；（斯帕姆）午餐肉（Spam）；（Spam）（俄、美）史琶姆（人名）
+46    spam             /spæm/                   v.     向……群发垃圾邮件
+47    occasional       /əˈkeiʒənl/              adj.   偶尔的，不经常的；（家具）特定场合才使用的； （文章、演讲或宗教仪式等）在特殊场合所作的，为特殊场合所准备的；非定时的，临时的
+48    latency          /ˈleitnsi/               n.     潜伏；潜在因素
+49    claude           /klɔːd/                  n.     克劳德（男子名）；由美国科技公司 Anthropic 开发的大语言模型
+50    relevant         /ˈrelivənt/              adj.   有关的，切题的；正确的，适宜的；有价值的，有意义的
+51    jungle           /ˈdʒʌŋgl/                n.     （热带）丛林；弱肉强食的地方；杂草丛生的地方；杂乱无章的一堆；丛林音乐（一种快速舞蹈音乐）
+52    deflation        /diˈfleiʃən/             n.     通货紧缩；放气
+53    inflation        /inˈfleiʃən/             n.     通货膨胀，通胀率；充气，膨胀，增大；（宇宙论某些理论）暴涨；夸张，自命不凡
+54    spiral           /ˈspairəl/               n.     螺旋形，螺旋形之物；持续加剧的上升（或下降、恶化）；旋球
+55    spiral           /ˈspairəl/               v.     螺旋式上升（或下降），盘旋上升（或下降）；持续下降，持续恶化；急剧上升
+56    spiral           /ˈspairəl/               adj.   螺旋形的；（医）扭折（骨折的一种）；spiral-bound的简称
+57    vetter           /ˈvetə(r)/               n.     审查者；检查者；（Vetter）人名；（英、法、瑞典、匈、捷）维特尔；（德）费特尔
+58    fuchsia          /fjuːʃə/                 n.     紫红色；[植]倒挂金钟属
+59    reasonable       /ˈriːznəbl/              adj.   有道理的，合情理的；（人）通情达理的，讲道理的；适度的，合适的；（价格）公道的；还算好的，尚可的；相当大的，（数量）不少的
+60    malicious        /məˈliʃəs/               adj.   恶意的，恶毒的，怀恨的
+61    slut             /slʌt/                   n.     荡妇；懒妇；母狗
+62    majesty          /ˈmædʒəsti/              n.     雄伟，壮丽，威严；陛下（对国王或女王的称呼）；君权，王权
+63    engaging         /inˈgeidʒiŋ/             adj.   迷人的，吸引人的
+64    engaging         /inˈgeidʒiŋ/             v.     雇用，聘请；参加，从事；吸引，引起；与……交战，开战（engage 的现在分词）
+65    ounce            /auns/                   n.     盎司（重量单位，1盎司约等于28克）；一点点，少量；雪豹
+66    reciprocate      /rɪˈsɪprəkeɪt/           v.     报答，回报；（感情上）回应，对应；（机件）往复运动
+67    simply           /ˈsɪmpli/                adv.   仅仅，只，不过；简直，的确； 简单地，简明地；朴素地，简朴地
+68    lucid            /ˈluːsid/                adj.   明晰的，易懂的；头脑清楚的，思路清晰的；（心理）（梦）神志清醒的；<文>光辉的，明亮的；透明的
+69    Intrinsic        /inˈtrinsik/             adj.   内在的，固有的
+70    retail           /ˈriːteil/               n.     零售；【名】 （Retail）（印）勒塔伊（人名）
+71    retail           /ˈriːteil/               v.     零售；以……价格销售；详说，述说（尤指别人的事情）
+72    retail           /ˈriːteil/               adv.   以零售方式
+73    retail           /ˈriːteil/               adj.   零售的
+74    rear             /riə/                    n.     （尤指建筑物或车辆等的）后部，背部（the rear）；（队列的）后方，后尾部队（或舰队）；<非正式>臀部，屁股（=rear end）
+75    rear             /riə/                    adj.   后方的，背部的
+76    rear             /riə/                    v.     养育，饲养；栽种，培植；（动物）用后腿直立；（建筑、山等）高耸；（人）发火，暴跳（rear up）
+77    rear             /riə/                    adv.   向后，在后面
+78    amplify          /ˈæmplifai/              v.     放大，扩大（声音）；增强，加强；详述，进一步阐明；扩增（基因，DNA序列）
+79    trae             /treɪ/                   abbr.  土耳其能源经济学会；经导管肾动脉栓塞术（Transcatheter Renal Artery Embolization）
+80    trae             /treɪ/                   n.     （Trae）特雷（人名）
+81    explicit         /ikˈsplisit/             adj.   清楚明白的，明确的，详述的；直截了当的，坦率的；赤裸裸表现性爱（或暴力）的，露骨的
+82    explicit         /ikˈsplisit/             n.     （手稿、早期印刷品或礼拜仪式上唱诗的）结束语
+83    variant          /ˈvɛəəriənt/             n.     变种，变形；（单词拼写或读音的）变异，变体
+84    variant          /ˈvɛəəriənt/             adj.   不同的，变体的，变种的
+85    consent          /kənˈsent/               n.     许可，允许；同意，赞同；正式批准文件，批文；【名】 （Consent）（美、法、荷）孔桑（人名）
+86    consent          /kənˈsent/               v.     赞同，准许，同意
+87    consent          /kənˈsent/               vi.    同意；赞成；答应
+88    formulae         /ˈfɒːmjuliː/             n.     公式（formula 的复数）
+89    cask             /kæsk/; /kɑːsk/          n.     木桶，桶
+90    cask             /kæsk/; /kɑːsk/          vt.    装入桶内
+91    terminology      /ˌtəːmiˈnɒlədʒi/         n.     （某学科的）术语；有特别含义的用语，专门用语；术语学
+92    deprecated       /ˈdeprikeitid/           vt.    强烈反对，抨击；对……表示不赞成；贬低（deprecate 的过去式和过去分词）
+93    deprecated       /ˈdeprikeitid/           v.     不赞成；弃用；不宜用（deprecate的过去式及过去分词形式）
+94    humidity         /hjuːˈmɪdəti/            n.     潮湿，湿气；湿度
+95    precipitation    /prɪˌsɪpɪˈteɪʃ(ə)n/      n.     降水（如雨，雪，冰雹）；沉淀，淀析；仓促，鲁莽，轻率；坠落
+96    articulate       /ɑːˈtɪkjuleɪt/           v.     明确表达，清楚说明；口齿清楚地说，清晰地发音；用关节连接，连结
+97    articulate       /ɑːˈtɪkjələt/            adj.   善于表达的；口齿清楚的，发音清晰的；有关节的
+98    tacos            /ˈtækəʊz/                n.     炸玉米饼（taco 的复数）
+99    slaughter        /ˈslɒːtə/                n.     （对动物的）屠宰；（对人的）屠杀；<非正式>彻底击败，一边倒的比赛；【名】 （Slaughter）（美）斯劳特（人名）
+100   slaughter        /ˈslɒːtə/                v.     宰杀（动物）；屠杀，杀戮；<非正式>（在体育比赛中）使惨败；<非正式>严厉批评
+101   fantasy          /ˈfæntəsi/               n.     幻想，想象；想象产物，幻想作品；虚拟比赛（游戏）；幻想曲，集成曲；期望
+102   fantasy          /ˈfæntəsi/               v.     想象，幻想
+103   Gangster         /ˈgæŋstə/                n.     歹徒，匪徒
+104   issuance         /ˈiʃjuəns/               n.     发布，发行
+105   collapse         /kəˈlæps/                v.     倒塌，塌下；崩溃，瓦解；突然倒下，昏倒；瘫倒；突然贬值，暴跌；萎陷，瘪掉；折叠
+106   collapse         /kəˈlæps/                n.     倒塌，塌陷；突然失败，崩溃；病倒，垮掉；突然贬值，暴跌
+107   collapse         /kəˈlæps/                vi.    倒塌；瓦解；暴跌
+108   collapse         /kəˈlæps/                vt.    使倒塌，使崩溃；使萎陷
+109   mania            /ˈmeiniə/                n.     狂热，热衷；躁狂症；【名】 （Mania）（罗、阿拉伯、西）马尼亚（人名）
+110   snippet          /ˈsnipit/                n.     小片；片断；不知天高地厚的年轻人
+111   snail            /sneil/                  n.     蜗牛；迟钝的人
+112   snail            /sneil/                  v.     缓慢移动
+113   permutation      /ˌpəːmjuˈteiʃən/         n.     [数] 排列；[数] 置换
+114   auxiliary        /ɒːgˈziljəri/            adj.   辅助的；备用的，后备的
+115   auxiliary        /ɒːgˈziljəri/            n.     助手，辅助人员；外国援军士兵，雇佣兵；附属机构；志愿队；辅助舰船；助动词
+116   retrieve         /riˈtriːv/               v.     找回，收回；检索（储存于计算机的信息）；（狗等）衔回（物品、猎物）；挽救，挽回；回忆，追忆；收绕钓鱼线
+117   retrieve         /riˈtriːv/               n.     （尤指中枪猎物的）找回；收绕钓鱼线；<古> 恢复的可能性；检索
+118   bracket          /ˈbrækit/                n.     （固定在墙上的）托架，支架；（收入、年龄等的）等级段，组级；括号；夹叉射击
+119   bracket          /ˈbrækit/                v.     把……置于括弧内，用括弧括；置于……两侧 ；把……归为一类，把……相提并论
+120   consecutive      /kənˈsekjutiv/           adj.   连续的，不间断的
+121   anagram          /ˈænəgræm/               n.     相同字母异序词，易位构词，变位词
+122   arrange          /əˈreindʒ/               v.     安排，筹备；整理，布置，排列；改编；商定
+123   rearrange        /ˌriːəˈreindʒ/           v.     重新整理，重新布置；改变（位置，时间，顺序）
+124   majority         /məˈdʒɒriti/             n.     大多数；<英>多数票；成年的法定年龄；多数党；少校军衔，少校职位
+125   majority         /məˈdʒɒriti/             adj.   多数人的
+126   diameter         /daiˈæmitə/              n.     直径；放大倍数
+127   symmetric        /siˈmetrik/              adj.   对称的
+128   shotting         /ˈʃɔtiŋ/                 n.     金属粒化；细流法制造铁丸
+129   shotting         /ˈʃɔtiŋ/                 v.     射击；发出；发芽（shot 的 ing 形式）
+130   bourne           /buən/                   n.     小溪；目的地；边界；（Bourne）人名；（英）伯恩；（西）博尔内
+131   fallback         /ˈfɒːlbæk/               n.     应急计划，应变计划；减少，削减；储备物，备用物；退路；可依靠之物
+132   fallback         /ˈfɒːlbæk/               adj.   退守的；应变的
+133   attack           /əˈtæk/                  v.     批评，抨击；侵蚀，侵害；全力应对，奋力处理；袭击，攻击；（体育比赛中）进攻
+134   attack           /əˈtæk/                  n.     （疾病的）突然发作；（情感的）一阵突发；（体育运动中的）进攻；袭击，攻击；批评，抨击；进攻队员；（病虫等的）损害，伤害；【名】 （Attack）（瑞典）阿塔克（人名）
+135   plasma           /ˈplæzmə/                n.     血浆；等离子（气）体；原浆，原生质；深绿玉髓；等离子显示屏；等离子电视机
+136   rational         /ˈræʃənl/                adj.   （想法、决定等）合理的，基于理性的；（人）理性的，理智的；富有理性的；（数）有理的，有理数的
+137   rational         /ˈræʃənl/                n.     有理数
+138   seamless         /ˈsiːmlis/               adj.   无缝的；无缝合线的；无伤痕的
+139   intutive         /ɪnˈtjuːɪtɪv/            adj.
+140   intutive         /ɪnˈtjuːɪtɪv/
+141   beacon           /ˈbiːkn/                 n.     灯塔，灯标；（无线电）信标；引路人，指路明灯；（旧时的）烽火；<英>适宜点烽火的山
+142   beacon           /ˈbiːkn/                 v.     照亮，指引；像灯塔般照耀
+143   guild            /gild/                   n.     （由工作、目标或兴趣相同的人组成的）协会；（中世纪的）行会，同业公会；（生态）共位群，功能群；【名】 （Guild）（英）吉尔德（人名）
+144   eligible         /ˈelidʒəbl/              adj.   符合条件的，合格的；（婚姻）合适的，合意的
+145   eligible         /ˈelidʒəbl/              n.     合格者，适任者
+146   withdraw         /wiðˈdrɒː/               v.     提，取（银行账户中的钱款）；停止提供，不再给予； 退出，不参加；（军队）撤离； 脱离（社会），不与人交往；离开；（将某物从某地或位置）抽回，移开；撤回，收回（前言）；（从某物中）拿出；停止提供，召回；退出，返回（至另一个房间）；（因对工作时间、报酬等不满意而）罢工；取消（许可、邀请或提议）；戒毒
+147   withdraw         /wiðˈdrɒː/               vt.    撤退；收回；撤消；（从银行）取钱，提款；退股 vi. 撤退；离开
+148   throughput       /ˈθruːput/               n.     （某一时期内的）生产量，接待人数，吞吐量
+149   sacrifice        /ˈsækrifais/             n.     牺牲，献出；献祭，供奉；祭牲，供品；基督的献身（指耶稣被钉在十字架上）；（天主教作为献祭圣体和圣血，或新教表示感恩的）圣餐礼；（棋）（为战略或战术原因所作出的）弃子，弃卒；（棒球中）牺牲打（sacrifice bunt/fly）；（桥牌）（指在对方叫到进局定约之后的）牺牲性叫牌（sacrifice bid）
+150   sacrifice        /ˈsækrifais/             v.     牺牲，献出；献祭，以……为祭品；（棋）（故意）弃子，弃卒；（棒球）做牺牲打；（棒球）以牺牲打使（跑垒者）进垒；（桥牌）作牺牲性叫牌；亏本出售
+151   notion           /ˈnəuʃən/                n.     概念，想法；缝纫用品；一时的念头，突发的奇想
+152   donut            /ˈdəu,nʌt/               n.     炸面包圈，甜甜圈（同 doughnut）
+153   tactic           /ˈtæktik/                n.     策略，手法；战术，兵法（tactics）
+154   tactic           /ˈtæktik/                adj.   按顺序的，依次排列的
+155   tatic            /ˈtætɪtʃ/                n.     （克罗地亚、塞尔维亚、美、瑞、罗马尼亚、英、奥地利）塔蒂奇（姓氏）
+156   wrist            /rɪst/                   n.     手腕，腕关节；（四足动物前腿的）膝关节，（鸟翅膀的）腕；袖口，腕部；（机器的）曲柄销，肘节销
+157   withholding      /wið'həuldiŋ/             n.     扣缴税款
+158   withholding      /wið'həuldiŋ/             v.     克制；阻挡（withhold 的 ing 形式）
+159   recipient        /riˈsipiənt/             n.     <正式>接受者，领受者；接收器，容器
+160   recipient        /riˈsipiənt/             adj.   接受的，容纳的
+161   refund           /ˈriːfʌnd/               n.     退款，偿还金额
+162   refund           /rɪˈfʌnd/                v.     退还（钱款）；退款给，还钱给（某人）
+163   era              /ˈiərə/                  n.     时代，年代，纪元；【名】 （Era）（意、芬、印）埃拉（人名）
+164   welcoming        /ˈwelkəmɪŋ/              adj.   欢迎的，热情款待的；舒适的；迎接（某人）的
+165   welcoming        /ˈwelkəmɪŋ/              v.     欢迎（welcome 的现在分词）
+166   offensive        /əˈfensiv/               adj.   无礼的，冒犯的；令人不快（讨厌）的；攻击的，进攻性的； <美>（体育比赛中）进攻的，攻势的
+167   offensive        /əˈfensiv/               n.     （军事）进攻，攻势； （引人注意的）系列行动，攻势
+168   spamming         /ˈspæmɪŋ/                n.     垃圾邮件；兜售信息
+169   spamming         /ˈspæmɪŋ/                v.     向……发垃圾邮件（spam 的 ing 形式）
+170   refrain          /rɪˈfreɪn/               v.     克制，避免
+171   refrain          /rɪˈfreɪn/               n.     （诗歌的）叠句，（歌曲的）副歌；叠歌部分的音乐伴奏；经常重复的评价（或抱怨）
+172   rollup           /ˈrəʊlʌp/                n.     归纳；卷曲；袅袅上升
+173   trilemma         /traiˈlemə/              n.     三难选择的窘境；三难困境；三难推理
+174   consensus        /kənˈsensəs/             n.     一致看法，共识
+175   radical          /ˈrædikl/                adj.   根本的，彻底的；激进的，极端的；全新的，不同凡响的；（增减）急剧的，大幅度的；（人，物）原本的，与生俱来的；<美，非正式>顶呱呱的；（外科，医疗）根治的；反传统的，革新的；<英，史>（19世纪）自由党激进派的；（数）根式的，根号的；词根的；（植）根生的
+176   radical          /ˈrædikl/                n.     激进分子； 游离基，自由基；词根；（汉字）偏旁，部首；（数）根式；根号
+177   allocated        /ˈæləkeɪtɪd/             adj.   分配的，指派的
+178   allocated        /ˈæləkeɪtɪd/             v.     分派（allocate 的过去分词）
+179   allocated        /ˈæləkeɪtɪd/             n.     分配值
+180   claim            /kleim/                  v.     声称，断言；索取，索要（钱）；要求（拥有），认领；使丧生，致命；赢得，获得；值得，需要（花时间或精力）
+181   claim            /kleim/                  n.     声称，断言；索要，索赔；权利，所有权；要求得到的土地使用权；专利新特征申明
+182   eligibility      /ˌelidʒəˈbiliti/         n.     资格，合格
+183   portfolio        /pɒːtˈfəuliəu/           n.     公文包，画夹；（成册展示的）作品集，照片集；（个人或机构的）投资组合；（部长或大臣的）职责，职务；（公司或机构提供的）系列产品，成套物品
+184   portfolio        /pɒːtˈfəuliəu/           adj.   （职业类型）短期合同制的，兼职的
+185   chromosome       /ˈkrəuməsəum/            n.     染色体
+186   addiction        /əˈdikʃən/               n.     瘾；入迷，嗜好
+187   claimable        /ˈkleiməbl/              adj.   可要求的
+188   parity           /ˈpærəti/                n.     （尤指薪金或地位）平等，相同；（两个不同国家的货币单位的）平价，等价；（数字）奇偶性；（物理）宇称；（物理）宇称性；（计算机）奇偶校验；（医）经产（状况）；已产子女数
+189   nitro            /ˈnaitrəu/               n.     硝基
+190   payable          /ˈpeiəbl/                adj.   应付的；到期的；可付的；可获利的
+191   payable          /ˈpeiəbl/                n.     应付款
+192   bachelor         /ˈbætʃələ/               n.     未婚男子，单身汉；学士；尚未交配的雄鸟；【名】 （Bachelor）（英）巴彻勒（人名）
+193   critical         /ˈkritikəl/              adj.   批判的，爱挑剔的；极其重要的，关键的；严重的，危急的；病重的，重伤的；评论性的，评论家的；临界的
+194   genesis          /ˈdʒenisis/              n.     发生；起源；（Genesis）（英）吉妮西丝（人名）
+195   terser           /tɜːsə/                  adj.   （说话、文笔等）精练的；简洁的；扼要的（terse 的比较级）
+196   prisma           /ˈprɪzmə/                n.     棱镜；（Prisma）人名；（西）普里斯马
+197   astonish         /əˈstɒniʃ/               v.     使吃惊，使惊讶
+198   spawn            /spɒːn/                  v.     （鱼、青蛙、软体动物、甲壳类等）产卵；引发，促生；大量生产；<贬>（人）生（孩子，多指不想要的孩子）；用菌种体栽培
+199   spawn            /spɒːn/                  n.     （鱼、青蛙、软体动物、甲壳类等的）卵；产卵；<贬>（指人或地方所孕育的）产物，孽种；菌种体
+200   canary           /kəˈnɛəəri/              n.     金丝雀；淡黄色，鲜黄色；加纳利甜酒；（Canary）（美、印、英）卡纳里
+201   Kusama           /kuːˈsɑːmə/              n.     草间（日本艺术家草间弥生 Yayoi Kusama）
+202   accounting       /əˈkauntiŋ/              n.     会计，会计学；会计工作，会计职业（=accountancy）；账单
+203   accounting       /əˈkauntiŋ/              v.     解释，说明；占（一定数量或比例）（account 的现在分词形式）
+204   resident         /ˈrezidənt/              n.     居民，住户；（旅馆的）住宿者；<美>住院医生；<美> 寄宿制学校学生；<史>（英国政府派驻半独立国家的） 特派代表；驻外特工；留鸟，无迁徙习性的蝴蝶（或其他动物）
+205   resident         /ˈrezidənt/              adj.   （在某地）居住的，居留的；常驻的；属于（某个群体）的；（鸟、蝴蝶等）非迁徙性的；（计算机程序、文件等在存储器中）驻留的
+206   zombie           /ˈzɔmbi/                 n.     僵尸，还魂尸；无生气的人，麻木迟钝的人；（为黑客所控用来发送垃圾邮件等非法活动的）肉机；还魂神力鸡尾酒；蛇神
+207   minors           /ˈmaɪnəz/                n.     未成年人（minor 的复数）
+208   layoff           /ˈleiɒf/                 n.     解雇，下岗；休养，停工期
+209   ellipsis         /iˈlipsis/               n.     （词在句子中的）省略；省略号
+210   punch            /pʌntʃ/                  n.     一拳，一击；<非正式>（出拳打击时所需要的）力量；感染力，活力；打孔器，穿孔机；孔洞；压印器，冲压机；潘趣酒（由果汁和酒制成的甜味饮品）；庞奇（奇形怪状、钩鼻、驼背的小丑，木偶戏《庞奇和朱迪》中的男主角）（Punch）；（矮壮的）萨福克驮马（Suffolk punch） ；（矮壮的）萨福克驮马（Suffolk punch）；【名】 （Punch）（马来）蓬芝，（英）庞奇（人名）
+211   punch            /pʌntʃ/                  v.     用拳猛击（某人或某物）；按（按钮或键）；（用工具或机器）打孔，扎眼；<美>（用刺棒）赶（牲口） ；<美>（用刺棒）赶（牲口）
+212   attendance       /əˈtendəns/              n.     出席人数；出席，出勤；考勤情况；提供帮助（in attendance）
+213   attendant        /əˈtendənt/              n.     服务人员；侍从，随从；护理者；随员，助手
+214   attendant        /əˈtendənt/              adj.   伴随的，随之产生的；伺候的；陪伴的；到场的
+215   certificate      /səˈtifikeit/            n.     证明，证书；文凭，成绩合格证书；电影放映许可证
+216   certificate      /səˈtifikeit/            v.     发证书给……，用证书证明
+217   bucket           /ˈbʌkit/                 n.     桶；一桶之量；（机器的）挖斗，铲斗；大量；投篮得分；存储桶；【名】 （Bucket）（德）布克特（人名）
+218   bucket           /ˈbʌkit/                 v.     <非正式>快速颠簸着行驶
+219   hexo             /ˈhɛksoʊ/                n.
+220   hexo             /ˈhɛksoʊ/
+221   cellar           /ˈselə/                  n.     地下室，地窖；窖藏酒；【名】 （Cellar）（捷）采拉尔（人名）
+222   cellar           /ˈselə/                  v.     将（酒）存于地窖
+223   significant      /sigˈnifikənt/           adj.   显著的，相当数量的；重要的，意义重大的； 别有含义的，意味深长的
+224   significant      /sigˈnifikənt/           n.     <古>象征，有意义的事物
+225   registry         /ˈredʒistri/             n.     注册；登记处；挂号处；船舶的国籍
+226   halving          /ˈhɑːviŋ/                n.     二等分；[数]对分
+227   halving          /ˈhɑːviŋ/                v.     二等分；把……减半（halve 的 ing 形式）
+228   urge             /əːdʒ/                   v.     敦促，催促，力劝；竭力主张，强烈要求；驱赶，鞭策；鼓励，激励（~ sb. on）
+229   urge             /əːdʒ/                   n.     强烈的欲望，冲动；推动力
+230   cyan             /ˈsaiæn/                 n.     蓝绿色，青色（用于印刷）
+231   cyan             /ˈsaiæn/                 adj.   青色的
+232   shell            /ʃel/                    n.     （蛋、坚果、某些种子和某些动物的）壳；（甲虫的）鞘翅；（尤指建筑物等遭破坏后剩下的）框架，骨架；壳状物；（人的）表面性格，表面感情；空躯壳；（物理）壳层；炮弹；<美>子弹，弹药筒；轻型赛艇；内棺，粗制棺材；（剑的）护手；（计算机）SHELL PROGRAM 的简称
+233   shell            /ʃel/                    v.     剥……壳；炮轰；（从对方投手）大量得分
+234   orchid           /ˈɒːkid/                 n.     兰科植物，兰花；淡紫色
+235   cicada           /siˈkɑːdə/               n.     蝉
+236   inquirer         /inˈkwaiərə/             n.     调查者；询问者
+237   dig              /dig/                    v.     搜寻，寻找；<非正式，旧>喜欢；挖，掘
+238   dig              /dig/                    n.     挖苦，嘲讽；（用手指或肘部）轻碰，轻戳；考古发掘；【名】 （Dig）（罗）迪格（人名）
+239   ultimate         /ˈʌltimit/               adj.   最终的，最后的；最根本的，最基础的；极限的，终极的；首要的，决定性的；（太空或时空中）最遥远的；（物理）极限的
+240   ultimate         /ˈʌltimit/               n.     最好的事物，最终的事物；最终（或最根本）的事实（或原则）；<美>极限飞盘（Ultimate Frisbee 的简称）
+241   ultimate         /ˈʌltimit/               v.     结束
+242   tern             /təːn/                   n.     燕鸥；三个一组；（Tern）人名；（瑞典、德）特恩
+243   tern             /təːn/                   adj.   三个一套的
+244   scaffold         /ˈskæfəld/               n.     脚手架；鹰架；绞刑台
+245   scaffold         /ˈskæfəld/               vt.    给……搭脚手架；用支架支撑
+246   compliant        /kəmˈplaiənt/            adj.   服从的，顺从的；（与规定或标准）符合的，一致的；（物理，医）有可塑性的，柔量的
+247   assembly         /əˈsembli/               n.     议会，代表大会；集会，集会者；装配，组装；（计算机）汇编
+248   parcel           /ˈpɑːsl/                 n.     <英>包裹，邮包；一批，一群；一块土地（尤指地产的一部分）；<英>有馅料的食品（通常指油酥点心）;；【名】 （Parcel）（英）帕斯尔（人名）;
+249   parcel           /ˈpɑːsl/                 v.     <英>把……包起来（parcel sth. up）；分配（parcel sth. out）；（航海）用涂油帆布条缠包（绳索）;
+250   legacy           /ˈlegəsi/                n.     遗产，遗赠物；遗留问题，后遗症
+251   legacy           /ˈlegəsi/                adj.   （软件或硬件）已过时但因使用范围广而难以替代的
+252   startup          /ˈstɑːtʌp/               n.     新兴公司；（动作、过程的）开始，启动
+253   startup          /ˈstɑːtʌp/               adj.   （费用）创办所需的，起始阶段的；（公司）新成立的，刚创办的
+254   identify         /aiˈdentifai/            v.     认出，识别；查明，确认；发现；证明（身份），表明；认同，理解；认为……和……一致；和（某人）打成一片
+255   consort          /ˈkɒnsɔːt/               n.     （统治者的）配偶；一组（古乐器或乐师）；随航船只；伙伴；（Consort）（美、英、法）孔索尔特（人名）
+256   consort          /kənˈsɔːt/               v.     厮混，（别人反对的）结交；陪伴；符合
+257   donate           /ˈdəuneit/               v.     捐赠，赠送；献（血），捐献（器官）
+258   rialto           /riˈæltəu/               n.     市场交易所
+259   prism            /ˈprizm/                 n.     棱镜；[晶体][数] 棱柱
+260   fairy            /ˈfɛəəri/                n.     仙子，小精灵；兔子（对男同性恋者的蔑称）；仙蜂鸟
+261   fairy            /ˈfɛəəri/                adj.   仙女的
+262   migration        /maiˈgreiʃən/            n.     移民，迁徙；（计算机系统的）改变，（程序或硬件的）迁移，转移
+263   drizzle          /ˈdrizl/                 v.     下毛毛雨，下蒙蒙细雨； （毛毛雨似的）洒落；（毛毛雨似的）洒落
+264   drizzle          /ˈdrizl/                 n.     毛毛细雨，蒙蒙细雨；（烹）（浇在食品上的）液态调料细流
+265   injected         /inˈdʒektid/             adj.   充血的；注入的
+266   kovan            /ˈkoʊvən/                n.
+267   kovan            /ˈkoʊvən/
+268   pragma           /ˈpræɡmə/                n.     编译指示；杂注
+269   suffix           /ˈsʌfiks/                n.     （单词的）后缀，词尾；（注于代码末尾的）尾标；（数）下标字母（或数字，符号）
+270   suffix           /ˈsʌfiks/                v.     附加（尤指作为后缀）
+271   typography       /taiˈpɒgrəfi/            n.     排印；[印刷] 活版印刷术；印刷格式
+272   draft            /dræft/; /drɑːft/        n.     草稿，草案；汇票；<美>通风气流，穿堂风（=draught）；征兵；<美>（职业球队的）选拔队员制
+273   draft            /dræft/; /drɑːft/        v.     起草，草拟；选派，派遣；<美>征召，征召……入伍；<美>挑选，选拔（运动员）；作草图，绘样
+274   draft            /dræft/; /drɑːft/        adj.   （动物）驮重物的，负重的；（啤酒）散装的；草拟的
+275   obituary         /əˈbitjuəri/             n.     （报纸上的）讣告，讣文
+276   obituary         /əˈbitjuəri/             adj.   讣告的
+277   daemon           /ˈdiːmən/                n.     守护进程；后台程序
+278   confluence       /ˈkɒnfluəns/             n.     （河流的）汇流点；（人或物的）聚集，合并
+279   stage            /steidʒ/                 n.     阶段，时期；旅程（或赛跑中）的一段；舞台；戏剧，戏剧表演；（尤指政治）舞台，活动领域；（火箭的）级；层，楼层，塔层；演员职业；<非正式>马车；（显微镜的）镜台；（电子）（电路的）级；（地质）（年代地质学用语）与某时代对应的一段地层，层；【名】 （Stage）（英）斯特奇（人名）
+280   stage            /steidʒ/                 vt.    上演，演出；主办，举行；使发生；成功做成（某事）；（医）把（疾病，病人）诊断（或归类）为疾病的特定期
+281   certain          /ˈsəːtən/                adj.   必然的，必定的；确信，无疑；某个，特定的；某位，一位叫……的；一定程度上的，有点儿 pron. 某些，某几个 【名】（Certain）（葡）塞尔塔因，（法）塞尔坦（人名）
+282   Valkyrie         /vælˈkiəri/              n.     （北欧神话中奥丁神的婢女之一）瓦尔基里
+283   recurse          /rɪˈkɜːs/                n.     递归（算法） v. 递归
+284   polynomial       /ˌpɒliˈnəumiəl/          adj.   多项的，多词的；多项式的 n. 多项式；多词拉丁学名；表示任何多项数之和
+285   deterministic    /di.təːmiˈnistik/        adj.   确定性的；命运注定论的
+286   stylus           /ˈstailəs/               n.     铁笔；唱针；尖笔；药笔剂
+287   admit            /ədˈmit/                 vt.    承认；准许进入；可容纳 vi. 承认；容许
+288   finity           /ˈfɪnɪti/                n.     有限（等于finitude）
+289   faucet           /ˈfɒːsit/                n.     旋塞；插口；水龙头；(Faucet)人名；(英)福西特
+290   designated       /ˈdeziɡ.neitid/          adj.   指定的；特指的
+291   planetary        /ˈplænitri/              adj.   行星的
+292   Ethereum         /ɪˈθɪəriəm/              n.     以太坊（ETH）
+293   assets           /ˈæsets/                 n.     资产；宝贵的人材；有益的品质；[经] 财产；有利条件 （一项）财物；资产（asset的名词复数）；（商店、破产者等的）财产；遗产；有价值的人或物
+294   crypto           /ˈkriptəu/               n.     秘密赞同者；秘密党员
+295   Vivian           /ˈviviən/                n.     维维安（女子名）
+296   riot             /ˈraiət/                 n.     暴乱；放纵；蔓延 vi. 骚乱；放荡 vt. 浪费，挥霍 n. (Riot)人名；(法)里奥；(西)里奥特
+297   paradigm         /ˈpærədaim/              n.     范例；词形变化表
+298   creepy           /ˈkriːpi/                adj.   诡异的；令人毛骨悚然的；爬行的
+299   snugly           /ˈsnʌgli/                adv.   舒适地；隐蔽地；贴身地；紧密地
+300   nano             /ˈnænəʊ/                 n.     纳；毫微 n. (Nano)人名；(英)内诺；(意、西、阿尔巴)[计量] 纳诺；(日)梛野(姓)
+301   senate           /ˈsenit/                 n.     参议院，上院；（古罗马的）元老院
+302   eavesdropping    /ˈiːvzdrɒpiŋ/            n.     偷听；窃取 v. 窃听；偷听（eavesdrop的ing形式）
+303   violation        /ˌvaiəˈleiʃən/           n.     违反；妨碍，侵害；违背；强奸
+304   coercion         /kəuˈəːʃən/              n.     强制；强迫；高压政治；威压
+305   caring           /ˈkɛəriŋ/                adj.   关心他人的；乐于助人的；体贴的；护理的；有同情心的 n. （尤指对老人、病人等的）看护工作 v. 关心；关注；重视；在乎，在意；担忧；钟爱，喜爱；想要；照顾，看护；满足要求；努力去做（care 的现在分词）
+306   redeem           /riˈdiːm/                vt.    赎回；挽回；兑换；履行；补偿；恢复
+307   declined         /diˈklaind/              v.     下降；拒绝；衰退（decline的过去分词）
+308   link             /liŋk/                   n.     [计] 链环，环节；联系，关系 vt. 连接，连结；联合，结合 vi. 连接起来；联系在一起；将人或物连接或联系起来 n. (Link)人名；(英、德、塞、捷、匈、瑞典)林克
+309   scheme           /skiːm/                  n.     计划；组合；体制；诡计 vi. 搞阴谋；拟订计划 vt. 计划；策划 n. (Scheme)人名；(瑞典)谢默
+310   deferred         /diˈfːd/                 adj.   延期的
+311   deferred         /diˈfːd/                 v.     推迟（defer的过去式及过去分词形式）
+312   koa              /ˈkəuə/                  n.     寇阿相思树（洋槐的一种）；寇阿相思树木材
+313   triton           /ˈtraitn/                n.     [核] 氚核；法螺
+314   propagation      /ˌprɒpəˈgeiʃən/          n.     传播；繁殖；增殖
+315   infinity         /inˈfiniti/              n.     无穷；无限大；无限距
+316   electron         /iˈlektrɒn/              n.     电子
+317   Passive          /ˈpæsiv/                 adj.   被动的，消极的；被动语态的
+318   Passive          /ˈpæsiv/                 n.     被动语态
+319   sharp            /ʃɑːp/                   adj.   急剧的；锋利的；强烈的；敏捷的；刺耳的
+320   sharp            /ʃɑːp/                   adv.   急剧地；锐利地；突然地
+321   sharp            /ʃɑːp/                   n.     尖头；(Sharp)人名；(英)夏普
+322   sharp            /ʃɑːp/                   vt.    磨快；把音调升高
+323   sharp            /ʃɑːp/                   vi.    升音演奏
+324   defer            /dɪˈfɜː(r)/              vi.    推迟；延期；服从
+325   defer            /dɪˈfɜː(r)/              vt.    使推迟；使延期
+326   defer            /ˈdɛfə(r)/               n.     (Defer)人名；(法)德费
+327   expire           /ikˈspaiə/               vi.    期满；终止；死亡；呼气
+328   expire           /ikˈspaiə/               vt.    呼出（空气）
+329   foldable         /ˈfəʊldəbl/              adj.   可折叠的；可合拢的
+330   orientation      /ˌɒːrienˈteiʃən/         n.     方向；定向；适应；情况介绍
+331   performance      /pəˈfɒːməns/             n.     性能；绩效；表演；执行；表现
+332   attach           /əˈtætʃ/                 vt.    使依附；贴上；系上；使依恋
+333   attach           /əˈtætʃ/                 vi.    附加；附属；伴随
+334   supervision      /ˌsjuːpəˈviʒən/          n.     监督，管理
+335   hoist            /hɒist/                  n.     起重机；升起，吊起；(Hoist)人名；(英)霍伊斯特
+336   hoist            /hɒist/                  vi.    升起；吊起
+337   hoist            /hɒist/                  vt.    （用绳索，起重机等）使升起
+338   editable         /ˈeditəbl/               adj.   可编辑的
+339   enoent           /ˌiː en əʊ en tiː/       abbr.
+340   enoent           /ˌiː en əʊ en tiː/
+341   interceptor      /ˌintəˈseptə/            n.     [航][军] 拦截机；妨碍者
+342   boundary         /ˈbaundri/               n.     边界；范围；分界线
+343   referrer         /rɪˈfɜːrə/               n.     推荐人，上线；介绍人
+344   exponent         /ikˈspəunənt/            n.     [数] 指数；典型；说明者，说明物；倡导者，鼓吹者，代表者，拥护者
+345   exponent         /ikˈspəunənt/            adj.   说明的
+346   infant           /ˈinfənt/                n.     婴儿；幼儿；未成年人；(Infant)人名；(英)因方特
+347   infant           /ˈinfənt/                adj.   婴儿的；幼稚的；初期的；未成年的
+348   manifest         /ˈmænifest/              vt.    证明，表明；显示
+349   manifest         /ˈmænifest/              vi.    显示，出现
+350   manifest         /ˈmænifest/              n.     载货单，货单；旅客名单
+351   manifest         /ˈmænifest/              adj.   显然的，明显的；明白的
+352   dot              /dɒt/                    n.     点，圆点；嫁妆；(Dot)人名；(中)多(广东话·威妥玛)；(英)多特(女子教名 Dorothea 和 Dorothy 的昵称)；(越)突
+353   dot              /dɒt/                    vi.    打上点
+354   dot              /dɒt/                    vt.    加小点于
+355   delay            /diˈlei/                 vi.    延期；耽搁
+356   delay            /diˈlei/                 vt.    延期；耽搁
+357   delay            /diˈlei/                 n.     延期；耽搁；被耽搁或推迟的时间；(Delay)人名；(英)迪莱；(法)德莱
+358   vendor           /ˈvendə/                 n.     卖主；小贩；供应商；[贸易] 自动售货机
+359   ministration     /ˌminiˈstreiʃən/         n.     援助；服侍；职务
+360   remastered       /riːˈmɑːstəd/            v.     重新灌制（电影），重新灌录（唱片）（remaster 的过去式和过去分词）
+361   Karen            /ˈkɑːrən/                n.     凯伦（人名）；克伦邦（缅甸邦名）
+362   duet             /djuːˈet/                n.     二重奏；二重唱 n. (Duet)人名；(法)迪埃
+363   invoice          /ˈinvɒis/                n.     发票；货物；发货单 vt. 开发票；记清单
+364   vertigo          /ˈvəːtigəu/              n.     晕头转向，[临床] 眩晕
+365   adore            /əˈdɒː/                  vt.    崇拜；爱慕；喜爱；极喜欢 vi. 崇拜；爱慕 n. (Adore)人名；(法)阿多尔
+366   voucher          /ˈvautʃə/                n.     收据；证人；保证人；证明者；代金 vt. 证实...的可靠性
+367   shipping         /ˈʃipiŋ/                 n.     [船] 船舶，船舶吨数；海运；运送 v. 运送，乘船（ship的ing形式） n. (Shipping)人名；(英)希平
+368   bonus            /ˈbəunəs/                n.     奖金；红利；额外津贴 n. (Bonus)人名；(西、塞)博努斯
+369   brutal           /ˈbruːtəl/               adj.   残忍的；野蛮的，不讲理的
+370   prejudice        /ˈpredʒudis/             n.     偏见；侵害 vt. 损害；使有偏见
+371   pandemic         /pænˈdemik/              adj.   （疾病等）（全国、全球i）流行的；普遍的
+372   pandemic         /pænˈdemik/              n.     流行性疾病
+373   silly            /ˈsili/                  adj.   愚蠢的；不明事理的；没头脑的 n. 傻瓜 n. (Silly)人名；(匈)希伊；(法)西利
+374   dolphin          /ˈdɒlfin/                n.     海豚 n. (Dolphin)人名；(英)多尔芬
+375   cashier          /kæˈʃiə/                 n.     出纳员；司库；收银员 vt. 解雇；抛弃
+376   obstacle         /ˈɒbstəkl/               n.     障碍，干扰；妨害物
+377   corona           /ˈkɔrənə/                n.     [物] 电晕；日冕；冠状物 n. (Corona)人名；(罗、葡、西、意、英)科罗纳，科罗娜(女名)
+378   coronavirus      /ˌkɔrənəˈvairəs/         n.     冠状病毒；日冕形病毒
+379   cease            /siːs/                   vi.    停止；终了 vt. 停止；结束 n. 停止
+380   ceases           /siːsiz/                 n.     停止（cease的复数形式） v. 停止（cease的第三人称单数）；终了
+381   notoriety        /ˌnəutəˈraiəti/          n.     恶名；声名狼藉；丑名
+382   stadium          /ˈsteidiəm/              n.     体育场；露天大型运动场
+383   petition         /piˈtiʃən/               n.     请愿；请愿书；祈求；[法] 诉状 vi. 请愿；请求 vt. 请愿；请求；恳求
+384   duel             /ˈdjuːəl/                n.     决斗；斗争，抗争 vi. 决斗 n. (Duel)人名；(西)杜埃尔；(英)迪尤尔
+385   deposit          /diˈpɒzit/               n.     存款；押金；订金；保证金；沉淀物 vt. 使沉积；存放 vi. 沉淀
+386   insufficient     /ˌinsəˈfiʃənt/           adj.   不足的；不能胜任的，缺乏能力的
+387   invoices         /ˈɪnvɔɪsɪz/              n.     [会计] 发票，单据（invoice的复数） v. 给…开发票；托运（invoice的第三人称单数）
+388   acropolis        /əˈkrɒpəlis/             n.     （古希腊都城的）卫城；城堡
+389   syndrome         /ˈsindrəum/              n.     [临床] 综合症状；并发症状；校验子；并发位 n. (Syndrome)人名；(英)辛德罗姆
+390   mailing          /ˈmeiliŋ/                n.     邮寄；邮件；（苏格兰）农场租金 adj. 邮递的 v. 邮寄；给…装甲（mail的ing形式） n. (Mailing)人名；(捷)迈林
+391   vanish           /ˈvæniʃ/                 vi.    消失；突然不见；成为零 vt. 使不见，使消失 n. 弱化音
+392   shame            /ʃeim/                   n.     羞耻，羞愧；憾事，带来耻辱的人 vt. 使丢脸，使羞愧 n. (Shame)人名；(科特)沙梅
+393   censorship       /ˈsensəʃip/              n.     审查制度；审查机构
+394   mellow           /ˈmeləu/                 adj.   圆润的，柔和的；成熟的；芳醇的 vt. 使成熟；使柔和 vi. 成熟；变柔和 n. (Mellow)人名；(英)梅洛
+395   igniter          /ɪɡˈnaɪtə/               n.     点火器；点火剂；发火器
+396   silo             /ˈsailəu/                n.     筒仓；青贮窖；飞弹发射井 vt. 把…存入青贮窖；把…储存在筒仓内 n. (Silo)人名；(意、西、芬、瑞典)西洛
+397   trojan           /ˈtrəudʒən/              adj.   (Trojan) 特洛伊的；特洛伊人的 n. (Trojan) 特洛伊人；勇士；勤勉的人 n. (Trojan) （美、波、德）特罗扬（人名）
+398   morphine         /ˈmɒːfiːn/               n.     [毒物][药] 吗啡
+399   bandwidth        /ˈbændwidθ/              n.     [电子][物] 带宽；[通信] 频带宽度
+400   billing          /ˈbiliŋ/                 n.     广告；记帐；开发票；演员表；总账款 v. 开帐单（bill的ing形式） n. (Billing)人名；(英、德、芬、瑞典、匈)比林
+401   Instagram        /ˈɪnstəɡræm/             n.     照片墙（一款图片分享应用）
+402   dart             /dɑːt/                   n.     飞镖；急驰，飞奔；一阵剧痛；（衣服的）褶；热带和亚热带鱼类 v. 急冲，飞奔；投掷，投射；把（目光）飞快扫向 n. (Dart) （美、英、加、澳、法）达特（人名）
+403   squeeze          /skwiːz/                 vt.    挤;紧握;勒索
+404   squeeze          /skwiːz/                 vi.    压榨
+405   squeeze          /skwiːz/                 n.     压榨;紧握;拥挤;佣金
+406   tuple            /ˈtʌpl/                  n.     （计算机）元组，固定长度、按顺序排列的一组值组成的数据结构，在 Python 等语言中通常为不可变序列；（数学）元组，由固定数量个元素组成的有序有限序列；（数据库）关系表中的一行记录
+407   dialect          /ˈdaiəlekt/              n.     方言，土话
+408   dialect          /ˈdaiəlekt/              adj.   方言的
+409   cursor           /ˈkəːsə/                 n.     （计算机）光标，指针，游标：屏幕上指示当前位置或输入位置的可移动标记；（数据库或编程）游标：用于逐行读取和处理查询结果集的控制结构；（计算尺等测量仪器）游标，指针：滑动刻度指示器
+410   robust           /rəuˈbʌst/               adj.   强健的，强壮的；（系统或组织）稳固的，健全的；（物体）结实的，坚固的；（观点等）强烈的，坚定的；（食物或饮料）味浓的，醇厚的；特大的；粗野的，粗鲁的
+411   lite             /lait/                   adj.   低热量的，清淡的；简化的，弱化的；轻松的，容易理解的，令人愉悦的；类似……的劣质品
+412   lite             /lait/                   n.     低热量淡啤酒；门控车厢照明灯；（Lite）（美）利特（人名）
+413   simultaneous     /ˌsiməlˈteinjəs/         adj.   同时发生的，同步的
+414   variety          /vəˈraiəti/              n.     多样化，变化；种类，品种；（人或物的）各式各样；综艺表演，杂耍表演
+415   complimentary    /ˌkɒmpliˈmentəri/        adj.   赞美的，表示钦佩的；免费赠送的
+416   streamlined      /ˈstriːmlaind/           adj.   流线型的；（流程、机构等）精简高效的，改进的
+417   streamlined      /ˈstriːmlaind/           v.     使成流线型；使合理化（streamline 的过去式和过去分词）
+418   intuitive        /inˈtjuːitiv/            adj.   直觉的；有直觉力的；易懂的，使用简便的
+419   illuminate       /iˈljuːmineit/           v.     照射，照亮；阐明，解释；使容光焕发；用彩灯装饰；用金、银等彩色图案装饰（书稿的书页或首词第一个字母）
+420   permanent        /ˈpəːmənənt/             adj.   永久的，永恒的；（尤指问题或困难）不断出现的，一直存在的；（员工）终生的，长期的；（家庭住址）固定的
+421   permanent        /ˈpəːmənənt/             n.     <美>烫发
+422   regress          /rɪˈɡres/                v.     倒退，回归；（尤指因催眠或精神疾患）回到从前；（统计）回归
+423   regress          /ˈriːɡres/               n.     退回；（哲）倒溯论证
+424   instantly        /ˈinstəntli/             adv.   立刻，马上；<旧>急切地，坚持地
+425   instantly        /ˈinstəntli/             conj.  一……就……
+426   dump             /dʌmp/                   v.     丢弃，扔掉；乱堆，乱放；丢下，抛弃；分手，甩掉；倾销，抛售；转储，转存（计算机数据）；（尤指系统发生故障后内存的）打印输出，卸出
+427   dump             /dʌmp/                   n.     垃圾场；废料堆场；（金矿开采作业堆积而成的）矿山废石堆；<非正式>脏地方；军需品临时存放处；转存；<美，非正式>拉屎；【名】 （Dump）（美）邓普（人名）
+428   tile             /tail/                   n.     （贴墙或铺地用的）瓷砖，地砖；（铺屋顶的）瓦，瓦片；（拼字游戏、麻将等牌戏中的）（一张）牌；（棋盘游戏的）棋子；（数）平铺；【名】 （Tile）（俄、塞、萨摩）蒂勒（人名）
+429   tile             /tail/                   v.     铺瓦，铺砖；（计算机）平铺（窗口）
+430   absurd           /əbˈsəːd/                adj.   愚蠢的，荒谬的；滑稽可笑的；荒诞派的
+431   absurd           /əbˈsəːd/                n.     荒诞，荒诞的事物 （the absurd）
+432   issue            /ˈisju/                  n.     议题，争论点；（报纸、杂志等的）期，号；发放，分配；（新股票或邮票等的）发行；子女，后嗣；流出，发出；<旧>结果，后果
+433   issue            /ˈisju/                  v.     发表，颁布；分发，分配；正式发行；流出，发出；由……产生，由……得出
+434   anonymous        /əˈnɒniməs/              adj.   匿名的，无名的；无个性特征的
+435   zip              /zip/                    n.     拉链；活力，精力；尖啸声，撕裂声；一种程序压缩的档案文件格式
+436   zip              /zip/                    vi.    拉开或拉上；以尖啸声行进
+437   zip              /zip/                    vt.    给...以速度；拉上或拉开拉链
+438   pin              /pin/                    n.     大头针，针；栓；琐碎物
+439   pin              /pin/                    vt.    钉住；压住；将……用针别住
+440   Toshiba          /təˈʃiːbə/               n.     东芝（公司名，财富500强公司之一，总部所在地日本，主要经营电子电气）
+441   paint            /peint/                  vt.    油漆；绘画；装饰；描绘
+442   paint            /peint/                  vi.    油漆；绘画
+443   paint            /peint/                  n.     油漆；颜料；绘画作品
+444   animation        /ˌæniˈmeiʃən/            n.     活泼，生气；激励；卡通片绘制
+445   directory        /diˈrektəri/             n.     [计] 目录；工商名录；姓名地址录
+446   directory        /diˈrektəri/             adj.   指导的；咨询的
+447   marquee          /mɑːˈkiː/                n.     选取框；大天幕；华盖
+448   paramete         /pəˈræmɪtə(r)/           n.     参数
+449   caption          /ˈkæpʃən/                n.     标题；字幕；说明；逮捕
+450   caption          /ˈkæpʃən/                vt.    加上说明；加上标题
+451   iconify          /aɪˈkɒnɪfaɪ/             n.     图符化；图标化
+452   canvas           /ˈkænvəs/                n.     帆布
+453   canvas           /ˈkænvəs/                vt.    用帆布覆盖，用帆布装备
+454   canvas           /ˈkænvəs/                adj.   帆布制的
+455   tutorial         /tjuːˈtɒːriəl/           adj.   辅导的；家庭教师的，个别指导的;
+456   tutorial         /tjuːˈtɒːriəl/           n.     个别指导
+457   slice            /slais/                  n.     薄片；部分；菜刀，火铲
+458   slice            /slais/                  vt.    切下；把…分成部分；将…切成薄片
+459   slice            /slais/                  vi.    切开；割破
+460   attribution      /ətriˈbjuːʃən/           n.     归因；属性；归属
+461   optimization     /ˌɒptimaiˈzeiʃən/        n.     最佳化，最优化
+462   item             /ˈaitəm/                 n.     条款，项目；一则
+463   overwrite        /ˌəuvəˈrait/             vt.    重写；写得过多；重叠写在…上面
+464   overwrite        /ˌəuvəˈrait/             vi.    写得过多或过长
+465   overwrite        /ˌəuvəˈrait/             n.     重写；（美）代理佣金
+466   prompting        /ˈprɒmptiŋ/              n.     激励；提示；刺激
+467   prompting        /ˈprɒmptiŋ/              v.     促进；激起；鼓舞（prompt的ing形式）
+468   angular          /ˈæŋgjulə/               adj.   [生物] 有角的；生硬的，笨拙的；瘦削的
+469   workflow         /ˈwɜːkfləʊ/              n.     工作流，工作流程
+470   hosting          /ˈhəustiŋ/               n.     作战；群众或部队的集合
+471   validate         /ˈvælideit/              vt.    证实，验证；确认；使生效
+472   invalidate       /inˈvælideit/            vt.    使无效；使无价值
+473   collaboration    /kə.læbəˈræʃən/          n.     合作；勾结；通敌
+474   avatar           /ˌævəˈtɑː/               n.     电影《阿凡达》
+475   assistive        /əˈsɪstɪv/                      辅助的
+476   time-honored     /ˈtaɪmˈɔːnəd/            adj.   历史悠久的；因古老而受到尊重的
+477   spreadsheets     /ˈspredʃiːts/            n.     电子表格；电子数据表；试算表；空白表格程序
+478   hyphenate        /ˈhaifəneit/             vt.    用连字符号连接;
+479   hyphenate        /ˈhaifəneit/             n.     归化的美国公民
+480   actual           /ˈæktʃuəl/               adj.   真实的，实际的；现行的，目前的
+481   Credential       /kriˈdenʃəl/             n.     证书；凭据；国书
+482   sans             /sə/                     prep.  无（等于without）
+483   respectively     /riˈspektivli/           adv.   分别地；各自地，独自地
+484   Immutable        /iˈmjuːtəbl/             adj.   不变的；不可变的；不能变的
+485   abatis           /ˈæbətis/                n.     鹿砦；有刺铁丝网
+486   Milestone        /ˈmailstəun/             n.     里程碑，划时代的事件;；(Milestone)人名；(英)迈尔斯通
+487   tilde            /ˈtildə/                 n.     波浪字符；加在西班牙语n字上的发音符号;；(Tilde)人名；(德)蒂尔德
+488   syntax           /ˈsintæks/               n.     语法；句法；有秩序的排列
+489   collaborate      /kəˈlæbəreit/            vi.    合作；勾结，通敌
+490   slashes          /slæʃiz/                 n.     斜杠语法
+491   verdana          /vəˈdɑːnə/               n.     一套无衬线字体
+492   density          /ˈdensiti/               n.     密度
+493   Courier          /ˈkuriə/                 n.     导游；情报员，通讯员；送快信的人;；(Courier)人名；(英、法)库里耶
+494   Validation       /ˌvæliˈdeiʃən/           n.     确认；批准；生效
+495   serif            /ˈserif/                 n.     衬线
+496   monospace        /ˈmɒnəspeɪs/             n.     单一间隔；划一字距，等宽字体
+497   coroutine        /ˌkəruːˈtiːn/            n.     协同程序
+498   Paragon          /ˈpærəgən/               n.     模范；完美之物；优秀之人;；(Paragon)人名；(法)帕拉贡；模范；完美之物；优秀之人 adj. 完美的 n. (Paragon)人名；(法)帕拉贡
+499   Paragon          /ˈpærəgən/               adj.   完美的;
+500   finder           /ˈfaində/                n.     发现者；探测器；（照相机的）[摄] 取景器；（大望远镜上的）[天] 寻星镜;；(Finder)人名；(英、德、瑞典、法)芬德
+501   velocity         /viˈlɒsəti/              n.     【物】速度
+502   cursive          /ˈkəːsiv/                adj.   草书的；草书体的;
+503   cursive          /ˈkəːsiv/                n.     草书；手写体（一种印刷字体）
+504   throttle         /ˈθrɒtl/                 n.     节流阀；[车辆] 风门；喉咙 vt. 压制，扼杀；使……窒息；使……节流 vi. 节流，减速；窒息
+505   saga             /ˈsɑːgə/                 n.     传说；冒险故事；英雄事迹;；(Saga)人名；(阿拉伯)萨贾；(芬、捷、瑞典)萨加
+506   destruction      /diˈstrʌkʃən/            n.     破坏，毁灭；摧毁
+507   debt             /det/                    n.     债务；借款；罪过
+508   payload          /ˈpeiləud/               n.     （导弹、火箭等的）有效载荷，有效负荷；收费载重，酬载；（工厂、企业等）工资负担
+509   restore          /riˈstɒː/                vt.    恢复；修复；归还;
+510   restore          /riˈstɒː/                vi.    恢复；还原
+511   synthetic        /sinˈθetik/              adj.   综合的；合成的，人造的
+512   synthetic        /sinˈθetik/              n.     合成物
+513   criterion        /kraiˈtiəriən/           n.     （批评判断的）标准；准则；规范；准据
+514   junk             /dʒʌŋk/                  n.     垃圾，废物；舢板;；(Junk)人名；(德、捷)容克
+515   DORA             /ˈdɔːrə/                 abbr.  运筹学与分析局（Directorate of Operational and Analysis）
+516   shallow          /ˈʃæləu/                 adj.   浅的；肤浅的 n. [地理] 浅滩 vt. 使变浅 vi. 变浅 n. (Shallow)人名；(英)沙洛
+517   retina           /ˈretinə/                n.     [解剖] 视网膜 n. (Retina)人名；(意)雷蒂纳
+518   tape             /teip/                   n.     胶带；磁带；带子；卷尺 vt. 录音；用带子捆扎；用胶布把…封住 vi. 用磁带录音 n. (Tape)人名；(英)泰普
+519   boilerplate      /ˈbɔiləpleit/            n.     样板文件；引用
+520   concatenate      /kɒnˈkætəneit/           vt.    连结；使连锁 adj. 连结的；连锁的
+521   boiler           /ˈbɒilə/                 n.     锅炉；烧水壶，热水器；盛热水器
+522   untracked        /ʌnˈtrækt/               adj.   无足迹的；无路径的；（经济萧条以后）开始回升的
+523   catenate         /ˈkætineit/              vt.    连接；把…连接成链状 adj. 链状的
+524   MNG              /ˌem en ˈdʒiː/           abbr.  多映像网络图形（Multiple-image Network Graphics） n. 西班牙芒果（Mango，服装品牌）
+525   maintainable     /meɪnˈteɪnəbl/           adj.   可维持的；可主张的；可维修的
+526   auth             /ɔːθ/                    abbr.  自生的；授权的
+527   SUSE             /ˈsuːsə/                 n.     德国最著名的Linux发行版（软件名） n. (Suse)人名；(德、罗)苏塞
+528   deflate          /diˈfleit/               vt.    放气；使缩小；紧缩通货；打击；使泄气 vi. 缩小；物价下降
+529   gecko            /ˈgekəu/                 n.     [脊椎] 壁虎
+530   dismissed        /dɪsˈmɪst/               v.     开除，解散（dismiss的过去分词）；摒弃 adj. 解雇的；解散的，被排除的
+531   status           /ˈsteitəs/               n.     地位；状态；情形；重要身份
+532   sketch           /sketʃ/                  n.     素描；略图；梗概 vt. 画素描或速写 vi. 画素描或速写 n. (Sketch)人名；(英)斯凯奇
+533   macaca           /məˈkɑːkə/               n.     猕猴属；像对待外国人那样对待美国公民
+534   carousel         /kəˈrauzəl/              n.     旋转木马；行李传送带；轮播
+535   reverse          /riˈvəːs/                n.     失败;相反 vt.倒转; 颠倒
+536   anima            /ˈænimə/                 n.     灵魂，生命；神圣之灵
+537   authorize        /ˈɒːθəraiz/              vt.    批准，认可；授权给；委托代替
+538   polyfill         /ˈpɒlɪfɪl/               n.     一种用于衣物、床具等的聚酯填充材料, 使这些物品更加温暖舒适
+539   tracert          /ˈtræsɜːt/               n.     路径跟踪程序
+540   fedora           /fiˈdɒːrə/               n.     一种男式软呢帽 n. (Fedora)人名；(俄)费奥多拉；(西、塞)费多拉
+541   mission          /ˈmiʃən/                 n.     使命，任务；代表团；布道 vt. 派遣；向……传教
+542   douglas          /ˈdʌləs/                 n.     道格拉斯；道格拉斯
+543   mock             /mɒk/                    n.     英国模拟考试（mocks） vt. 愚弄，嘲弄 adj. 仿制的，模拟的，虚假的，不诚实的 vt. 不尊重，蔑视
+544   Mocha            /ˈməukə/                 n.     穆哈咖啡；穆哈（也门一港口） adj. 用咖啡调味的；深咖啡色的；穆哈咖啡；穆哈（也门一港口）
+545   mocha            /ˈməukə/                 adj.   用咖啡调味的；深咖啡色的
+546   scenario         /siˈnɑːriəu/             n.     方案；情节；剧本
+547   trash            /træʃ/                   n.     垃圾；废物 vt. 丢弃；修剪树枝
+548   spotlight        /ˈspɒtlait/              n.     聚光灯；反光灯；公众注意的中心 vt. 聚光照明；使公众注意
+549   feedback         /ˈfiːdbæk/               n.     反馈；成果，资料；回复
+550   transparency     /trænsˈpærənsi/          n.     透明，透明度；幻灯片；有图案的玻璃
+551   beehive          /ˈbiːhaiv/               n.     蜂窝；蜂箱
+552   transparent      /trænsˈpærənt/           adj.   透明的；显然的；坦率的；易懂的
+553   indicator        /ˈindikeitə/             n.     指示器；[试剂] 指示剂；[计] 指示符；压力计
+554   pico             /ˈpiːkəʊ/                pref.  表示“兆分之一”，“微小” n. (Pico)人名；(英、法)比科
+555   opaque           /əuˈpeik/                adj.   不透明的；不传热的；迟钝的 n. 不透明物 vt. 使不透明；使不反光
+556   swipe            /swaip/                  vt.    猛击；偷窃；刷…卡 n. 猛击；尖刻的话 vi. 猛打；大口喝酒
+557   schema           /ˈskiːmə/                n.     [计][心理] 模式；计划；图解；概要
+558   parade           /pəˈreid/                n.     游行；阅兵；炫耀；行进；阅兵场 vt. 游行；炫耀；列队行进 vi. 游行；炫耀；列队行进 n. (Parade)人名；(法、德)帕拉德
+559   ngrok            /ˈɛnɡrɒk/
+560   sesame           /ˈsesəmi/                n.     芝麻
+561   Oray             /ɔːˈreɪ/                 n.     花生壳（域名服务商）
+562   beforehand       /biˈfɒːhænd/             adv.   事先；预先
+563   beforehand       /biˈfɒːhænd/             adj.   提前的；预先准备好的
+564   toast            /təust/                  n.     干杯；烤面包；吐司 vt. 烤；敬酒；使暖和 vi. 烘，烤
+565   manicure         /ˈmænikjuə/              vt.    修剪，美甲
+566   manicure         /ˈmænikjuə/              n.     修指甲，美甲
+567   metro            /ˈmetrəu/                n.     地铁；大都市；伦敦地下铁道；麦德隆（财富500强公司之一，总部所在地德国，主要经营零售）
+568   kubernete        /ˌkuːbərˈnɛtiːz/
+569   splice           /splais/                 vt.    拼接；接合；使结婚;
+570   splice           /splais/                 n.     接合；结婚
+571   Sacred           /ˈseikrid/               adj.   神的；神圣的；宗教的；庄严的
+572   enable           /iˈneibl/                vt.    使能够，使成为可能；授予权利或方法
+573   pharmaceutical   /ˌfɑːməˈsjuːtikəl/       adj.   制药（学）的
+574   pharmaceutical   /ˌfɑːməˈsjuːtikəl/       n.     药物
+575   mute             /mjuːt/                  adj.   哑的；沉默的；无声的 vt. 减弱……的声音；使……柔和 n. 哑巴；弱音器；闭锁音 n. (Mute)人名；(塞)穆特
+576   column           /ˈkɒləm/                 n.     纵队，列；专栏；圆柱，柱形物
+577   Manchester       /ˈmæntʃestə/             n.     曼彻斯特（英格兰西北部一大城市）
+578   effort           /ˈefət/                  n.     努力；成就
+579   synaptic         /sɪˈnæptɪk/              adj.   突触的；（染色体）联合的
+580   quantum          /ˈkwɒntəm/               n.     量子论；额；美国昆腾公司（世界领先的硬盘生产商）
+581   authenticate     /ɒːˈθentikeit/           vt.    鉴定；证明…是真实的
+582   quanta           /ˈkwɒntə/                n.     量；量子（quantum的复数）；额
+583   asset            /ˈæset/                  n.     资产；优点；有用的东西；有利条件；财产；有价值的人或物;；（法）阿塞（人名）
+584   authentication   /ɒːθentiˈkeiʃən/         n.     证明；鉴定；证实
+585   polymer          /ˈpɒlimə/                n.     [高分子] 聚合物;；(Polymer)人名；(英)波利默
+586   gentoo           /ˈdʒentuː/               n.     巴布亚企鹅
+587   xenial           /ˈziːniəl/               adj.   异花受粉的；主客关系的；款待的
+588   ecosystem        /ˈiːkəu.sistəm/          n.     生态系统
+589   chili            /ˈtʃili/                 n.     红辣椒，辣椒
+590   disburse         /disˈbəːs/               vt.    支付；支出
+591   announcement     /əˈnaunsmənt/            n.     公告；宣告；发表；通告
+592   pepper           /ˈpepə/                  n.     胡椒；辣椒；胡椒粉；(Pepper)人名；(英、德、意)佩珀
+593   pepper           /ˈpepə/                  vt.    加胡椒粉于；使布满
+594   alias            /ˈeiliæs/                n.     别名，化名;；(Alias)人名；(西)阿利亚斯；(法)阿利亚；(阿尔巴)阿利亚丝
+595   alias            /ˈeiliæs/                adv.   别名叫；化名为;
+596   prose            /prəuz/                  n.     散文；单调
+597   prose            /prəuz/                  adj.   散文的；平凡的；乏味的
+598   prose            /prəuz/                  vt.    把…写成散文
+599   prose            /prəuz/                  vi.    写散文；乏味地讲话
+600   arch             /ɑːtʃ/                   n.     弓形，拱形；拱门；(Arch)人名；(德)阿尔希；(英)阿奇
+601   arch             /ɑːtʃ/                   adj.   主要的
+602   arch             /ɑːtʃ/                   vt.    使…弯成弓形；用拱连接
+603   arch             /ɑːtʃ/                   vi.    拱起；成为弓形
+604   september        /sepˈtembə/              n.     九月
+605   Debian           /ˈdɛbiən/                n.     一种自由操作系统
+606   botanical        /bəˈtænikəl/             adj.   植物学的
+607   botanical        /bəˈtænikəl/             n.     植物性药材
+608   variable         /ˈvɛəəriəbl/             adj.   变量的；可变的；易变的，多变的；变异的，[生物] 畸变的;
+609   variable         /ˈvɛəəriəbl/             n.     [数] 变量；可变物，可变因素
+610   reebok           /ˈriːbɔk/                n.     南非短角羚
+611   outta            /ˈaʊtə/                  prep.  “out of”的简写体
+612   heap             /hiːp/                   n.     堆；许多；累积;；(Heap)人名；(芬)海亚普；(东南亚国家华语)协；(英)希普
+613   heap             /hiːp/                   vt.    堆；堆积;
+614   heap             /hiːp/                   vi.    堆起来;
+615   demon            /ˈdiːmən/                n.     恶魔；魔鬼；精力充沛的人；邪恶的事物；(Demon)人名；(塞)德蒙
+616   putty            /ˈpʌti/                  n.     油灰；氧化锡;；(Putty)人名；(匈)普蒂
+617   putty            /ˈpʌti/                  vt.    用油灰填塞;
+618   groove           /gruːv/                  n.     [建] 凹槽，槽；最佳状态；惯例;
+619   groove           /gruːv/                  vt.    开槽于;
+620   groove           /gruːv/                  vi.    形成沟槽
+621   spine            /spain/                  n.     脊柱，脊椎；刺；书脊
+622   Nexus            /ˈneksəs/                n.     关系；连结，连系
+623   genius           /ˈdʒiːnjəs/              n.     天才，天赋；精神;；（Genius）妙选
+624   bind             /baind/                  vi.    结合；装订；有约束力；过紧;
+625   bind             /baind/                  vt.    绑；约束；装订；包扎；凝固;
+626   bind             /baind/                  n.     捆绑；困境；讨厌的事情；植物的藤蔓;；(Bind)人名；(德)宾德
+627   thiller          /ˈθilə/                  n.     辕马
+628   mosaic           /məuˈzeiik/              adj.   摩西的；拼成的；嵌花式的;
+629   mosaic           /məuˈzeiik/              n.     马赛克；镶嵌；镶嵌细工
+630   Mustache         /ˈmʌstæʃ/                n.     胡子，髭
+631   deprecate        /ˈdeprəkeit/             vt.    反对；抨击；轻视；声明不赞成
+632   kick             /kik/                    vt.    踢；反冲，朝后座;
+633   kick             /kik/                    n.     踢；反冲，后座力;；(Kick)人名；(德)基克
+634   kick             /kik/                    vi.    踢；反冲;
+635   germs            /dʒɜːmz/                 n.     病菌（germ的复数形式）；致病菌
+636   germs            /dʒɜːmz/                 v.     发生（germ的单三形式）；萌芽
+637   wrap             /ræp/                    vt.    包；缠绕；隐藏；掩护;
+638   wrap             /ræp/                    vi.    包起来；缠绕；穿外衣;
+639   wrap             /ræp/                    n.     外套；围巾
+640   hop              /hɒp/                    vt.    搭乘
+641   hop              /hɒp/                    v.     单足跳跃〔跳行〕
+642   hop              /hɒp/                    vi.    双足或齐足跳行
+643   hop              /hɒp/                    n.     蹦跳,跳跃；跳舞；一次飞行的距离；(Hop)人名；(中)合(广东话·威妥玛)
+644   fiddle           /ˈfidl/                  n.     小提琴;
+645   fiddle           /ˈfidl/                  vi.    瞎搞；拉小提琴;
+646   fiddle           /ˈfidl/                  vt.    虚度时光；拉小提琴
+647   stack            /stæk/                   n.     堆；堆叠;
+648   stack            /stæk/                   vt.    使堆叠；把…堆积起来;
+649   stack            /stæk/                   vi.    堆积，堆叠
+650   cipher           /ˈsaifə/                 n.     密码；暗号；零;
+651   cipher           /ˈsaifə/                 vi.    使用密码；计算；做算术;
+652   cipher           /ˈsaifə/                 vt.    计算；做算术；将…译成密码
+653   curry            /ˈkʌri/; /ˈkəːri/        vt.    用咖喱烧，给…加咖喱粉；梳刷；鞭打;
+654   curry            /ˈkʌri/; /ˈkəːri/        n.     咖哩粉，咖喱；咖哩饭菜
+655   reject           /riˈdʒekt/               vt.    拒绝；排斥；抵制；丢弃;
+656   reject           /riˈdʒekt/               n.     被弃之物或人；次品
+657   squirrel         /ˈskwəːrəl/              n.     松鼠；松鼠毛皮;
+658   squirrel         /ˈskwəːrəl/              vt.    贮藏
+659   overdue          /ˈəuvəˈdjuː/             adj.   过期的；迟到的；未兑的
+660   halo             /ˈheiləu/                n.     光环；荣光;
+661   halo             /ˈheiləu/                vt.    使有晕轮；围以光环;
+662   halo             /ˈheiləu/                vi.    成晕轮
+663   juniper          /ˈdʒuːnipə/              n.     杜松；桧或刺柏属植物；（美）桧状植物（多用于装饰）;；(Juniper)人名；(英)朱尼珀
+664   buddy            /ˈbʌdi/                  n.     伙伴，好朋友；密友；小男孩;；(Buddy)人名；(英)巴迪
+665   buddy            /ˈbʌdi/                  vi.    做好朋友，交朋友;
+666   jekyll           /ˈdʒiːkil, ˈdʒekil/      n.     变身怪医（电影）；哲基尔（姓氏）
+667   fulfilled        /fʊlˈfɪld/               adj.   满足的；十分愉快的;
+668   fulfilled        /fʊlˈfɪld/               v.     实现（fulfill的过去分词）；履行；满足
+669   resolved         /riˈzɒlvd/               adj.   下定决心的；已解决的；断然的;
+670   resolved         /riˈzɒlvd/               v.     解决；决定；分解；转变（resolve的过去分词）
+671   currying         /ˈkʌriɪŋ/                n.     加脂法；[皮革] 加脂操作;
+672   currying         /ˈkʌriɪŋ/                v.     在…中加咖喱粉；梳刷；鞭笞（curry的ing形式）
+673   octet            /ɔkˈtet/                 n.     八重奏，八重唱；八行诗；八个一组的物品；[计] 八位字节
+674   quirk            /kwəːk/                  n.     怪癖；急转；借口;；(Quirk)人名；(英)夸克
+675   merchant         /ˈməːtʃənt/              n.     商人，批发商；店主;；(Merchant)人名；(英)麦钱特
+676   merchant         /ˈməːtʃənt/              adj.   商业的，商人的;
+677   pending          /ˈpendiŋ/                adj.   未决定的；行将发生的;
+678   pending          /ˈpendiŋ/                prep.  在…期间；直到…时为止；在等待…之际;
+679   pending          /ˈpendiŋ/                v.     待定；悬而不决（pend的ing形式）;
+680   pending          /ˈpendiŋ/                n.     (Pending)人名；(瑞典)彭丁
+681   allow            /əˈlau/                  vt.    允许；给予；认可;
+682   allow            /əˈlau/                  vi.    容许；考虑
+683   aspect           /ˈæspekt/                n.     方面；方向；形势；外貌
+684   indication       /ˌindiˈkeiʃən/           n.     指示，指出；迹象；象征
+685   surface          /ˈsəːfis/                n.     表面；表层；外观;；(Surface)人名；(英)瑟菲斯
+686   surface          /ˈsəːfis/                adj.   表面的，肤浅的;
+687   surface          /ˈsəːfis/                vi.    浮出水面;
+688   surface          /ˈsəːfis/                vt.    使浮出水面；使成平面;
+689   synergy          /ˈsinədʒi/               n.     协同；协同作用；增效
+690   diss             /dis/                    vt.    对…无礼；侮辱;
+691   diss             /dis/                    vi.    羞辱；贬低;
+692   diss             /dis/                    n.     迪丝草纤维（一种似芦苇属草纤维）;
+693   diss             /dis/                    abbr.  论文（dissertation）
+694   fermentation     /ˌfəːmenˈteiʃən/         n.     发酵
+695   premises         /ˈprɛmɪsɪz/              n.     前提；经营场址；上述房屋；契约前言（premise的复数）;
+696   premises         /ˈprɛmɪsɪz/              v.     提出…为前提；预述（premise的第三人称单数）
+697   discard          /disˈkɑːd/               vt.    抛弃；放弃；丢弃;
+698   discard          /disˈkɑːd/               vi.    放弃;
+699   discard          /disˈkɑːd/               n.     抛弃；被丢弃的东西或人
+700   sophisticated    /səˈfistikeitid/         adj.   复杂的；精致的；久经世故的；富有经验的 v. 使变得世故；使迷惑；篡改（sophisticate的过去分词形式）
+701   Visualize        /ˈviʒuəlaiz/             vt.    形象，形象化；想像，设想;
+702   Visualize        /ˈviʒuəlaiz/             vi.    显现
+703   preflight        /ˈpriːˈflait/            adj.   起飞前的；为起飞作准备的
+704   diagonal         /daiˈægənl/              adj.   斜的；对角线的；斜纹的 n. 对角线；斜线
+705   null             /nʌl/                    adj.   无效的，无价值的；等于零的 n. 零，[数] 空
+706   dial             /ˈdaiəl/                 n.     转盘；刻度盘；钟面;；(Dial)人名；(英)戴尔
+707   dial             /ˈdaiəl/                 vi.    拨号;
+708   dial             /ˈdaiəl/                 vt.    给…拨号打电话;
+709   invoke           /inˈvəuk/                vt.    调用；祈求；引起；恳求
+710   sense            /sens/                   n.     感觉，功能；观念；道理；理智;；森斯（人名）
+711   sense            /sens/                   vt.    感觉到；检测;
+712   atlassian        /ətˈlæsiən/                     数据库管理
+713   data             /ˈdeitə/                 n.     数据（datum的复数）；资料;；(Data)人名；(日)驮太 (姓)；(印、葡)达塔
+714   mono             /ˈmɔnəu/                 adj.   单声道的（唱片等的，等于mononucleosis）;
+715   mono             /ˈmɔnəu/                 n.     单声道放音;；(Mono)人名；(西、印)莫诺
+716   movable          /ˈmuːvəbl/               adj.   动产的；可移动的；不固定的;
+717   movable          /ˈmuːvəbl/               n.     动产；可移动的东西
+718   agonal           /ˈægənəl/                adj.   （尤指临死时）痛苦的
+719   choir            /ˈkwaiə/                 n.     唱诗班；合唱队；舞蹈队;
+720   choir            /ˈkwaiə/                 vt.    合唱;
+721   choir            /ˈkwaiə/                 vi.    合唱
+722   Jason            /ˈdʒeɪsən/               n.     詹森（男子名）
+723   dashboard        /ˈdæʃbɒːd/               n.     汽车等的仪表板；马车等前部的挡泥板
+724   horny            /ˈhɒːni/                 adj.   角的；角状的；淫荡的;
+725   horny            /ˈhɒːni/                 n.     (Horny)人名；(德)霍尔尼；(法)奥尔尼
+726   chorus           /ˈkɒːrəs/                n.     合唱队；齐声；歌舞队;；(Chorus)人名；(法)肖吕斯
+727   chorus           /ˈkɒːrəs/                vt.    合唱；异口同声地说;
+728   chorus           /ˈkɒːrəs/                vi.    合唱；异口同声地说话;
+729   signature        /ˈsignətʃə/              n.     署名；签名；信号
+730   digest           /diˈdʒest/               vt.    消化；吸收；融会贯通;
+731   digest           /diˈdʒest/               vi.    消化;
+732   digest           /diˈdʒest/               n.     文摘；摘要
+733   singleton        /ˈsiŋgltən/              n.     一个；独身;；(Singleton)人名；(英)辛格尔顿
+734   idea             /aiˈdiə/                 n.     想法；主意；概念
+735   ranger           /ˈreinʒə/                n.     突击队员；漫游者；骑警；别动队员 n. (Ranger)人名；(英)兰杰；(法)朗热
+736   warrior          /ˈwɒːriə/                n.     战士，勇士；鼓吹战争的人
+737   solarize         /ˈsəuləraiz/             vt.    使…过度曝光 vi. 曝光过度
+738   solarized        /ˈsəʊləraɪzd/            v.     过度曝光（solarize的过去分词）
+739   heroic           /hiˈrəuik/               adj.   英雄的；英勇的；记叙英雄及其事迹的；夸张的 n. 史诗；英勇行为
+740   precision        /priˈsiʒən/              n.     精度，[数] 精密度；精确 adj. 精密的，精确的
+741   couple           /ˈkʌpl/                  n.     对；夫妇；数个 vi. 结合；成婚 vt. 结合；连接；连合 n. (Couple)人名；(法)库普勒
+742   leopard          /ˈlepəd/                 n.     豹；美洲豹
+743   encyclopaedia    /ɪnˌsaɪkləˈpiːdiə/       n.     百科全书
+744   decimal          /ˈdesiməl/               adj.   小数的；十进位的
+745   decimal          /ˈdesiməl/               n.     小数
+746   preface          /ˈprefis/                n.     前言；引语;
+747   preface          /ˈprefis/                vt.    为…加序言；以…开始;
+748   preface          /ˈprefis/                vi.    作序
+749   drupal           /ˈdruːpəl/               n.     文档管理；联盟网站
+750   determined       /diˈtəːmind/             adj.   决定了的；坚决的;
+751   determined       /diˈtəːmind/             v.     决定；断定（determine的过去分词）
+752   prefix           /ˈpriːfiks/              n.     前缀;
+753   prefix           /ˈpriːfiks/              vt.    加前缀；将某事物加在前面
+754   spider           /ˈspaidə/                n.     蜘蛛；设圈套者；三脚架
+755   perfume          /ˈpəːfjuːm/              n.     香水；香味
+756   perfume          /ˈpəːfjuːm/              vt.    洒香水于…；使…带香味
+757   perfume          /ˈpəːfjuːm/              vi.    散发香气
+758   Louis            /'luːɪs/                 n.     路易斯（男子名）
+759   mime             /maim/                   n.     哑剧；小丑；滑稽戏;；(Mime)人名；(塞)米梅
+760   mime             /maim/                   vi.    摸拟表演;
+761   mime             /maim/                   vt.    摸拟表演;
+762   assume           /əˈsjuːm/                vi.    假定；设想；承担；采取;
+763   assume           /əˈsjuːm/                vt.    僭取；篡夺；夺取；擅用；侵占
+764   thumbnail        /ˈθʌmneil/               n.     拇指指甲；极小的东西；短文;
+765   thumbnail        /ˈθʌmneil/               adj.   极小的，极短的
+766   Muslim           /'mʊzlɪm/                n.     穆斯林；穆罕默德信徒;
+767   Muslim           /'mʊzlɪm/                adj.   伊斯兰教的
+768   revoke           /riˈvəuk/                vt.    撤回，取消；废除;
+769   revoke           /riˈvəuk/                vi.    有牌不跟;
+770   revoke           /riˈvəuk/                n.     有牌不跟
+771   specifying       /ˈspɛsɪfaɪɪŋ/            n.     说明;
+772   specifying       /ˈspɛsɪfaɪɪŋ/            v.     指定；具体说明（specify的ing形式）
+773   magnify          /ˈmægnifai/              vt.    放大；赞美；夸大
+774   magnify          /ˈmægnifai/              vi.    放大；有放大能力
+775   Joomla           /ˈdʒuːmlə/               n.     逐浪（网站名）；网站架站软件
+776   jewelry          /ˈdʒuːəlri/              n.     珠宝；珠宝类
+777   cosmetics        /kɒzˈmɛtɪks/             n.     [化工] 化妆品（cosmetic的复数）；装饰品
+778   cosmetics        /kɒzˈmɛtɪks/             v.     用化妆品打扮（cosmetic的三单形式）
+779   babel            /ˈbeibl/                 n.     巴别塔；巴比伦式的城市
+780   marketplace      /ˈmɑːkitˈpleis/          n.     市场；商场；市集
+781   staging          /ˈsteidʒiŋ/              n.     上演；分段运输；脚手架；乘驿马车的旅行
+782   staging          /ˈsteidʒiŋ/              v.     表演；展现；分阶段进行；筹划（stage的ing形式）
+783   overlay          /ˌəuvəˈlei/              n.     覆盖图；覆盖物
+784   overlay          /ˌəuvəˈlei/              vt.    在表面上铺一薄层，镀
+785   potential        /pəˈtenʃəl/              n.     潜能；可能性；[电] 电势
+786   potential        /pəˈtenʃəl/              adj.   潜在的；可能的；势的
+787   prior            /ˈpraiə/                 adj.   优先的；在先的，在前的
+788   prior            /ˈpraiə/                 n.     小修道院院长；大修道院的副院长; （隐修院）会长; 犯罪前科；(Prior)人名；(法、西、葡、捷)普里奥尔；(英)普赖尔；(意)普廖尔
+789   April            /ˈeiprəl/                n.     四月
+790   detect           /diˈtekt/                vt.    察觉；发现；探测
+791   determine        /diˈtəːmin/              v.     （使）下决心，（使）做出决定
+792   determine        /diˈtəːmin/              vt.    决定，确定；判定，判决；限定
+793   determine        /diˈtəːmin/              vi.    确定；决定；判决，终止；[主用于法律]了结，终止，结束
+794   coupon           /ˈkuːpɒn/                n.     息票；赠券；联票；[经] 配给券
+795   profile          /ˈprəufail/              n.     侧面；轮廓；外形；剖面；简况
+796   profile          /ˈprəufail/              vt.    描…的轮廓；扼要描述
+797   profile          /ˈprəufail/              vi.    给出轮廓
+798   azure            /ˈæʒə/                   adj.   蔚蓝的
+799   azure            /ˈæʒə/                   n.     天蓝色；碧空
+800   vulnerable       /ˈvʌlnərəbl/             adj.   易受攻击的，易受…的攻击；易受伤害的；有弱点的
+801   alert            /əˈləːt/                 vt.    警告；使警觉，使意识到
+802   alert            /əˈləːt/                 adj.   警惕的，警觉的；留心的
+803   alert            /əˈləːt/                 n.     警戒，警惕；警报；(Alert)人名；(西)阿莱尔特
+804   rider            /ˈraidə/                 n.     骑手；附文；扶手；(Rider)人名；(英)赖德；(西)里德尔
+805   acquire          /əˈkwaiə/                vt.    获得；取得；学到；捕获
+806   Seve             /ˈseɪveɪ/                n.     塞弗（人名）
+807   fabric           /ˈfæbrik/                n.     织物；布；组织；构造；建筑物
+808   marvel           /ˈmɑːvl/                 n.     奇迹；(Marvel)人名；(英)马弗尔；漫威漫画
+809   marvel           /ˈmɑːvl/                 vt.    对…感到惊异
+810   marvel           /ˈmɑːvl/                 vi.    感到惊讶
+811   stash            /stæʃ/                   n.     藏匿处；藏匿物
+812   stash            /stæʃ/                   vt.    存放；贮藏
+813   stash            /stæʃ/                   vi.    存放；藏起来
+814   troubleshoot     /ˈtrʌblʃuːt/             vt.    寻找故障；故障排解
+815   troubleshoot     /ˈtrʌblʃuːt/             vi.    充当故障检修员
+816   clown            /klaun/                  n.     小丑；乡下人；粗鲁笨拙的人
+817   clown            /klaun/                  vi.    扮小丑；装傻
+818   comics           /ˈkɔmiks/                n.     漫画；连环画；喜剧演员（comic的复数形式）
+819   compatibility    /kəm.pætəˈbiliti/        n.     [计] 兼容性
+820   committer        /kəˈmɪtə(r)/
+821   enclose          /inˈkləuz/               vt.    围绕；装入；放入封套
+822   individual       /ˌindiˈvidʒuəl/          adj.   个人的；个别的；独特的
+823   individual       /ˌindiˈvidʒuəl/          n.     个人，个体
+824   numerous         /ˈnjuːmərəs/             adj.   许多的，很多的
+825   maverick         /ˈmævərik/               n.     没打烙印的动物；持不同意见的人 vt. 用不正当手段获取 vi. 迷途；背离 adj. 未打烙印的；行为不合常规的；特立独行的
+826   sponsor          /ˈspɒnsə/                n.     赞助者；主办者；保证人
+827   sponsor          /ˈspɒnsə/                vt.    赞助；发起
+828   dummy            /ˈdʌmi/                  adj.   虚拟的；假的
+829   dummy            /ˈdʌmi/                  n.     傀儡；哑巴；仿制品
+830   pear             /pɛəə/                   n.     [园艺] 梨树；梨子；(Pear)人名；(英)皮尔
+831   zend             /zend/                   n.     古代波斯语
+832   eraser           /iˈreisə/                n.     橡皮；擦除器；[计] 清除器
+833   directive        /diˈrektiv/              n.     指示；指令
+834   directive        /diˈrektiv/              adj.   指导的；管理的
+835   accessory        /əkˈsesəri/              n.     [计] 存取器；访问器；(Accessor)人名；(法)阿塞索尔
+836   pool             /puːl/                   n.     联营；撞球；水塘；共同资金；(Pool)人名；(英、西)普尔；(芬、德)波尔
+837   pool             /puːl/                   vi.    联营，合伙经营
+838   pool             /puːl/                   vt.    合伙经营
+839   haus             /haʊs/                   n.     (Haus)人名；(法)奥斯；(德、瑞典、英)豪斯
+840   erase            /iˈreis/                 vt.    抹去；擦除 vi. 被擦去，被抹掉
+841   indicate         /ˈindikeit/              vt.    表明；指出；预示；象征
+842   lounge           /laundʒ/                 n.     休息室；闲逛；躺椅；（英）酒吧间
+843   lounge           /laundʒ/                 vi.    闲逛；懒洋洋地躺卧；闲混
+844   lounge           /laundʒ/                 vt.    虚度光阴
+845   implicit         /imˈplisit/              adj.   含蓄的；暗示的；盲从的
+846   grep             /ɡrɛp/                   n.     UNIX工具程序；可做文件内的字符串查找；(Grep)人名；(苏里)格雷普
+847   appear           /əˈpiə/                  vi.    出现；显得；似乎；出庭；登场
+848   Maria            /'mærɪə/                 n.     玛丽亚（女名）
+849   Yosemite         /jəuˈsemiti/             n.     约塞米蒂国家公园（位于美国加利福尼亚州中部）
+850   collation        /kɔˈleiʃən/              n.     校对；斋日的点心；牧师职务
+851   Kingston         /ˈkiŋstən/               n.     金斯敦（牙买加首都）
+852   cartesian        /kɑːˈtiːziən/            adj.   笛卡尔的；笛卡尔哲学的
+853   cartesian        /kɑːˈtiːziən/            n.     笛卡尔信徒
+854   elite            /eiˈliːt/                n.     精英；精华；中坚分子
+855   correspond       /ˌkɒriˈspɒnd/            vi.    符合，一致；相应；通信
+856   synonym          /ˈsinənim/               n.     同义词；同义字
+857   mortgage         /ˈmɒːgidʒ/               vt.    抵押
+858   mortgage         /ˈmɒːgidʒ/               n.     抵押；房屋抵押贷款
+859   constraint       /kənˈstreint/            n.     [数] 约束；局促，态度不自然；强制
+860   former           /ˈfɒːmə/                 adj.   从前的，前者的；前任的
+861   former           /ˈfɒːmə/                 n.     模型，样板；起形成作用的人；(Former)人名；(法)福尔梅；(德、捷)福尔默
+862   demand           /diˈmɑːnd/               vt.    要求；需要；查询
+863   demand           /diˈmɑːnd/               vi.    需要；请求；查问
+864   demand           /diˈmɑːnd/               n.     [经] 需求；要求；需要；(Demand)人名；(德)德曼德
+865   puppeteer        /ˌpʌpiˈtiə/              n.     操纵木偶的人；操纵傀儡
+866   puppeteer        /ˌpʌpiˈtiə/              vt.    操纵
+867   packet           /ˈpækit/                 n.     数据包，信息包；小包，小捆
+868   packet           /ˈpækit/                 vt.    包装，打包
+869   Pyramids         /ˈpirəmidz/              n.     （埃及）[建] 金字塔（pyramid的复数）；[解剖] 锥体
+870   rabbit           /ˈræbit/                 n.     兔子，野兔
+871   rabbit           /ˈræbit/                 vt.    让…见鬼去吧
+872   rabbit           /ˈræbit/                 vi.    猎兔
+873   tiny             /ˈtaini/                 adj.   微小的；很少的
+874   tiny             /ˈtaini/                 n.     (Tiny)人名；(葡、印)蒂尼
+875   alter            /ˈɒːltə/                 vt.    改变，更改
+876   alter            /ˈɒːltə/                 vi.    改变；修改
+877   alter            /ˈɒːltə/                 n.     (Alter)人名；(英)奥尔特；(德、捷、葡、爱沙、立陶、拉脱、俄、西、罗、瑞典)阿尔特
+878   integrity        /inˈtegriti/             n.     完整；正直；诚实；廉正
+879   scarce           /skɑːs/                  adj.   缺乏的，不足的；稀有的
+880   scarce           /skɑːs/                  adv.   仅仅；几乎不；几乎没有
+881   broadband        /ˈbrɔːdbænd/             n.     宽频；宽波段
+882   broadband        /ˈbrɔːdbænd/             adj.   宽频带的；宽波段的；宽频通讯的
+883   puppet           /ˈpʌpit/                 n.     木偶；傀儡；受他人操纵的人
+884   capable          /ˈkeipəbl/               adj.   能干的，能胜任的；有才华的
+885   ambiguous        /æmˈbigjuəs/             adj.   模糊不清的；引起歧义的
+886   isam             /ˈaɪsæm/                 abbr.  索引循序存取法（Index Sequential Access Mode）
+887   second           /ˈsekənd/                n.     秒；第二名；瞬间；二等品；(Second)人名；(法)塞孔
+888   second           /ˈsekənd/                vt.    支持
+889   second           /ˈsekənd/                adj.   第二的；次要的；附加的
+890   second           /ˈsekənd/                num.   第二
+891   second           /ˈsekənd/                adv.   第二；其次；居第二位
+892   async            /ˈeɪsɪŋk/                abbr.  异步，非同步（asynchronous）
+893   artifact         /ˈɑːtifækt/              n.     人工制品；手工艺品
+894   respective       /riˈspektiv/             adj.   分别的，各自的
+895   definer          /dɪˈfaɪnə(r)/            n.     定义者（define的名词形式）
+896   sequel           /ˈsiːkwəl/               n.     续集；结局；继续；后果
+897   delimiter        /diːˈlimitə/             n.     [计] 定界符
+898   inherit          /inˈherit/               vt.    继承；遗传而得
+899   inherit          /inˈherit/               vi.    成为继承人
+900   grant            /grænt/                  vt.    授予；允许；承认
+901   grant            /grænt/                  vi.    同意
+902   grant            /grænt/                  n.     拨款；[法] 授予物；(Grant)人名；(瑞典、葡、西、俄、罗、英、塞、德、意)格兰特；(法)格朗
+903   specific         /spiˈsifik/              adj.   特殊的，特定的；明确的；详细的；[药] 具有特效的
+904   specific         /spiˈsifik/              n.     特性；细节；特效药
+905   featureful       /ˈfiːtʃəfəl/
+906   periodontitis    /ˌpɛriəʊdɒnˈtaɪtɪs/      n.     [口腔] 牙周炎
+907   semantics        /siˈmæntiks/             n.     [语] 语义学；语义论
+908   Gener            /ˈdʒɛnər/                n.     (Gener)人名；(法)热内；(西)赫内尔；(土)盖内尔
+909   vulnerabilities  /vʌlnərəˈbɪlɪtɪz/        n.     缺陷（vulnerability的复数形式）；脆弱点
+910   Avada            /əˈvɑːdə/
+911   genericon        /ˌdʒɛnəˈrɪkɒn/
+912   fusion           /ˈfjuːʒən/               n.     融合；熔化；熔接；融合物；[物] 核聚变
+913   Inheritance      /inˈheritəns/            n.     继承；遗传；遗产
+914   awkward          /ˈɒːkwəd/                adj.   尴尬的；笨拙的；棘手的；不合适的
+915   ubiquitous       /juːˈbikwitəs/           adj.   普遍存在的；无所不在的
+916   tabbed           /tæbd/                   adj.   选项卡式的；分页式的
+917   tabbed           /tæbd/                   v.     指定；将…列表（tab的过去分词形式）
+918   encapsulation    /in,kæpsjuˈleiʃən/       n.     封装；包装
+919   vulnerability    /ˌvʌlnərəˈbiliti/        n.     易损性；弱点
+920   checksum         /ˈtʃɛksʌm/               n.     [计] 校验和；[计] 检查和
+921   admire           /ədˈmaiə/                vt.    钦佩；赞美
+922   admire           /ədˈmaiə/                vi.    钦佩；称赞
+923   remainder        /riˈmeində/              n.     [数] 余数，残余；剩余物；其余的人
+924   remainder        /riˈmeində/              adj.   剩余的；吃剩的
+925   remainder        /riˈmeində/              vt.    廉价出售；削价出售
+926   remainder        /riˈmeində/              vi.    廉价出售；削价出售
+927   reduce           /riˈdjuːs/               vt.    减少；降低；使处于；把…分解
+928   reduce           /riˈdjuːs/               vi.    减少；缩小；归纳为
+929   propagate        /ˈprɒpəgeit/             vt.    传播；传送；繁殖；宣传
+930   propagate        /ˈprɒpəgeit/             vi.    繁殖；增殖
+931   tip              /tip/                    vi.    给小费；翻倒；倾覆
+932   tip              /tip/                    vt.    给小费；倾斜；翻倒；装顶端
+933   tip              /tip/                    n.     小费；尖端；小建议，小窍门；轻拍
+934   credit           /ˈkredit/                n.     信用，信誉；[金融] 贷款；学分；信任；声望
+935   credit           /ˈkredit/                vt.    相信，信任；把…归给，归功于；赞颂
+936   dragonfly        /ˈdrægənflai/            n.     [昆] 蜻蜓
+937   inspection       /inˈspekʃən/             n.     视察，检查
+938   synchronized     /ˈsɪŋkrənaɪzd/           adj.   同步的；同步化的
+939   synchronized     /ˈsɪŋkrənaɪzd/           v.     使协调（synchronize的过去分词）；同时发生；校准
+940   hash             /hæʃ/                    n.     剁碎的食物；混杂，拼凑；重新表述；(Hash)人名；(阿拉伯、保、英)哈什；(西)阿什
+941   hash             /hæʃ/                    vt.    搞糟，把…弄乱；切细；推敲
+942   poll             /pəul/                   n.     投票；民意测验；投票数；投票所；(Poll)人名；(德、匈、罗、英)波尔
+943   poll             /pəul/                   vt.    投票；剪短；对…进行民意测验；获得选票
+944   poll             /pəul/                   vi.    投票
+945   poll             /pəul/                   adj.   无角的；剪过毛的；修过枝的
+946   requirement      /riˈkwaiəmənt/           n.     要求；必要条件；必需品
+947   vector           /ˈvektə/                 n.     矢量；带菌者；航线
+948   vector           /ˈvektə/                 vt.    用无线电导航
+949   Stargazer        /ˈstɑːgeizə/             n.     占星师；天文学家；看星星的人
+950   Cisco            /ˈsiskəu/                n.     加拿大白鲑（一种青鱼）；Cisco公司（是企业网络产品的全球领先供应商）；(Cisco)人名；(英)西斯科；(意)奇斯科
+951   generic          /dʒiˈnerik/              adj.   类的；一般的；属的；非商标的
+952   portal           /ˈpɒːtl/                 n.     大门，入口；(Portal)人名；(法、西、葡)波塔尔；(英)波特尔
+953   extractor        /ikˈstræktə/             n.     抽出器, 拔取的人, 抽出者 [计] 抽取字; 析取字 [化] 抽提塔; 浸取器; 萃取器 [医] 拔出器, 取出器, 提取器
+954   millisecond      /ˈmili,sekənd/           n.     毫秒
+955   newbie           /ˈnjuːbi/                n.     网络新手；新兵
+956   transient        /ˈtrænziənt/             adj.   短暂的；路过的
+957   transient        /ˈtrænziənt/             n.     瞬变现象；过往旅客；候鸟
+958   primitive        /ˈprimitiv/              adj.   原始的，远古的；简单的，粗糙的
+959   primitive        /ˈprimitiv/              n.     原始人
+960   serializable     /ˈsɪəriəlaɪzəbl/         adj.   可串行化的
+961   utility          /juːˈtiliti/             n.     实用；效用；公共设施；功用
+962   utility          /juːˈtiliti/             adj.   实用的；通用的；有多种用途的
+963   wisp             /wisp/                   n.     小捆；小束
+964   wisp             /wisp/                   vt.    把…卷成一捆
+965   wisp             /wisp/                   vi.    卷成一捆
+966   shuffle          /ˈʃʌfl/                  v.     洗牌；推诿，推卸；拖曳，慢吞吞地走；搅乱
+967   shuffle          /ˈʃʌfl/                  n.     洗牌，洗纸牌；混乱，蒙混；拖着脚走
+968   ingredient       /inˈgriːdiənt/           n.     原料；要素；组成部分 adj. 构成组成部分的
+969   trident          /ˈtraidnt/               n.     三叉戟；[数] 三叉线；三齿鱼叉
+970   breadth          /bredθ/                  n.     宽度，幅度；宽宏
+971   debounce         /diːˈbaʊns/              n.     防反跳
+972   parser           /ˈpɑːsə/                 n.     [计] 分析程序；语法剖析程式
+973   parameter        /pəˈræmitə/              n.     参数；系数；参量
+974   derive           /diˈraiv/                vt.    源于；得自；获得 vi. 起源 n. （Derive）（法）德里夫（人名）
+975   servo            /ˈsəːvəu/                n.     伺服；伺服系统；随动系统 n. (Servo)人名；(意、芬、葡)塞尔沃
+976   bounce           /bauns/                  v.     弹起；反弹；蹦跳；把小孩放在膝上颠着玩；上下晃动；颠簸行进；蹦蹦跳跳地走；退回（支票）；试探地透露（主意）；退回（电子邮件）；解雇；逐出；威吓（某人）做；征求别人的看法；撞击 n. 弹跳；弹力；活力；（突然的）上升；十足的自信；（头发的）弹性；碰撞
+977   blink            /bliŋk/                  vt.    眨眼；使…闪烁 vi. 眨眼；闪烁 n. 眨眼；瞬间；闪光 n. (Blink)人名；(德)布林克
+978   taro             /ˈtɑːrəu/                n.     芋头，[园艺] 芋艿；(Taro)人名；(塞、肯、意)塔罗；(日)多吕 (姓)
+979   nap              /næp/                    n.     小睡，打盹儿；细毛；孤注一掷 vt. 使拉毛 vi. 小睡；疏忽 n. (Nap)人名；(朝、越)纳
+980   mutate           /ˈmjuːteit/              vi.    变化，产生突变 vt. 改变，使突变
+981   queue            /kjuː/                   n.     队列；长队；辫子 vi. 排队；排队等候 vt. 将…梳成辫子；使…排队
+982   yelp             /jelp/                   n.     （因兴奋、疼痛等）尖叫，大叫；狗吠 v. （因痛或害怕）叫喊；狗吠
+983   crayon           /ˈkreiən/                n.     蜡笔，有色粉笔 vt. 以蜡笔作画，用颜色粉笔画 n. (Crayon)人名；(英)克雷恩
+984   illicit          /iˈlisit/                adj.   违法的；不正当的
+985   interactive      /ˌintərˈæktiv/           adj.   交互式的；相互作用的
+986   noop             /nuːp/                   n.     肘部的骨性隆起；突出物，隆起物；野生黄莓果
+987   subscribe        /səbˈskraib/             vi.    订阅；捐款；认购；赞成；签署 vt. 签署；赞成；捐助
+988   mutable          /ˈmjuːtəbl/              adj.   可变的，易变的；反复无常的，用情不专的
+989   hydrate          /ˈhaidreit/              n.     水合物，水化物 v. （身体）补充水分；（使）水合；（使）成水合物
+990   scheduler        /ˈʃedjuːlə/              n.     计划员；时间调度员；程序机，调度机；调度程序；制表人
+991   thunk            /θʌŋk/                   n.     形实转换程序
+992   catalina         /ˌkætəˈliːnə/            n.     远程轰炸机 n. (Catalina)人名；(法、西)卡塔利娜；(英)卡塔莉娜
+993   forward          /ˈfɒːwəd/                adv.   向前地；按顺序地；迈向成功；进入显著的位置；向将来；提前；在（或向）船头 adj. 向前的；（交通工具）前面的；早的；迅速的；与将来有关的；鲁莽的；预先的 v. 发送；转寄；促进；运送 n. （运动队的）前锋；（货币的）期货协议 n. (Forward) （美、加、英、澳）福沃德（人名）
+994   jasmine          /ˈdʒæsmin/               n.     茉莉；淡黄色；(Jasmine)人名；(英)贾丝明
+995   invariant        /inˈvɛəəriənt/           adj.   不变的 n. [数] 不变量；[计] 不变式
+996   isomorphic       /ˌaisəuˈmɒːfik/          adj.   [物] 同构的；同形的
+997   partial          /ˈpɑːʃəl/                adj.   局部的；偏爱的；不公平的
+998   tag              /tæg/                    n.     标签；名称；结束语；附属物 vt. 给……加上标签；尾随，紧随；连接；起浑名 vi. 紧随 n. （Tag） 塔（人名）
+999   transition       /trænˈziʃən/             n.     过渡；转变；[分子生物] 转换；变调
+1000  approximately    /əˈprɒksimətli/          adv.   大约，近似地；近于
+1001  democrat         /ˈdeməkræt/              n.     民主党人；民主主义者；民主政体论者
+1002  parallel         /ˈpærəlel/               n.     平行线；对比 vt. 使…与…平行 adj. 平行的；类似的，相同的
+1003  occupy           /ˈɒkjupai/               vt.    占据，占领；居住；使忙碌
+1004  bulk             /bʌlk/                   n.     体积，容量；大多数，大部分；大块 vt. 使扩大，使形成大量；使显得重要 n. (Bulk)人名；(土)布尔克
+1005  renewal          /riˈnjuːəl/              n.     更新，恢复；复兴；补充；革新；续借；重申
+1006  colon            /ˈkəulən/                n.     [解剖] 结肠；冒号（用于引语、说明、例证等之前）；科郎（哥斯达黎加货币单位）
+1007  appreciate       /əˈpriːʃieit/            vt.    欣赏；感激；领会；鉴别 vi. 增值；涨价
+1008  cellular         /ˈseljulə/               adj.   细胞的；多孔的；由细胞组成的 n. 移动电话；单元
+1009  cantonese        /ˌkæntəˈniːz/            n.     广东话；广东人 adj. 广州的，广州人的
+1010  roam             /rəum/                   vi.    漫游，漫步；流浪
+1011  roam             /rəum/                   vt.    在…漫步，漫游；在…流浪
+1012  roam             /rəum/                   n.     漫步，漫游；流浪
+1013  ideal            /aiˈdiəl/                adj.   理想的；完美的；想象的；不切实际的 n. 理想；典范
+1014  episode          /ˈepisəud/               n.     一段经历；插曲；一段情节；（电视连续剧或广播的）一集；插话；有趣的事件
+1015  pseudo           /ˈsjuːdəu/               n.     伪君子；假冒的人 adj. 冒充的，假的
+1016  yarn             /jɑːn/                   n.     纱线；奇谈，故事 vt. 用纱线缠 vi. 讲故事
+1017  recall           /riˈkɒːl/                vt.    召回；回想起，记起；取消 n. 召回；回忆；撤消
+1018  rally            /ˈræli/                  v.     召集；（军队）重新集合；复原；价格回升；集结；联合；（使）重新振作；参加汽车拉力赛；对……善意打趣；嘲笑
+1019  rally            /ˈræli/                  n.     公众集会；汽车拉力赛；往返拍击；止跌回升；竞赛；(Rally) （美）拉利（人名）
+1020  punt             /pʌnt/                   n.     踢悬空球；平底船；下赌注者；(Punt)人名；(南非)蓬特
+1021  punt             /pʌnt/                   vt.    推掉工作; 踢悬空球
+1022  punt             /pʌnt/                   vi.    弃踢；撒手不干；乘方头平底船；下赌注
+1023  republican       /riˈpʌblikən/            adj.   共和国的；共和政体的；共和主义的；拥护共和政体的 n. 共和主义者
+1024  karma            /ˈkɑːmə/                 n.     （佛教、印度教的）羯磨，业；因果报应；气氛；(Karma) （美）卡尔马（人名）
+1025  custodial        /kʌˈstəudjəl/            adj.   保管的；保管人的
+1026  custodial        /kʌˈstəudjəl/            n.     圣物保管容器
+1027  atto             /ˈætəʊ/                  n.     阿（托），十之负十八次方 n. (Atto)人名；(英、德)阿托
+1028  greed            /griːd/                  n.     贪婪，贪心
+1029  radar            /ˈreidə/                 n.     雷达，无线电探测器；（Radar）拉达尔（人名）
+1030  nostalgia        /nɒsˈtældʒiə/            n.     乡愁；怀旧之情；怀乡病
+1031  swarm            /swɒːm/                  n.     一大群；蜂群；人群；一大群小型天体同时在空中出现
+1032  swarm            /swɒːm/                  v.     成群来回移动；蜂拥而至；挤满；爬；（蜜蜂）成群飞离蜂巢
+1033  prove            /pruːv/                  vt.    证明；检验；显示 vi. 证明是
+1034  imperative       /imˈperətiv/             adj.   必要的，不可避免的；紧急的；命令的，专横的；势在必行的；[语]祈使的
+1035  imperative       /imˈperətiv/             n.     必要的事；命令；需要；规则；[语]祈使语气
+1036  arbitrary        /ˈɑːbitrəri/             adj.   [数] 任意的；武断的；专制的
+1037  vault            /vɒːlt/                  n.     拱顶；撑竿跳；地下室；（银行的）保险库，金库 vi. 跳跃；成穹状弯曲 vt. 做成圆拱形；撑竿跳过
+1038  chai             /tʃai/                   n.     印度（奶）茶；混合茶；(Chai) （美、印尼、新）斋（人名）
+1039  wrapper          /ˈræpə/                  n.     包装材料；[包装] 包装纸；书皮
+1040  entire           /inˈtaiə/
+1041  generous         /ˈdʒenərəs/              adj.   慷慨的，大方的；宽宏大量的；有雅量的
+1042  polka            /ˈpəulkə/                n.     波尔卡舞；女用紧身短上衣；(Polka)人名；(捷、塞)波尔卡
+1043  auction          /ˈɒːkʃən/                n.     拍卖；（桥牌）叫牌阶段
+1044  auction          /ˈɒːkʃən/                v.     拍卖
+1045  ledger           /ˈledʒə/                 n.     总账，分户总账；[会计] 分类账；账簿；底账；（手脚架上的）横木；(Ledger)人名；(英)莱杰
+1046  jest             /dʒest/                  n.     笑话，俏皮话；玩笑
+1047  jest             /dʒest/                  vi.    开玩笑；嘲笑
+1048  jest             /dʒest/                  vt.    嘲笑
+1049  discord          /ˈdiskɒːd/               n.     不和；不调和；嘈杂声；(Discord)人名；(法)迪斯科尔
+1050  discord          /ˈdiskɒːd/               vi.    不一致；刺耳
+1051  slot             /slɒt/                   n.     （可投入东西的）狭长孔，狭槽；（在一系列事件中为某事安排的）时间，空档；（组织、团体等中的）位置，职位
+1052  slot             /slɒt/                   v.     把……投入窄孔中，把……放到指定位置；为……安排时间，安置； 与……融洽相处，适应（生活方式）；<非正式>（足球运动员）准确射门进球；鹿的足迹（slots）；【名】 （Slot）（英、荷）斯洛特（人名）；把……投入窄孔中，把……放到指定位置；为……安排时间，安置； 与……融洽相处，适应（生活方式）；<非正式>（足球运动员）准确射门进球；鹿的足迹（slots）
+1053  slot             /slɒt/                          【名】 （Slot）（英、荷）斯洛特（人名）
+1054  fungible         /ˈfʌndʒibl/              adj.   代替的；可取代的
+1055  fungible         /ˈfʌndʒibl/              n.     代替物
+1056  assert           /əˈsəːt/                 vt.    维护，坚持；断言；主张；声称
+1057  orphan           /ˈɒːfən/                 n.     孤儿；（印刷）孤行
+1058  orphan           /ˈɒːfən/                 v.     使成为孤儿
+1059  orphan           /ˈɒːfən/                 adj.   孤儿的，无双亲的
+1060  assertion        /əˈsəːʃən/               n.     断言，声明；主张，要求；坚持；认定
+1061  punk             /pʌnk/                   n.     废物；小阿飞；年轻无知的人；(Punk)人名；(匈)蓬克
+1062  punk             /pʌnk/                   adj.   朋客，崩客；无用的，低劣的
+1063  nonce            /nɒns/                   adj.   （词、表达）临时杜撰的；特定场合的
+1064  nonce            /nɒns/                   n.     目前；特定场合；亵童犯（非正式）；(Nonce) （法、美、意）农斯（人名）
+1065  enzyme           /ˈenzaim/                n.     [生化] 酶
+1066  count            /kaunt/                  v.     （按顺序）数数；计数，点数目；把……算入，包括；重要；被允许，被接受；看作，认为
+1067  count            /kaunt/                  n.     计算，总数；数数；量的计数；（被指控的）罪状，事项；论点，观点；伯爵；（纱线的）支数；【名】 （Count）（美）康特（人名）；计算，总数；数数；量的计数；（被指控的）罪状，事项；论点，观点；伯爵；（纱线的）支数
+1068  count            /kaunt/                         【名】 （Count）（美）康特（人名）
+1069  neo              /ˈniːəʊ/                 abbr.  近地轨道（near earth orbit）
+1070  neo              /ˈniːəʊ/                 n.     （Neo）人名；（东南亚国家华语）梁
+1071  pseudonymity     /ˌsjuːdəˈnimiti/         n.     使用假名
+1072  ville            /vɪl/                    n.     （法）城镇；（Ville）人名；（芬）维莱；（法）维尔
+1073  disclose         /disˈkləuz/              v.     透露，公开；揭开，使显露
+1074  detached         /diˈtætʃt/               adj.   超然的，不带感情的，客观的；单独的，分离的
+1075  detached         /diˈtætʃt/               v.     拆下，使分离；脱离，摆脱；派遣（detach 的过去式和过去分词形式）
+1076  slash            /slæʃ/                   v.     （用利器）砍，劈；大幅度削减，大大降低；严厉批评，抨击；猛力移动，袭击
+1077  slash            /slæʃ/                   n.     （用刀等）砍，劈；（长而窄的）伤口，砍痕；斜杠，斜线号；<英，非正式> 撒尿，小便；装饰性开叉；（喻）明亮的条纹（或色线）；<美> 残留枝桠；沼泽低地；削减；斜线；猛砍；砍痕；沼泽低地
+1078  polygon          /ˈpɒligən/               n.     多边形；多角形物体
+1079  flooding         /ˈflʌdiŋ/                n.     泛滥；产后出血
+1080  moonbeam         /ˈmuːnbiːm/              n.     月光
+1081  contribute       /kənˈtribjuːt/           v.     捐赠，捐助；（为……）做贡献；促成，是……的原因之一；撰稿，投稿；发表意见，提议
+1082  contribute       /kənˈtribjuːt/           vt.    贡献，出力；投稿；捐献
+1083  detach           /diˈtætʃ/                v.     拆下，使分离；脱离，摆脱；派遣，分派
+1084  puzzle           /ˈpʌzl/                  v.     使困惑，使迷惑；（因迷惑而）苦思，冥思苦想；（通过苦苦思索）解决（或弄清楚），理出头绪（puzzle sth. out）
+1085  puzzle           /ˈpʌzl/                  n.     测验智力（或知识）的游戏（或玩具，问题）；拼图游戏，拼图玩具；令人费解的人（或事物），谜
+1086  Perry            /ˈperi/                  n.     佩里（男子名）
+1087  from scratch                                     从零开始，白手起家
+1088  fictional scenario                               虚构情景：指在小说、电影、游戏等虚构作品中所描述的情景或场景，与现实世界不同。
+1089  Arabic numerals                                  阿拉伯数字
+1090  college essay                                    大学申请论文：申请美国大学时，通常需要提交的一篇关于个人经历、成长、兴趣等方面的文章，用以展示申请者的写作能力和个性特点。
+1091  top up                                           加满；充值
+1092  punch out                                        下班打卡
+1093  cycling distance                                 骑自行车的距离
+1094  get rid off                                      摆脱，去掉
+1095  shame on you                                     你太无耻
+1096  upper right corner                               【网络】上右角;；【翻译】右上角
+1097  pharmaceutical university                        药科大学
+1098  Vulnerability alerts
+1099  a number of                                      若干，一些；许多
+1100  correspond to                                    相当于…，符合于…
+1101  be cast to                                       转换为 被铸造成 被抛到
+1102  be applied to                                    应用于；施加于；用来表示
+1103  Straight To Number One
+1104  候选人                                            candidate
+1105  候选人                                            candidate
+1106  政权                                             regime；political power
+1107  递归                                             [数] recursion;；{数} recurrence
+1108  二次开发                                          secondary development
+1109  芝麻                                             [作物] sesame [作物] gingili [作物] gingeli Sesamum orientale Linn.
+1110  花生                                             peanut
+1111  对角线                                           [数] diagonal catercorner [数] diagonal line
+1112  发酵                                             fermentation
+1113  漏洞                                             loophole
+1114  漫画                                             cartoon；caricature
+1115  优惠券                                           discount coupon
+1116  配件                                             accessories;；[机] parts;；[机][电子] fittings;；mountings;；armature;
+1117  分别                                             respectively;；differentiate;
