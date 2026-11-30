@@ -1,4 +1,4 @@
-===P75
+===> P75 <===
 marvel              /'mɑːrvl/               n.      奇迹
                                             v.      vi.感到惊讶 vt.对…感到惊异
 shame               /ʃeɪm/                  n.      羞耻,羞愧; 憾事,带来耻辱的人
@@ -16,7 +16,7 @@ phase               /feɪz/                  n.      ①阶段,时期 ②(月亮
 level               /'levl/                 n.      水平线,水平面; 水平高度; 数量,强度; 水平,等级
                                             adj.    平的,水平的,平坦的; 同高度的; 同一程度的
                                             vt.     使平(坦); 变平; 使成平面; 变成平面
-===P82
+===> P82 <===
 toddler
 passenger
 linguistic
@@ -29,23 +29,24 @@ wonder
 egalitarian
 promoting                                            
 
-===P90
+===> P90 <===
 mere
 renaissance
 
-===P91
+===> P91 <===
 remind
-obscure
+obscure         /əb'skjʊr/      adj.    无名的; 鲜为人知的; 默默无闻的; 费解的, 晦涩的; 模糊的, 朦胧的; 不清楚的
+                                v.      遮掩; 遮蔽; 使不分明; 隐藏, 掩盖; 使难理解, 使晦涩
 treat
 intended to
 commitment
 reporter
-tend to
+tend to: vt. 倾向于(有助于, 易于, 引起, 造成, 势必), 往往…
 broadly
 elite
 conventional
 
-===P92
+===> P92 <===
 keep: 记录
 track
 trace
@@ -53,9 +54,9 @@ detailed
 died of
 assimilate
 
-===P93
+===> P93 <===
 cope
-cope with: 处理，应付
+cope with: 处理,应付
 obligation
 strain
 in the form of
@@ -68,4 +69,52 @@ humility
 argument
 reason
 opposite side
+
+===> P94 <===
+cross-check     /ˌkrɒs 'tʃek/   vt.     再确认; 再次复核; 交叉核对
+decline         /dɪ'klaɪn/      n.      下降, 减少, 衰退
+                                vt.&vi. 辞谢; 谢绝(邀请等)
+                                vi.     (太阳)落下
+former          /'fɔːrmər/      adj.    从前的,前者的; 前任的
+                                n.      模型,样板; 起形成作用的人                                
+formerly        /'fɔːrmərli/    adv.    以前; 原来
+last            /lɑːst/         vi.     延续,继续; 耐用; 经久  vt. 经受住,到…之后
+thoughtful      /'θɔːtfl/       adj.    沉思的,思考的; 体贴的,关心的        
+curve           /kɜːrv/         n.      曲线; 弯曲; 曲线球; 曲线图表
+                                vt.     使弯曲; 弯
+                                vi.     成曲形
+                                adj.    弯曲的; 曲线形的
+steep           /stiːp/         adj.    陡峭的; 夸大的; 不合理的; 急剧升降的
+                                vt.     浸; 泡; 使…充满
+                                vi.     泡; 沉浸
+                                n.      浸渍; 峭壁
+account for: 对…负有责任; 对…做出解释; 说明…的原因
+up to:       直到,相当于,胜任,该由...决定
+even            /'iːvn/         adv.    甚至,即使; 更加,愈加
+crude           /kruːd/         adj.    粗糙的; 粗鲁的; 天然的,未加工的; 粗略的
+                                n.      天然的物质; 原油
+mute            /mjuːt/         adj.    缄默的; 无声的; 哑的,不会说话的; (字母)不发音的
+                                n.      哑巴(乐器上的)弱音器
+                                vt.     消除(声音),减轻(声音)
+pump            /pʌmp/          vt.     用抽水机抽…; 打气
+                                n.      泵,抽水机; 打气筒
+                                vi.     抽水
+aim to: 旨在,为了
+objective       /əb'dʒektɪv/    n.      目标; 目的
+                                adj.    客观的; 不带偏见的
+tight           /taɪt/          adj.    牢的; 紧的; 紧身的,紧贴的; (安排)紧凑的,紧密的; 不漏的,不透的; 银根紧的,难借得到的
+purse           /pɜːrs/         n.      钱包,小钱袋; 金钱,财源
+                                vt.     皱起,缩拢
+realistic       /ˌriːə'lɪstɪk/  adj.    现实的, 实际可行的; 现实主义的
+alternative     /ɔːl'tɜːnətɪv/  adj.    可供选择的, 可供替代的（较常用以指两项而非多项之间的选择）; 不寻常的, 非传统性的; 非正统的
+                                n.      （尤指不同于平常事物的）可供选择的事物; 可供选择的解决办法; 替代物
+confuse         /kən'fjuːz/     vt.     使混乱; 使困惑
+confused        /kən'fjuːzd/    adj.    困惑的; 混乱的; 糊涂的
+                                v.      困惑（confuse的过去式）
+easily confused: 易混淆的                                
+mixture         /'mɪkstʃər/     n.      混合; 混合物; 混合剂
+skepticism      /'skeptɪsɪzəm/  n.      怀疑态度; 怀疑论
+optimism        /'ɑːptɪmɪzəm/   n.      乐观, 乐观主义
+optimistic      /ˌɒptɪ'mɪstɪk/  adj.    乐观的, 乐观主义的      
+pessimistic     /ˌpesɪ'mɪstɪk/  adj.    悲观的; 悲观主义的
 
