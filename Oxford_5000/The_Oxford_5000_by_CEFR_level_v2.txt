@@ -786,13 +786,13 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 758   	acquisition         	n.      	/ˌækwi'ziʃәn/           	获得, 获得物
 759   	acre                	n.      	/'eikә/                 	英亩
 760   	activation          	n.      	/ækti'veiʃәn/           	活化, 激活
-761   	activist            	n.      	/'æktivist/             	激进主义分子
+761   	activist            	n.      	/'æktivist/             	积极分子; 激进主义分子
 762   	acute               	adj.    	/ә'kju:t/               	尖锐的, 敏锐的, 激烈的, 严重的, 急性的
 763   	adaptation          	n.      	/ˌædæp'teiʃәn/          	适应, 改编, 改编本
 764   	adhere              	v.      	/әd'hiә/                	依附, 粘着, 坚持, 追随, 拥护, 使粘附
 765   	adjacent            	adj.    	/ә'dʒeisәnt/            	毗连的, 邻近的, 连接的
 766   	adjustment          	n.      	/ә'dʒʌstmәnt/           	调整, 调节, 校正
-767   	administer          	v.      	/әd'ministә/            	管理, 料理, 执行, 执行遗产管理人的职责, 给予帮助
+767   	administer          	v.      	/әd'ministә/            	管理, 支配; 给予; 执行, 实施
 768   	administrative      	adj.    	/әd'ministrәtiv/        	管理的, 行政的
 769   	administrator       	n.      	/әd'ministreitә/        	管理人, 行政官
 770   	admission           	n.      	/әd'miʃәn/              	准许进入, 入场费, 录用, 承认
@@ -813,18 +813,18 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 785   	alert               	adj.    	/ә'lә:t/                	警觉的, 灵敏的, 留心的
 786   	alien               	adj.    	/'eiljәn/               	外国的, 相异的
 787   	align               	v.      	/ә'lain/                	排列, 排成一行, 结盟, 使结盟, 使成一行, 校正
-788   	alignment           	n.      	/ә'lainmәnt/            	队列, 结盟, 校正
+788   	alignment           	n.      	/ә'lainmәnt/            	排成直线; 队列, 结盟, 校正
 789   	alike               	adv.    	/ә'laik/                	一样, 以同样的方式
 790   	alike               	adj.    	/ә'laik/                	相似的, 同样的
 791   	allegation          	n.      	/ˌæli'geiʃәn/           	断言, 主张, 申辩
 792   	allege              	v.      	/ә'ledʒ/                	宣称, 主张, 提出, 断言
 793   	allegedly           	adv.    	/ә'ledʒidli/            	依其申述
 794   	alliance            	n.      	/ә'laiәns/              	联盟, 联合
-795   	allocate            	v.      	/'ælәukeit/             	分派, 分配
-796   	allocation          	n.      	/ˌælәu'keiʃәn/          	配置, 分配, 拨给
-797   	allowance           	n.      	/ә'lauәns/              	津贴, 零用钱, 限额, 折扣, 允许
-798   	ally                	n.      	/'ælaiˌ ә'lai/          	同盟者, 同盟国, 助手
-799   	aluminium           	n.      	/ˌælju'miniәm/          	铝
+795   	allocate            	v.      	/'æləkeɪt/               	分派, 分配
+796   	allocation          	n.      	/ˌælə'keɪʃn/            	配置, 分配, 拨给
+797   	allowance           	n.      	/ә'lauәns/              	津贴, 补助, 零用钱
+798   	ally                	n.      	/'ælaɪ/                   	同盟国, 同盟者, 助手, 伙伴
+799   	aluminium           	n.      	/ˌæljə'mɪniəm/          	铝
 800   	amateur             	adj.    	/'æmәtә/                	业余的; 非专业的
 801   	amateur             	n.      	/'æmәtә/                	业余爱好者, 外行, 爱好者
 802   	ambassador          	n.      	/æm'bæsәdә/             	大使
@@ -834,20 +834,20 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 806   	analogy             	n.      	/ә'nælәdʒi/             	相似, 类似
 807   	anchor              	n.      	/'æŋkә/                 	锚
 808   	angel               	n.      	/'eindʒәl/              	天使, 守护神, 善人
-809   	anonymous           	adj.    	/ә'nɒnimәs/             	姓氏不详的, 无名的, 无特色的
-810   	apparatus           	n.      	/ˌæpә'reitәs/           	装置, 器具, 器官
+809   	anonymous           	adj.    	/ә'nɒnimәs/             	无名的, 不具名的; 匿名的
+810   	apparatus           	n.      	/ˌæpә'reitәs/           	运动器械,器具,仪器; 机构,组织; 器官
 811   	appealing           	adj.    	/ә'pi:liŋ/              	有感染力的, 动人的, 恳求的
-812   	appetite            	n.      	/'æpitait/              	食欲, 欲望, 爱好
-813   	applaud             	v.      	/ә'plɒ:d/               	拍手喝彩, 称赞, 赞同
-814   	applicable          	adj.    	/'æplikәbl/             	合适的, 可应用的
-815   	appoint             	v.      	/ә'pɒint/               	任命, 指定, 下令
+812   	appetite            	n.      	/'æpitait/              	欲望; 胃口, 食欲
+813   	applaud             	v.      	/ә'plɒ:d/               	向…喝彩; 赞同; 称赞
+814   	applicable          	adj.    	/'æplikәbl/             	适当的, 合适的
+815   	appoint             	v.      	/ә'pɒint/               	任命; 指定; 约定
 816   	appreciation        	n.      	/әˌpri:ʃi'eiʃәn/        	感激, 赏识, 鉴别
-817   	arbitrary           	adj.    	/'ɑ:bitrәri/            	任意的, 武断的, 专治的, 霸道的
+817   	arbitrary           	adj.    	/'ɑ:bitrәri/            	随意的, 主观的; 专横的, 独断专行的
 818   	architectural       	adj.    	/ˌɑ:ki'tektʃәrәl/       	有关建筑的, 建筑学的
 819   	archive             	n.      	/'ɑ:kaiv/               	档案馆, 档案文件
-820   	arena               	n.      	/ә'ri:nә/               	角斗场, 舞台, 场地
-821   	arguably            	adv.    	/'ɑ:ɡjuәbli/            	可论证地; 可争辩地; 正如可提出证据加以证明的那样地
-822   	arm                 	v.      	/ɑ:m/                   	武装, 装备, 武装起来
+820   	arena               	n.      	/ә'ri:nә/               	角斗场, 竞技场; 舞台, 场地
+821   	arguably            	adv.    	/'ɑːrɡjuəbli/            	可论证地; 可争辩地; 正如可提出证据加以证明的那样地
+822   	arm                 	v.      	/ɑ:m/                   	武装起来; 武装, 备战
 823   	array               	n.      	/ә'rei/                 	排列, 衣服, 大批, 军队
 824   	articulate          	v.      	/ɑ:'tikjulit/           	明白地说, 以关节连接, 使成为系统的整体
 825   	ash                 	n.      	/æʃ/                    	灰, 灰烬
