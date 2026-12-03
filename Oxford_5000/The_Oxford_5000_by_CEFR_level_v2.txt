@@ -1,6 +1,6 @@
 # 牛津 5000 常用中文释义学习版
-# 词目和词性沿用原表；释义按词性筛选，少数词条手工补充或按括注消歧。
-# 音标优先沿用 ECDICT 词库原记法（部分为字母式转写，并非统一 IPA）；缺项以常见英式 IPA 补录。
+# 词目和词性沿用原表; 释义按词性筛选,少数词条手工补充或按括注消歧。
+# 音标优先沿用 ECDICT 词库原记法（部分为字母式转写,并非统一 IPA）; 缺项以常见英式 IPA 补录。
 # 释义参考 ECDICT（MIT）：https://github.com/skywind3000/ECDICT
 # ECDICT license notice
 # MIT License
@@ -24,7 +24,7 @@
 # LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
-# 多词性词条按词性拆分为独立行；音标内的句点按 ˌ 处理，并以 /…/ 包围。
+# 多词性词条按词性拆分为独立行; 音标内的句点按 ˌ 处理,并以 /…/ 包围。
 No.   	Word                	POS     	IPA                     	Common Chinese Definitions
 1     	absorb              	v.      	/әb'sɒ:b/               	吸收, 使全神贯注, 同化, 买进, 理解, 承受, 忍受, 承担
 2     	abstract            	adj.    	/'æbstrækt/             	抽象的, 深奥的
@@ -690,7 +690,7 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 662   	tendency            	n.      	/'tendәnsi/             	趋向, 倾向
 663   	tension             	n.      	/'tenʃәn/               	紧张, 不安, 拉紧, 张力, 压力, 电压
 664   	terminal            	n.      	/'tә:minәl/             	终端机, 终点, 末端, 极限, 终点站
-665   	terms               	n.      	/tɜːmz/                 	条款; 地位，关系; 措辞; 术语; 价钱
+665   	terms               	n.      	/tɜːmz/                 	条款; 地位,关系; 措辞; 术语; 价钱
 666   	terribly            	adv.    	/'terәbli/              	可怕地, 甚为, 非常
 667   	terrify             	v.      	/'terifai/              	使恐惧, 恐吓
 668   	territory           	n.      	/'teritәri/             	领土, 领地, 版图, 地区, 活动范围
@@ -719,7 +719,7 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 691   	transportation      	n.      	/ˌtrænspә'teiʃәn/       	运输, 输送, 交通车辆
 692   	trap                	v.      	/træp/                  	设圈套, 设陷阱, 诱捕, 诱骗, 抓住, 使受限制
 693   	trap                	n.      	/træp/                  	圈套, 陷阱, 诡计, 存水弯
-694   	treasure            	n.      	/'treʒә/                	金银财宝, 宝藏; 珍宝，贵重物品; 不可多得的人才
+694   	treasure            	n.      	/'treʒә/                	金银财宝, 宝藏; 珍宝,贵重物品; 不可多得的人才
 695   	tribe               	n.      	/traib/                 	部落, 宗族, 一伙, [生]族
 696   	trigger             	v.      	/'trigә/                	触发, 发射, 引起, 松开扳柄
 697   	trillion            	num. 	    /'triljәn/              	一万亿（10¹²）; （比喻）大量
@@ -848,7 +848,7 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 820   	arena               	n.      	/ә'ri:nә/               	角斗场, 竞技场; 舞台, 场地
 821   	arguably            	adv.    	/'ɑːrɡjuəbli/            	可论证地; 可争辩地; 正如可提出证据加以证明的那样地
 822   	arm                 	v.      	/ɑ:m/                   	武装起来; 武装, 备战
-823   	array               	n.      	/ә'rei/                 	排列, 衣服, 大批, 军队
+823   	array               	n.      	/ә'rei/                 	衣服; 排列,列阵; 大批,一系列; [计]数组,阵列
 824   	articulate          	v.      	/ɑ:'tikjulit/           	明白地说, 以关节连接, 使成为系统的整体
 825   	ash                 	n.      	/æʃ/                    	灰, 灰烬
 826   	aspiration          	n.      	/ˌæspә'reiʃәn/          	热望, 志向, 渴望
@@ -856,14 +856,14 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 828   	assassination       	n.      	/әˌsæsi'neiʃәn/         	暗杀
 829   	assault             	n.      	/ә'sɒ:t/                	攻击, 袭击
 830   	assault             	v.      	/ә'sɒ:t/                	袭击, 攻击, 发动攻击
-831   	assemble            	v.      	/ә'sembl/               	集合, 收集, 装配, 集合
-832   	assembly            	n.      	/ә'sembli/              	与会者, 集会, 装配, 组件
+831   	assemble            	v.      	/ә'sembl/               	集合, 聚集, 收集, 装配
+832   	assembly            	n.      	/ә'sembli/              	装配; 集会,集合
 833   	assert              	v.      	/ә'sә:t/                	主张, 坚称, 断言
 834   	assertion           	n.      	/ә'sә:ʃәn/              	断言, 主张
 835   	assurance           	n.      	/ә'ʃuәrәns/             	保证, 把握, 信心, 保险
-836   	asylum              	n.      	/ә'sailәm/              	庇护, 收容所
+836   	asylum              	n.      	/ә'sailәm/              	庇护, 收容所, 救济院
 837   	atrocity            	n.      	/ә'trɒsiti/             	残暴, 凶恶, 暴行
-838   	attain              	v.      	/ә'tein/                	达到, 获得, 达到
+838   	attain              	v.      	/ә'tein/                	达到，实现; 获得; 到达
 839   	attendance          	n.      	/ә'tendәns/             	出席, 出席的人数, 照料
 840   	attorney            	n.      	/ә'tә:ni/               	代理人, 律师
 841   	attribute           	v.      	/ә'tribju:t/            	把...归于, 认为...属于
@@ -871,32 +871,32 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 843   	audit               	n.      	/'ɒ:dit/                	审计, 查帐
 844   	authentic           	adj.    	/ɒ:'θentik/             	可靠的, 可信的, 真正的
 845   	authorize           	v.      	/'ɒ:θәraiz/             	授权, 批准, 委托
-846   	auto                	n.      	/'ɒ:tәu/                	汽车
+846   	auto                	n.      	/'ɒ:tәu/                	〈美〉汽车
 847   	autonomy            	n.      	/ɒ:'tɒnәmi/             	自治, 自治权
 848   	availability        	n.      	/әˌveilә'biliti/        	有效性, 可利用性, 可利用的人
-849   	await               	v.      	/ә'weit/                	等候, 等待着
+849   	await               	v.      	/ә'weit/                	等候,等待; 期待
 850   	backdrop            	n.      	/'bækdrɒp/              	背景幕, 背景
-851   	backing             	n.      	/'bækiŋ/                	后退, 衬背, 后援, 支持者
-852   	backup              	n.      	/'bækʌp/                	倒车, 后退, 后援, 支持, 阻塞
-853   	bail                	n.      	/beil/                  	保释, 拎环, 杓, 栅栏
-854   	ballot              	n.      	/'bælәt/                	投票, 投票用纸, 抽签
-855   	banner              	n.      	/'bænә/                 	旗帜
+851   	backing             	n.      	/'bækiŋ/                	后退; 支持; 支持者; 衬背
+852   	backup              	n.      	/'bækʌp/                	支持; 后援; 阻塞
+853   	bail                	n.      	/beil/                  	保释，保释人; 保释金;  拎环, 杓, 栅栏
+854   	ballot              	n.      	/'bælәt/                	投票表决, 选举; 选票, 投票纸
+855   	banner              	n.      	/'bænә/                 	旗帜，横幅; 标语
 856   	bare                	adj.    	/bєә/                   	赤裸的, 缺少的, 无遮蔽的, 坦率的
-857   	barrel              	n.      	/'bærәl/                	桶
-858   	bass1               	n.      	/bæs/                   	低沉的声音, 男低音, 椴树
-859   	bat                 	v.      	/bæt/                   	用球棒打, 眨眼
+857   	barrel              	n.      	/'bærәl/                	桶; 枪管，炮管
+858   	bass                   	n.      	/bæs/                   	低沉的声音, 男低音, 鲈鱼, 椴树
+859   	bat                 	v.      	/bæt/                   	用球板击球, 用球棒击球; 眨眼
 860   	battlefield         	n.      	/'bætlfi:ld/            	战场, 沙场
 861   	bay                 	n.      	/bei/                   	海湾, 狗吠声, 月桂
 862   	beam                	n.      	/bi:m/                  	横梁, 杆, 光线, 容光焕发
-863   	beast               	n.      	/bi:st/                 	畜生, 动物, 野兽, 兽性
-864   	behalf              	n.      	/bi'hɑ:f/               	利益, 方面
-865   	beloved             	adj.    	/bi'lʌvd/               	心爱的
-866   	bench               	n.      	/bentʃ/                 	长椅子
+863   	beast               	n.      	/bi:st/                 	野兽; 畜生，人面兽心的人, 兽性
+864   	behalf              	n.      	/bi'hɑ:f/               	方面, 利益, 赞同
+865   	beloved             	adj.    	/bi'lʌvd/               	心爱的, 挚爱的
+866   	bench               	n.      	/bentʃ/                 	长凳; 工作台; 练习台; 运动员休息区; 替补队员席; 法官席; 议员席
 867   	benchmark           	n.      	/ˈbentʃmɑːk/            	基准; 衡量标准
 868   	beneath             	prep.   	/bi'ni:θ/               	在...下方
-869   	beneficiary         	n.      	/ˌbeni'fiʃәri/          	受惠者, 受益人
-870   	betray              	v.      	/bi'trei/               	出卖, 背叛, 辜负, 暴露
-871   	bind                	v.      	/baind/                 	绑, 约束, 装订, 包扎, 使结合, 凝固, 有约束力
+869   	beneficiary         	n.      	/ˌbeni'fiʃәri/          	受益者, 受惠者; 受俸牧师，受俸神职人员
+870   	betray              	v.      	/bi'trei/               	背叛; 出卖; 泄露(秘密); 露出…迹象
+871   	bind                	v.      	/baind/                 	捆绑, 捆扎; 约束, 装订, 包扎; 使结合
 872   	biography           	n.      	/bai'ɒgrәfi/            	传记
 873   	bishop              	n.      	/'biʃәp/                	主教, (国际象棋中的)象, 热果子酒
 874   	bizarre             	adj.    	/bi'zɑ:/                	奇异的
