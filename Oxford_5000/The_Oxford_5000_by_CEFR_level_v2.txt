@@ -863,7 +863,7 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 835   	assurance           	n.      	/ә'ʃuәrәns/             	保证, 把握, 信心, 保险
 836   	asylum              	n.      	/ә'sailәm/              	庇护, 收容所, 救济院
 837   	atrocity            	n.      	/ә'trɒsiti/             	残暴, 凶恶, 暴行
-838   	attain              	v.      	/ә'tein/                	达到，实现; 获得; 到达
+838   	attain              	v.      	/ә'tein/                	达到, 实现; 获得; 到达
 839   	attendance          	n.      	/ә'tendәns/             	出席, 出席的人数, 照料
 840   	attorney            	n.      	/ә'tә:ni/               	代理人, 律师
 841   	attribute           	v.      	/ә'tribju:t/            	把...归于, 认为...属于
@@ -878,23 +878,23 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 850   	backdrop            	n.      	/'bækdrɒp/              	背景幕, 背景
 851   	backing             	n.      	/'bækiŋ/                	后退; 支持; 支持者; 衬背
 852   	backup              	n.      	/'bækʌp/                	支持; 后援; 阻塞
-853   	bail                	n.      	/beil/                  	保释，保释人; 保释金;  拎环, 杓, 栅栏
+853   	bail                	n.      	/beil/                  	保释, 保释人; 保释金;  拎环, 杓, 栅栏
 854   	ballot              	n.      	/'bælәt/                	投票表决, 选举; 选票, 投票纸
-855   	banner              	n.      	/'bænә/                 	旗帜，横幅; 标语
+855   	banner              	n.      	/'bænә/                 	旗帜, 横幅; 标语
 856   	bare                	adj.    	/bєә/                   	赤裸的, 缺少的, 无遮蔽的, 坦率的
-857   	barrel              	n.      	/'bærәl/                	桶; 枪管，炮管
+857   	barrel              	n.      	/'bærәl/                	桶; 枪管, 炮管
 858   	bass                   	n.      	/bæs/                   	低沉的声音, 男低音, 鲈鱼, 椴树
 859   	bat                 	v.      	/bæt/                   	用球板击球, 用球棒击球; 眨眼
 860   	battlefield         	n.      	/'bætlfi:ld/            	战场, 沙场
 861   	bay                 	n.      	/bei/                   	海湾, 狗吠声, 月桂
 862   	beam                	n.      	/bi:m/                  	横梁, 杆, 光线, 容光焕发
-863   	beast               	n.      	/bi:st/                 	野兽; 畜生，人面兽心的人, 兽性
+863   	beast               	n.      	/bi:st/                 	野兽; 畜生, 人面兽心的人, 兽性
 864   	behalf              	n.      	/bi'hɑ:f/               	方面, 利益, 赞同
 865   	beloved             	adj.    	/bi'lʌvd/               	心爱的, 挚爱的
 866   	bench               	n.      	/bentʃ/                 	长凳; 工作台; 练习台; 运动员休息区; 替补队员席; 法官席; 议员席
 867   	benchmark           	n.      	/ˈbentʃmɑːk/            	基准; 衡量标准
 868   	beneath             	prep.   	/bi'ni:θ/               	在...下方
-869   	beneficiary         	n.      	/ˌbeni'fiʃәri/          	受益者, 受惠者; 受俸牧师，受俸神职人员
+869   	beneficiary         	n.      	/ˌbeni'fiʃәri/          	受益者, 受惠者; 受俸牧师, 受俸神职人员
 870   	betray              	v.      	/bi'trei/               	背叛; 出卖; 泄露(秘密); 露出…迹象
 871   	bind                	v.      	/baind/                 	捆绑, 捆扎; 约束, 装订, 包扎; 使结合
 872   	biography           	n.      	/bai'ɒgrәfi/            	传记
@@ -913,10 +913,10 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 885   	boom                	n.      	/bu:m/                  	繁荣, 隆隆声
 886   	bounce              	v.      	/bauns/                 	反跳, 弹跳, 使跳回, 撞击
 887   	boundary            	n.      	/'baundri/              	边界, 分界线
-888   	bow1                	v.      	/bәu/                   	用弓拉琴, 弯成弓形
-889   	bow1                	n.      	/bau/                   	弓, 眼睛框, 鞠躬, 屈服
-890   	breach              	n.      	/bri:tʃ/                	裂口, 违背, 破坏, 违反, 突破, 破裂
-891   	breach              	v.      	/bri:tʃ/                	攻破, 突破, 跳出水面
+888   	bow                 	v.      	/bәu/                   	鞠躬, 弯腰; 俯首,服从; 用弓拉琴,弯成弓形
+889   	bow                 	n.      	/bau/                   	弓,琴弓,弓形,弓形物; 鞠躬; 船头,船首
+890   	breach              	n.      	/bri:tʃ/                	破坏, 违反; 破裂, 不和; 缺口, 裂口
+891   	breach              	v.      	/bri:tʃ/                	攻破, 破坏, 违反
 892   	breakdown           	n.      	/'breikdaun/            	崩溃, 故障
 893   	breakthrough        	n.      	/'breikθru:/            	突破
 894   	breed               	v.      	/bri:d/                 	养育, 引起, 饲养, 繁殖
@@ -951,57 +951,57 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 923   	cease               	v.      	/si:s/                  	停止, 终了
 924   	cemetery            	n.      	/'semitәri/             	墓地, 公墓
 925   	chamber             	n.      	/'tʃeimbә/              	室, 房间, 枪膛
-926   	chaos               	n.      	/'keiɒs/                	大混乱, 混沌
-927   	characterize        	v.      	/'kærәktәraiz/          	描绘...的特性, 刻划...的性格
-928   	charm               	n.      	/tʃɑ:m/                 	吸引力, 魔力, 符咒
-929   	charter             	n.      	/'tʃɑ:tә/               	特许状, 执照, 宪章
-930   	chronic             	adj.    	/'krɒnik/               	慢性的, 习惯性的
-931   	chunk               	n.      	/tʃʌŋk/                 	大块, 矮胖的人(或物)
+926   	chaos               	n.      	/'keɪɒs/                	混沌, 混乱
+927   	characterize        	v.      	/'kærәktәraiz/          	是…的特征, 以…为特征; 描述(人或物)的特性, 描绘
+928   	charm               	n.      	/tʃɑ:m/                 	魅力, 吸引力; 魔力, 魔法, 咒语
+929   	charter             	n.      	/'tʃɑːrtər/               	特许状, 执照, 宪章
+930   	chronic             	adj.    	/'krɒnik/               	慢性的; 长期的; 习惯性的
+931   	chunk               	n.      	/tʃʌŋk/                 	大块; 矮胖的人或物
 932   	circulate           	v.      	/'sә:kjuleit/           	(使)流通, (使)循环, (使)传播
-933   	circulation         	n.      	/ˌsә:kju'leiʃәn/        	流通, 循环, 发行量
-934   	citizenship         	n.      	/'sitizәnʃip/           	国籍, 市民权, 市民的身份
-935   	civic               	adj.    	/'sivik/                	市的, 市民的, 公民的
-936   	civilian            	n.      	/si'viljәn/             	平民, 民法专家
-937   	civilian            	adj.    	/si'viljәn/             	平民的, 百姓的, 民用的
-938   	clarity             	n.      	/'klærәti/              	清楚, 明晰
-939   	clash               	n.      	/klæʃ/                  	冲突, 撞击声, 抵触
-940   	classification      	n.      	/ˌklæsifi'keiʃәn/       	分类, 分级
-941   	cling               	v.      	/kliŋ/                  	粘紧, 附着, 紧贴, 坚持
-942   	clinical            	adj.    	/'klinikәl/             	临床的, 门诊部的
-943   	closure             	n.      	/'klәuʒә/               	关闭
-944   	cluster             	n.      	/'klʌstә/               	串, 丛, 群, 簇
+933   	circulation         	n.      	/ˌsә:kju'leiʃәn/        	流通, 循环, 传播, 发行量
+934   	citizenship         	n.      	/'sitizәnʃip/           	公民的权利与义务; 公民权; 市民权; 公民(或市民)身份; 个人的品德表现
+935   	civic               	adj.    	/'sivik/                	城市的, 公民的, 市民的
+936   	civilian            	n.      	/si'viljәn/             	平民, 老百姓
+937   	civilian            	adj.    	/si'viljәn/             	民用的, 平民的
+938   	clarity             	n.      	/'klærәti/              	清楚, 明晰; 透明
+939   	clash               	n.      	/klæʃ/                  	冲突, 撞击声; 不协调, 冲突, 抵触
+940   	classification      	n.      	/ˌklæsifi'keiʃәn/       	分类, 分级; 类别, 种类, 门类
+941   	cling               	v.      	/kliŋ/                  	坚持, 墨守; 紧贴; 附着
+942   	clinical            	adj.    	/'klinikәl/             	诊所的,医院的,临床的; 冷静的,客观的,超然的
+943   	closure             	n.      	/'klәuʒә/               	关闭; 终止, 结束
+944   	cluster             	n.      	/'klʌstә/               	(果实、花等的)串, 簇; (人、物等的)群, 组
 945   	coalition           	n.      	/ˌkәuә'liʃәn/           	结合体, 结合, 联合
 946   	coastal             	adj.    	/'kәustәl/              	海岸的, 沿海的, 沿岸的
-947   	cocktail            	n.      	/'kɒkteil/              	鸡尾酒, 开味品
-948   	cognitive           	adj.    	/'kɒgnitiv/             	认知的, 认识的
-949   	coincide            	v.      	/ˌkәuin'said/           	一致, 符合
+947   	cocktail            	n.      	/'kɒkteɪl/              	鸡尾酒; 餐前开胃菜, 开胃品; 混合物
+948   	cognitive           	adj.    	/'kɒgnitiv/             	认知的, 认识能力的
+949   	coincide            	v.      	/ˌkəʊɪn'saɪd/           	一致, 符合; 同时发生
 950   	collaborate         	v.      	/kә'læbәreit/           	合作, 勾结
-951   	collaboration       	n.      	/kәˌlæbә'ræʃәn/         	合作, 勾结
-952   	collective          	adj.    	/kә'leiktiv/            	集体的, 聚集的, 共同的
+951   	collaboration       	n.      	/kәˌlæbә'ræʃәn/         	合作, 协作; 勾结, 通敌
+952   	collective          	adj.    	/kә'leiktiv/            	集体的, 共同的, 共有的
 953   	collision           	n.      	/kә'liʒәn/              	碰撞, 冲突, 抵触
-954   	colonial            	adj.    	/kә'lәunjәl/            	殖民的, 殖民地的
+954   	colonial            	adj.    	/kә'lәunjәl/            	殖民的, 殖民地的, 拥有殖民地的, 殖民主义者的
 955   	columnist           	n.      	/'kɒlәmist/             	专栏作家
 956   	combat              	n.      	/'kɒmbæt/               	争斗, 战斗
 957   	combat              	v.      	/'kɒmbæt/               	战斗, 争斗, 与...战斗, 与...斗争
-958   	commence            	v.      	/kә'mens/               	(使)开始, 得学位
-959   	commentary          	n.      	/'kɒmәntәri/            	注释, 评论, 说明
+958   	commence            	v.      	/kә'mens/               	使……开始; 使……得学位
+959   	commentary          	n.      	/'kɒmәntәri/            	实况报道, 解说词; 评论; 评注
 960   	commentator         	n.      	/'kɔmenteitә/           	评论员, 实况广播员, 注释者, 时事评论员
 961   	commerce            	n.      	/'kɒmә:s/               	商业, 商务, 贸易
-962   	commissioner        	n.      	/kә'miʃәnә/             	委员, 理事, 行政长官
-963   	commodity           	n.      	/kә'mɒditi/             	农产品, 商品, 有用的物品
-964   	communist           	adj.    	/'kɒmjunist/            	共产主义的; 共产党的
-965   	companion           	n.      	/kәm'pænjәn/            	朋友, 陪伴, 指南, 升降口围罩
-966   	comparable          	adj.    	/'kɒmpәrәbl/            	可比较的, 比得上的
+962   	commissioner        	n.      	/kә'miʃәnә/             	专员, 长官, 委员
+963   	commodity           	n.      	/kә'mɒditi/             	商品, 货物; 有用的东西
+964   	communist           	adj.    	/'kɒmjunist/            	共产主义的, 信仰共产主义的; 共产党的
+965   	companion           	n.      	/kәm'pænjәn/            	朋友, 陪伴; 成双成对的物品之一
+966   	comparable          	adj.    	/'kɒmpәrәbl/            	类似的, 同类的, 相当的; 可比较的, 比得上的
 967   	compassion          	n.      	/kәm'pæʃәn/             	同情, 怜悯
-968   	compel              	v.      	/kәm'pel/               	强迫, 迫使
-969   	compelling          	adj.    	/kәm'peliŋ/             	强制的, 强迫性的, 激发兴趣的
-970   	compensate          	v.      	/'kɒmpenseit/           	偿还, 补偿, 付报酬
-971   	compensation        	n.      	/ˌkɒmpen'seiʃәn/        	补偿, 赔偿金, 工资
-972   	competence          	n.      	/'kɒmpitәns/            	胜任, 职称, 能力
-973   	competent           	adj.    	/'kɒmpitәnt/            	能干的, 胜任的, 有效的, 足够的
+968   	compel              	v.      	/kәm'pel/               	强迫, 迫使, 使不得不
+969   	compelling          	adj.    	/kәm'peliŋ/             	引人入胜的,扣人心弦的; 非常强烈的, 不可抗拒的; 令人信服的, 有说服力的
+970   	compensate          	v.      	/'kɑːmpenseɪt/           	偿还, 补偿, 付报酬
+971   	compensation        	n.      	/ˌkɒmpen'seiʃәn/        	补偿[赔偿]物, 补偿[赔偿]金
+972   	competence          	n.      	/'kɒmpitәns/            	能力, 技能; (法院的)权限, 管辖权
+973   	competent           	adj.    	/'kɒmpitәnt/            	有能力的, 能胜任的
 974   	compile             	v.      	/kәm'pail/              	编译, 编辑, 编纂, 收集
-975   	complement          	v.      	/'kɒmplimәnt/           	补充, 补足
-976   	complexity          	n.      	/kәm'pleksiti/          	复杂, 复杂性, 复杂的事物
+975   	complement          	v.      	/'kɒmplimәnt/           	补足, 补充
+976   	complexity          	n.      	/kәm'pleksiti/          	复杂, 复杂性, 错综复杂的状态, 复杂的事物
 977   	compliance          	n.      	/kәm'plaiәns/           	遵从, 顺从, 屈从
 978   	complication        	n.      	/ˌkɒmpli'keiʃәn/        	复杂化, 复杂情况
 979   	comply              	v.      	/kәm'plai/              	顺从, 依从
