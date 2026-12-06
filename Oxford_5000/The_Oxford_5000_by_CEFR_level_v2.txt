@@ -899,58 +899,58 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 871   	bind                	v.      	/baind/                 	捆绑, 捆扎; 约束, 装订, 包扎; 使结合
 872   	biography           	n.      	/bai'ɒgrәfi/            	传记
 873   	bishop              	n.      	/'biʃәp/                	主教, (国际象棋中的)象, 热果子酒
-874   	bizarre             	adj.    	/bi'zɑ:/                	奇异的
-875   	blade               	n.      	/bleid/                 	叶片, 刀锋, 刀口, 剑
-876   	blast               	n.      	/blæst/                 	一阵风, 爆炸, 枯萎病
-877   	blast               	v.      	/blæst/                 	炸, 使枯萎, 炸, 猛攻, 猛烈抨击, 枯萎
-878   	bleed               	v.      	/bli:d/                 	流血, 悲痛, 渗出, 使出血, 榨取
-879   	blend               	v.      	/blend/                 	混合
-880   	blend               	n.      	/blend/                 	混合
-881   	bless               	v.      	/bles/                  	祝福, 祈佑, 使神圣化
-882   	blessing            	n.      	/'blesiŋ/               	祝福
+874   	bizarre             	adj.    	/bi'zɑ:r/                	奇异的（指态度, 容貌, 款式等）
+875   	blade               	n.      	/bleid/                 	刀片, 刀锋; 叶片; 剑
+876   	blast               	n.      	/blæst/                 	爆炸; 冲击波; 一阵
+877   	blast               	v.      	/blæst/                 	vi.猛攻  vt.使枯萎; 损害; 爆炸
+878   	bleed               	v.      	/bli:d/                 	vi.流血; 渗出; 悲痛  vt.使出血; 榨取
+879   	blend               	v.      	/blend/                 	vt. & vi. (使)混合, (使)混杂
+880   	blend               	n.      	/blend/                 	混合, 混合物
+881   	bless               	v.      	/bles/                  	祝福; 保佑; 赞美
+882   	blessing            	n.      	/'blesiŋ/               	(上帝的)祝福; 赐福, 保佑; 恩典
 883   	boast               	v.      	/bәust/                 	吹牛, 自夸, 夸口说, 自恃有
-884   	bonus               	n.      	/'bәunәs/               	奖金, 红利
-885   	boom                	n.      	/bu:m/                  	繁荣, 隆隆声
-886   	bounce              	v.      	/bauns/                 	反跳, 弹跳, 使跳回, 撞击
-887   	boundary            	n.      	/'baundri/              	边界, 分界线
+884   	bonus               	n.      	/'bәunәs/               	奖金; 红利; 额外津贴
+885   	boom                	n.      	/bu:m/                  	繁荣; 隆隆声; 吊杆
+886   	bounce              	v.      	/bauns/                 	弹起, 反跳; 弹跳; 弹回
+887   	boundary            	n.      	/'baundri/              	分界线, 界线, 范围
 888   	bow                 	v.      	/bәu/                   	鞠躬, 弯腰; 俯首,服从; 用弓拉琴,弯成弓形
 889   	bow                 	n.      	/bau/                   	弓,琴弓,弓形,弓形物; 鞠躬; 船头,船首
 890   	breach              	n.      	/bri:tʃ/                	破坏, 违反; 破裂, 不和; 缺口, 裂口
 891   	breach              	v.      	/bri:tʃ/                	攻破, 破坏, 违反
-892   	breakdown           	n.      	/'breikdaun/            	崩溃, 故障
-893   	breakthrough        	n.      	/'breikθru:/            	突破
-894   	breed               	v.      	/bri:d/                 	养育, 引起, 饲养, 繁殖
-895   	breed               	n.      	/bri:d/                 	种类, 品种
+892   	breakdown           	n.      	/'breikdaun/            	崩溃, 故障; 垮台, 破裂; 衰竭, 衰弱; 统计分析
+893   	breakthrough        	n.      	/'breikθru:/            	突破, 突破点, 突破性进展, 重要的新发现
+894   	breed               	v.      	/bri:d/                 	繁殖; 饲养; 养育, 教育; 产生, 引起
+895   	breed               	n.      	/bri:d/                 	品种; 种类, 类型
 896   	broadband           	n.      	/'brɔ:dbænd/            	宽带; 宽带网络
-897   	browser             	n.      	/'brauzә/               	吃嫩叶的动物, 浏览书本的人
+897   	browser             	n.      	/'brauzә/               	[计] 浏览器; 逛商店的人; 浏览书本的人; 吃嫩叶的动物
 898   	brutal              	adj.    	/'bru:tәl/              	残忍的, 野蛮的, 不讲理的
-899   	buck                	n.      	/bʌk/                   	元, 雄鹿, 纨绔子弟, 鞍马, 培克(赌博时的庄家标志), 碱水, 自夸, 谈话
-900   	buddy               	n.      	/'bʌdi/                 	好朋友, 伙伴
-901   	buffer              	n.      	/'bʌfә/                 	缓冲器, 缓冲区
-902   	bulk                	n.      	/bʌlk/                  	大小, 体积, 大块, 大多数
-903   	burden              	n.      	/'bә:dn/                	负担, 重载, 担子, 责任
-904   	bureaucracy         	n.      	/bjuә'rɒkrәsi/          	官僚, 官吏
-905   	burial              	n.      	/'beriәl/               	埋葬, 葬礼
+899   	buck                	n.      	/bʌk/                   	雄鹿; （美）钱, 元
+900   	buddy               	n.      	/'bʌdi/                 	伙伴, 好朋友; 小男孩; [美口]密友
+901   	buffer              	n.      	/'bʌfә/                 	起缓冲作用的人(或物);〈机〉缓冲器, 减震器
+902   	bulk                	n.      	/bʌlk/                  	体积, 容量; 大块; 大多数, 大部分
+903   	burden              	n.      	/'bә:dn/                	负担; 责任; 船的载货量
+904   	bureaucracy         	n.      	/bjuә'rɒkrәsi/          	政府机构; 官僚主义, 官僚作风
+905   	burial              	n.      	/'beriәl/               	埋葬; 葬礼; 弃绝
 906   	burst               	v.      	/bә:st/                 	爆裂, 突发, 充满
-907   	cabinet             	n.      	/'kæbinit/              	橱柜, 内阁
-908   	calculation         	n.      	/ˌkælkju'leiʃәn/        	计算, 考虑, 计算的结果
+907   	cabinet             	n.      	/'kæbinit/              	内阁; 橱柜; 展览艺术品的小陈列室
+908   	calculation         	n.      	/ˌkælkju'leiʃәn/        	计算, 考虑, 计算的结果; 推断, 估计
 909   	canvas              	n.      	/'kænvәs/               	帆布, 画布, 油画
-910   	capability          	n.      	/ˌkeipә'biliti/         	能力, 性能, 约束力
+910   	capability          	n.      	/ˌkeipә'biliti/         	能力, 性能, 约束力; 尚未发挥的天资或素质
 911   	capitalism          	n.      	/'kæpitәlizәm/          	资本主义
 912   	capitalist          	adj.    	/'kæpitәlist/           	资本主义的
-913   	cargo               	n.      	/'kɑ:gәu/               	货物
-914   	carriage            	n.      	/'kæridʒ/               	马车, 客车, 举止, 运输
-915   	carve               	v.      	/kɑ:v/                  	雕刻, 切开
-916   	casino              	n.      	/kә'si:nәu/             	卡西诺赌场, 卡西诺牌戏
-917   	casualty            	n.      	/'kæʒjuәlti/            	意外事故, 伤亡, 受害者
-918   	catalogue           	n.      	/'kætәlɒg/              	目录, 大学情况一览
-919   	cater               	v.      	/'keitә/                	提供饮食及服务, 投合, 迎合
-920   	cattle              	n.      	/kætl/                  	牛, 家畜
-921   	caution             	n.      	/'kɒ:ʃәn/               	小心, 慎重, 警示
+913   	cargo               	n.      	/'kɑ:gәu/               	货物, 船货
+914   	carriage            	n.      	/'kæridʒ/               	马车, 客车, 运输; 举止, 仪态
+915   	carve               	v.      	/kɑ:v/                  	雕刻; 切开; 开创
+916   	casino              	n.      	/kә'si:nәu/             	卡西诺赌场, 卡西诺牌戏; 赌场; 娱乐场
+917   	casualty            	n.      	/'kæʒjuәlti/            	意外事故; 伤亡人员; 急诊室
+918   	catalogue           	n.      	/'kætәlɒg/              	目录, 一览表; 系列
+919   	cater               	v.      	/'keitә/                	满足需要; 投合, 迎合; 提供饮食及服务
+920   	cattle              	n.      	/kætl/                  	(总称)牛, 牲口
+921   	caution             	n.      	/'kɒ:ʃәn/               	小心, 谨慎; 警告, 警示
 922   	cautious            	adj.    	/'kɒ:ʃәs/               	谨慎的, 小心的
-923   	cease               	v.      	/si:s/                  	停止, 终了
+923   	cease               	v.      	/si:s/                  	停止, 终止, 结束
 924   	cemetery            	n.      	/'semitәri/             	墓地, 公墓
-925   	chamber             	n.      	/'tʃeimbә/              	室, 房间, 枪膛
+925   	chamber             	n.      	/'tʃeimbә/              	（身体或器官内的）室, 膛; 房间; 会所
 926   	chaos               	n.      	/'keɪɒs/                	混沌, 混乱
 927   	characterize        	v.      	/'kærәktәraiz/          	是…的特征, 以…为特征; 描述(人或物)的特性, 描绘
 928   	charm               	n.      	/tʃɑ:m/                 	魅力, 吸引力; 魔力, 魔法, 咒语
@@ -1002,57 +1002,57 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 974   	compile             	v.      	/kәm'pail/              	编译, 编辑, 编纂, 收集
 975   	complement          	v.      	/'kɒmplimәnt/           	补足, 补充
 976   	complexity          	n.      	/kәm'pleksiti/          	复杂, 复杂性, 错综复杂的状态, 复杂的事物
-977   	compliance          	n.      	/kәm'plaiәns/           	遵从, 顺从, 屈从
-978   	complication        	n.      	/ˌkɒmpli'keiʃәn/        	复杂化, 复杂情况
-979   	comply              	v.      	/kәm'plai/              	顺从, 依从
+977   	compliance          	n.      	/kәm'plaiәns/           	服从, 听从, 顺从
+978   	complication        	n.      	/ˌkɒmpli'keiʃәn/        	(新出现的)困难, 难题;〈医〉并发症
+979   	comply              	v.      	/kәm'plai/              	答应; 遵守; 顺从, 遵从
 980   	composition         	n.      	/kɒmpә'ziʃәn/           	作文, 创作, 组成
 981   	compromise          	n.      	/'kɒmprәmaiz/           	妥协, 折中, 折中方案, 和解
-982   	compromise          	v.      	/'kɒmprәmaiz/           	妥协处理, 危害
+982   	compromise          	v.      	/'kɒmprәmaiz/           	vi. 折中解决  vt. 连累, 危害, 损害
 983   	compute             	v.      	/kәm'pju:t/             	计算, 估算
 984   	conceal             	v.      	/kәn'si:l/              	隐藏, 掩盖, 隐瞒
-985   	concede             	v.      	/kәn'si:d/              	承认, 退让, 让步
-986   	conceive            	v.      	/kәn'si:v/              	构思, 认为, 怀孕
-987   	conception          	n.      	/kɒn'sepʃәn/            	观念, 概念
-988   	concession          	n.      	/kәn'seʃәn/             	特许, 让步, 认可
-989   	condemn             	v.      	/kәn'dem/               	判刑, 责备, 谴责
-990   	confer              	v.      	/kәn'fә:/               	授予, 带来, 协商
+985   	concede             	v.      	/kәn'si:d/              	承认, 退让, 让步, 容许
+986   	conceive            	v.      	/kәn'si:v/              	构思; 持有; 以为; 怀孕
+987   	conception          	n.      	/kɒn'sepʃәn/            	思想, 观念, 概念; 构想, 设想; 怀孕
+988   	concession          	n.      	/kәn'seʃәn/             	承认, 允许; 妥协, 让步; 特许权
+989   	condemn             	v.      	/kәn'dem/               	判刑, 定罪; 谴责; 声讨
+990   	confer              	v.      	/kәn'fә:/               	vt.授予; 给予; vi.协商
 991   	confession          	n.      	/kәn'feʃәn/             	承认, 坦白, 招供
-992   	configuration       	n.      	/kәnˌfigju'reiʃәn/      	结构, 表面配置, 外形, 配置
-993   	confine             	v.      	/kәn'fain/              	限制, 使不外出, 禁闭, 邻接, 交界
-994   	confirmation        	n.      	/ˌkɒnfә'meiʃәn/         	证实, 证明, 批准, 确认
-995   	confront            	v.      	/kәn'frʌnt/             	使面对, 对抗, 遭遇, 使对质, 比较
-996   	confrontation       	n.      	/ˌkɔnfrʌn'teiʃәn/       	对抗; 对质; 面对
+992   	configuration       	n.      	/kәnˌfigju'reiʃәn/      	构造, 形状, 外貌, 轮廓, 配置
+993   	confine             	v.      	/kәn'fain/              	限制; 禁闭
+994   	confirmation        	n.      	/ˌkɒnfә'meiʃәn/         	证实,证据,确认
+995   	confront            	v.      	/kәn'frʌnt/             	遭遇; 比较; 面对
+996   	confrontation       	n.      	/ˌkɔnfrʌn'teiʃәn/       	对抗, 对抗的事物
 997   	congratulate        	v.      	/kәn'grætʃәleit/        	祝贺, 庆贺
-998   	congregation        	n.      	/ˌkɒŋgri'geiʃәn/        	集合, 聚集
+998   	congregation        	n.      	/ˌkɒŋgri'geiʃәn/        	人群; (教堂里的)会众
 999   	congressional       	adj.    	/kәn'greʃәnl/           	会议的, 议会的, 国会的
 1000  	conquer             	v.      	/'kɒŋkә/                	克服, 征服, 战胜, 得胜
 1001  	conscience          	n.      	/'kɒnʃәns/              	良心
-1002  	consciousness       	n.      	/'kɒnʃәsnis/            	意识, 知觉, 自觉
-1003  	consecutive         	adj.    	/kәn'sekjutiv/          	连续的, 联贯的
-1004  	consensus           	n.      	/kәn'sensәs/            	合意, 一致, 同感
-1005  	consent             	n.      	/kәn'sent/              	同意, 许可
-1006  	consent             	v.      	/kәn'sent/              	同意, 赞同
-1007  	conserve            	v.      	/kәn'sә:v/              	保存, 使(能量等)守恒
-1008  	consistency         	n.      	/kәn'sistәnsi/          	坚硬性, 黏稠度, 一致性
-1009  	consolidate         	v.      	/kәn'sɒlideit/          	巩固, 使联合, 统一, 巩固
-1010  	constituency        	n.      	/kәn'stitjuәnsi/        	选民, 顾客, 读者
-1011  	constitute          	v.      	/kәn'stitjut/           	构成, 组成, 任命
+1002  	consciousness       	n.      	/'kɒnʃәsnis/            	知觉; 意识, 观念, 觉悟; 察觉, 感觉
+1003  	consecutive         	adj.    	/kən'sekjətɪv/          	连续的, 联贯的
+1004  	consensus           	n.      	/kәn'sensәs/            	(意见等)一致, 一致同意
+1005  	consent             	n.      	/kәn'sent/              	准许, 同意, 赞成
+1006  	consent             	v.      	/kәn'sent/              	同意; 赞成
+1007  	conserve            	v.      	/kәn'sә:v/              	保存; 将…做成蜜饯; 使守恒
+1008  	consistency         	n.      	/kәn'sistәnsi/          	果酱; 蜜饯
+1009  	consolidate         	v.      	/kәn'sɒlideit/          	 (使)巩固; (使)加强; (使)合并
+1010  	constituency        	n.      	/kәn'stitjuәnsi/        	选民, 支持者; 顾客, 读者
+1011  	constitute          	v.      	/kәn'stitjut/           	构成, 组成; 建立, 制定; 选定, 任命
 1012  	constitution        	n.      	/ˌkɒnsti'tju:ʃәn/       	构成, 宪法, 体格
-1013  	constitutional      	adj.    	/ˌkɒnsti'tju:ʃәnl/      	宪法的, 立宪的, 体质的
-1014  	constraint          	n.      	/kәn'streint/           	强制, 约束
-1015  	consultation        	n.      	/ˌkɒnsәl'teiʃәn/        	请教, 咨询, 磋商会
-1016  	contemplate         	v.      	/'kɒntempleit/          	注视, 沉思, 盘算, 冥思苦想
-1017  	contempt            	n.      	/kәn'tempt/             	轻视, 轻蔑
+1013  	constitutional      	adj.    	/ˌkɒnsti'tju:ʃәnl/      	宪法的, 立宪的; 体质上的,生来的
+1014  	constraint          	n.      	/kәn'streint/           	强制; 限制, 约束
+1015  	consultation        	n.      	/ˌkɒnsәl'teiʃәn/        	磋商(会议),咨询,专家会诊
+1016  	contemplate         	v.      	/'kɒntempleit/          	注视, 凝视; 深思, 细想, 仔细考虑
+1017  	contempt            	n.      	/kәn'tempt/             	轻视, 蔑视; 耻辱
 1018  	contend             	v.      	/kәn'tend/              	奋斗, 斗争, 竞争, 为...斗争
-1019  	contender           	n.      	/kәn'tendә(r)/          	参赛者, 争论者, 斗争者, 竞争者
-1020  	content2            	adj.    	/kәn'tent/              	满足的, 满意的
-1021  	contention          	n.      	/kәn'teinʃәn/           	争论, 争辩, 所持的论点
-1022  	continually         	adv.    	/kәn'tinjuәli/          	不断地, 频繁地
-1023  	contractor          	n.      	/'kɒntræktә/            	立契约的人, 承包商
-1024  	contradiction       	n.      	/ˌkɒntrә'dikʃәn/        	反驳, 矛盾
-1025  	contrary            	adj.    	/'kɒntrәri/             	相反的, 矛盾的, 对立的
-1026  	contrary            	n.      	/'kɒntrәri/             	相反, 对立面
-1027  	contributor         	n.      	/kәn'tribjutә/          	贡献者, 捐助者, 赠送者, 投稿者
+1019  	contender           	n.      	/kәn'tendә(r)/          	(冠军)争夺者;竞争者
+1020  	content             	adj.    	/kәn'tent/              	满足的, 满意的
+1021  	contention          	n.      	/kәn'teinʃәn/           	竞争, 争夺; 争论, 争执; 论点, 主张
+1022  	continually         	adv.    	/kәn'tinjuәli/          	不停地; 持续地; 屡屡地,一再地
+1023  	contractor          	n.      	/'kɒntræktә/            	(建筑、监造中的)承包人; 承包商; 承包公司
+1024  	contradiction       	n.      	/ˌkɒntrә'dikʃәn/        	矛盾; 否认, 反驳
+1025  	contrary            	adj.    	/'kɒntrәri/             	相反的, 相违的
+1026  	contrary            	n.      	/'kɒntrәri/             	相反, 反面, 对立面
+1027  	contributor         	n.      	/kәn'tribjutә/          	贡献者, 捐助者, 赠送者, 投稿者, 促成因素
 1028  	conversion          	n.      	/kәn'vә:ʃәn/            	转变, 转换, 改变宗教信仰, 换位法
 1029  	convict             	v.      	/kәn'vikt/              	宣告有罪, 使知罪
 1030  	conviction          	n.      	/kәn'vikʃәn/            	定罪, 信服, 坚信

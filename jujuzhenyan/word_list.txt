@@ -5,10 +5,10 @@ shame               /ʃeɪm/                  n.      羞耻,羞愧; 憾事,带�
                                             vt.     使丢脸,使羞愧
 fair                /fer/                   adj.    公平的; 美丽的,白皙的; 晴朗的
                                             n.      展览会; 商品交易会; 市集
-criticize           /'krɪtɪsaɪz/            vt.&vi. 评论, 批评
+criticize           /'krɪtɪsaɪz/            vt.&vi. 评论,批评
 mechanic            /mə'kænɪk/              n.      技工,机修工; 方法,手段; <旧>劳工,工匠
 mechanical          /mə'kænɪkl/             adj.    机械的,力学的; 机械似的; 呆板的
-mechanism           /'mekənɪzəm/            n.      机械装置; 构造, 机制; 办法, 技巧, 途径
+mechanism           /'mekənɪzəm/            n.      机械装置; 构造,机制; 办法,技巧,途径
 whelm               /welm/                  v.      <诗>①使覆没,淹没; 压倒,压垮
 overwhelming        /ˌəʊvə'welmɪŋ/          adj.    势不可挡的,压倒一切的; 巨大的
 phase               /feɪz/                  n.      ①阶段,时期 ②(月亮、行星的)位相
@@ -35,13 +35,13 @@ renaissance
 
 ===> P91 <===
 remind
-obscure         /əb'skjʊr/      adj.    无名的; 鲜为人知的; 默默无闻的; 费解的, 晦涩的; 模糊的, 朦胧的; 不清楚的
-                                v.      遮掩; 遮蔽; 使不分明; 隐藏, 掩盖; 使难理解, 使晦涩
+obscure         /əb'skjʊr/      adj.    无名的; 鲜为人知的; 默默无闻的; 费解的,晦涩的; 模糊的,朦胧的; 不清楚的
+                                v.      遮掩; 遮蔽; 使不分明; 隐藏,掩盖; 使难理解,使晦涩
 treat
 intended to
 commitment
 reporter
-tend to: vt. 倾向于(有助于, 易于, 引起, 造成, 势必), 往往…
+tend to: vt. 倾向于(有助于,易于,引起,造成,势必),往往…
 broadly
 elite
 conventional
@@ -64,7 +64,7 @@ program: 项目
 wage
 fund: 资助、投资
 low-cost
-housing
+housing         /'haʊzɪŋ/               n.      房屋；外壳；住房供给；遮盖物；机器等的防护外壳或外罩
 humility
 argument        /'ɑːrɡjumənt/           n.      争吵; 论据; 内容提要; 论证
 reason
@@ -72,7 +72,7 @@ opposite side
 
 ===> P94 <===
 cross-check     /ˌkrɒs 'tʃek/           vt.     再确认; 再次复核; 交叉核对
-decline         /dɪ'klaɪn/              n.      下降, 减少, 衰退
+decline         /dɪ'klaɪn/              n.      下降,减少,衰退
                                         vt.&vi. 辞谢; 谢绝(邀请等)
                                         vi.     (太阳)落下
 former          /'fɔːrmər/              adj.    从前的,前者的; 前任的
@@ -107,8 +107,8 @@ objective       /əb'dʒektɪv/            n.      目标; 目的
 tight           /taɪt/                  adj.    牢的; 紧的; 紧身的,紧贴的; (安排)紧凑的,紧密的; 不漏的,不透的; 银根紧的,难借得到的
 purse           /pɜːrs/                 n.      钱包,小钱袋; 金钱,财源
                                         vt.     皱起,缩拢
-realistic       /ˌriːə'lɪstɪk/          adj.    现实的, 实际可行的; 现实主义的
-alternative     /ɔːl'tɜːnətɪv/          adj.    可供选择的, 可供替代的（较常用以指两项而非多项之间的选择）; 不寻常的, 非传统性的; 非正统的
+realistic       /ˌriːə'lɪstɪk/          adj.    现实的,实际可行的; 现实主义的
+alternative     /ɔːl'tɜːnətɪv/          adj.    可供选择的,可供替代的（较常用以指两项而非多项之间的选择）; 不寻常的,非传统性的; 非正统的
                                         n.      （尤指不同于平常事物的）可供选择的事物; 可供选择的解决办法; 替代物
 confuse         /kən'fjuːz/             vt.     使混乱; 使困惑
 confused        /kən'fjuːzd/            adj.    困惑的; 混乱的; 糊涂的
@@ -116,14 +116,14 @@ confused        /kən'fjuːzd/            adj.    困惑的; 混乱的; 糊涂�
 easily confused                                 易混淆的                                
 mixture         /'mɪkstʃər/             n.      混合; 混合物; 混合剂
 skepticism      /'skeptɪsɪzəm/          n.      怀疑态度; 怀疑论
-optimism        /'ɑːptɪmɪzəm/           n.      乐观, 乐观主义
-optimistic      /ˌɒptɪ'mɪstɪk/          adj.    乐观的, 乐观主义的      
+optimism        /'ɑːptɪmɪzəm/           n.      乐观,乐观主义
+optimistic      /ˌɒptɪ'mɪstɪk/          adj.    乐观的,乐观主义的      
 pessimistic     /ˌpesɪ'mɪstɪk/          adj.    悲观的; 悲观主义的
 
 ===> P93,P94,P101 <===
 unless          /ən'les/                conj.   除非,如果不
                                         prep.   除…之外
-attractive      /ə'træktɪv/             adj.    吸引的, 有吸引力的, 诱人的, 引起注意的
+attractive      /ə'træktɪv/             adj.    吸引的,有吸引力的,诱人的,引起注意的
 flaw            /flɔː/                  n.      瑕疵,缺点; 一阵狂风; 短暂的风暴; 裂缝,裂纹
                                         v.      使生裂缝,使有裂纹; 使无效; 使有缺陷
                                         vi.     生裂缝; 变得有缺陷
@@ -132,17 +132,17 @@ flawed          /flɔːd/                 adj.    有缺陷的; 有裂纹的; �
 ===> P100 <===
 acknowledge     /ək'nɑːlɪdʒ/            vt.     承认,供认; 告知已收到; 鸣谢,感谢
 conservative    /kən'sɜːvətɪv/          n.      保守的人
-                                        adj.    保守的, 守旧的; (式样等)不时新的, 传统的
-physician       /fɪ'zɪʃn/               n.      医生, 内科医生
+                                        adj.    保守的,守旧的; (式样等)不时新的,传统的
+physician       /fɪ'zɪʃn/               n.      医生,内科医生
 dramatic        /drə'mætɪk/             adj.    戏剧的,剧本的; 戏剧性的,激动人心的; 引人注目的,给人深刻印象的
 measure         /'meʒər/                n.      措施; 程度; 测量; 尺寸
                                         v.      测量; 估量; 权衡
-inefficient     /ˌɪnɪ'fɪʃnt/            adj.    无效率的, 效率低的, 无能的, 不称职的
+inefficient     /ˌɪnɪ'fɪʃnt/            adj.    无效率的,效率低的,无能的,不称职的
 ineffective     /ˌɪnɪ'fektɪv/           adj.    无效果的,未能产生预期效果的,不起作用的; 无能力的
                                         adv.    无效地,不起作用地; 无能力地
                                         n.      无效果,不起作用; 无能力
 suddenly        /'sʌdənli/              adv.    忽然; 突然地
-distrust        /dɪs'trʌst/             n.      不信任, 怀疑
+distrust        /dɪs'trʌst/             n.      不信任,怀疑
                                         vt.     不信任(某人或某物)
 ===> P103 <===
 fluctuate       /'flʌktʃueɪt/           vi.     波动,涨落,起伏
@@ -154,6 +154,11 @@ courtroom       /'kɔːrtruːm/            n.      法庭,审判室
 lawcourt        /'lɔ:kɔ:t/              n.      法庭                                
 well            /wel/                   n.      井,水井; 泉; 源泉
                                         vi.     (液体)涌出; 流出; 涌流
+feel            /fiːl/                  vt.     触,摸
+                                        vt.&vi. & link v. 
+                                                由触摸而得知[感觉到]
+                                                觉得,认为
+                                        n.      感觉,手感; 触,摸; 直觉
 certain         /'sɜːrtn/               adj.     肯定的,无疑的; 有把握的; 确定的
                                                 （不提及细节时用）某事,某人,某种
                                                 （与人名连用,表示说话者不识其人）某某,某位,一位叫…的
@@ -172,7 +177,7 @@ vaccines        /'væksiːn/              n.      疫苗; 痘苗
 sample          /'sæmpl/                vt.     取样; 抽样检查; 尝试
                                         adj.    作为例子的; 试样的,样品的
                                         n.      样品; 样本; 例子
-terrain         /tə'reɪn/               n.      地形, 地面, 地域, 地带
+terrain         /tə'reɪn/               n.      地形,地面,地域,地带
 determine       /dɪ'tɜːrmɪn/            vt.&vi. (使)下决心,(使)做出决定
                                         vt.     确定,测定; 限定; 制定; 支配
 excavation      /ˌekskə'veɪʃn/          n.      挖掘; 开凿; 开凿的洞穴(或山路等); (发掘出来的)古迹; 出土的文物
@@ -180,15 +185,15 @@ neither
 borne
 suggest         /sə'dʒest/              vt.     提议,建议; 启发; 使人想起
 lineage         /'lɪniɪdʒ/              n.      血统; 家系,世系
-lineage-specific                                具有种系特异性的, 谱系特定的
+lineage-specific                                具有种系特异性的,谱系特定的
 govern          /'ɡʌvərn/               vt.&vi. 统治
                                         vt.     控制; 支配; 约束
-universal       /ˌjuːnɪ'vɜːrsl/         adj.    全体的; 广泛的, 普遍的; 在世界各地的, 世界性的
+universal       /ˌjuːnɪ'vɜːrsl/         adj.    全体的; 广泛的,普遍的; 在世界各地的,世界性的
 arise           /ə'raɪz/                v.      发生; 产生; 出现; 起身,起来; 起床
 evolution       /ˌevə'luːʃn/            n.      演变; 进化; 发展
 evolutionary    /ˌevə'luːʃəneri/        adj.    进化的
 cognition       /kɒɡ'nɪʃn/              n.      〈哲〉认识; 认识力
-cognitive       /'kɒɡnətɪv/             adj.    认知的, 认识能力的
+cognitive       /'kɒɡnətɪv/             adj.    认知的,认识能力的
 terms           /tɜːrmz/                n.      条款; 地位,关系; 措辞; 术语; 价钱（term的复数形式）
                                         v.      把…称为（term的三单形式）
 board           /bɔːrd/                 n.      （木）板; 棋盘; 董事会; （用于机构名称中）委员会; 伙食
@@ -196,8 +201,8 @@ board           /bɔːrd/                 n.      （木）板; 棋盘; 董事�
 
 ===> P105 <===
 presumptive     /prɪ'zʌmptɪv/           adj.    假定的
-incompetent     /ɪn'kɑːmpɪtənt/         adj.    无能力的, 不称职的, 不胜任的
-academy         /ә'kædәmi/    	        n.      学院, 院校, 学会, 研究院
+incompetent     /ɪn'kɑːmpɪtənt/         adj.    无能力的,不称职的,不胜任的
+academy         /ә'kædәmi/    	        n.      学院,院校,学会,研究院
 academic        /ˌækə'demɪk/            adj.    学院的; 学术的; 理论的
                                         n.      大学生,大学教师; 学者
 lane            /leɪn/                  n.      小巷; 航线; 车道; [篮球]罚球区
@@ -220,12 +225,12 @@ sensitive       /'sensətɪv/             adj.    易受伤害的,易损坏的; 
 sensitivity     /ˌsensə'tɪvəti/         n.      敏感; 敏感度
 sensible        /'sensəbl/              adj.    明智的; 意识到的; 通晓事理的; 明显的
                                         n.      可感觉到的东西; 敏感的人
-sensibility     /ˌsensə'bɪləti/         n.      识别力, 敏感性, 灵敏性; (易生气或易受刺激的)感情
+sensibility     /ˌsensə'bɪləti/         n.      识别力,敏感性,灵敏性; (易生气或易受刺激的)感情
 receptor        /rɪ'septər/             n.      受体; 接受器; 感觉器官
 evade           /ɪ'veɪd/                v.      逃避; 规避; 逃脱
 overfish        /ˌovɚˈfɪʃ/              vt.     对…进行过度捕捞
 motivate        /'moʊtɪveɪt/            vt.     刺激; 使有动机; 激发…的积极性
-zeal            /ziːl/                  n.      热心, 热忱, 热情
+zeal            /ziːl/                  n.      热心,热忱,热情
 fundamental     /ˌfʌndə'mentl/          adj.    基本的; 重要的,必要的
                                         n.      基本原则,基本法则
 fairness        /'fernəs/               n.      公平; 清晰; 美好; 顺利性
@@ -235,10 +240,77 @@ accumulation    /əˌkjuːmjə'leɪʃn/       n.      积累; 积攒; 积聚; �
                                                 <会计>(利润、息金带来的)资本增益; 本利滚计; 累计额
                                                 <主英>高低两等学位的同时取得
 
-===> P108 <===
+===> P108,P109 <===
 doubt           /daʊt/                  n.      怀疑; 疑问; 疑惑
                                         v.      怀疑; 不信; [古]恐怕; 拿不准
-doubtful        /'daʊtfl/               adj.    难以预测的, 未定的; 怀疑的, 可疑的
-simplification  /ˌsɪmplɪfɪ'keɪʃn/       n.     简单化; 单纯化
+doubtful        /'daʊtfl/               adj.    难以预测的,未定的; 怀疑的,可疑的
+simplification  /ˌsɪmplɪfɪ'keɪʃn/       n.      简单化; 单纯化
+lovelife                                n.      热爱生命
+program         /'proʊɡræm/             n.      程序; 计划; 大纲
+                                        v.      编程序,设计电脑程式; 安排节目; 制定计划
+lasting         /'læstɪŋ/               adj.    持久的; 永恒的
+                                        n.      厚实斜纹织物
+                                        v.      持续; 维持（last的ing形式）
+chance          /tʃæns/                 n.      可能性; 机会,际遇; 运气,侥幸
+                                        vt.     偶然发生; 冒……的险
+                                        vi.     碰巧; 偶然被发现
+conscious       /'kɑːnʃəs/              adj.    神志清醒的; 意识到的; 注意到的; 自觉的; 蓄意的
+consciousness   /'kɑːnʃəsnəs/           n.      知觉; 意识,观念,觉悟; 察觉,感觉
+effective       /ɪ'fektɪv/              adj.    有效的; 生效的; 事实上的,实际的; 给人印象深刻的
+for my part                                     就我而言
+have no idea                                    完全不知道
+conductor       /kən'dʌktər/            n.      (乐队)指挥; 售票员,列车长; 〈电〉导体
 
+===> P110,P111 <===
+contention      /kən'tenʃn/             n.      竞争,争夺; 争论,争执; 论点,主张
+social development                              社会性发展
+keep up
+profound        /prə'faʊnd/             adj.    深度的; 深切的; 深远的; 知识渊博的,见解深刻的,深奥的
+rest on                                         依靠; 取决于; 基于
+formulate       /'fɔːrmjuleɪt/          vt.     构想出,规划; 确切地阐述
+revolutionary   /ˌrevə'luːʃəneri/       adj.    革命的,革命性的,创新的
+                                        n.      革命者,革新者
+disguise        /dɪs'ɡaɪz/              vt.     假装; 掩饰; 隐瞒
+                                        n.      伪装; 假装; 用作伪装的东西
+shadow          /'ʃædoʊ/                n.      影子; 阴影; 庇护; 幽灵; 隐蔽处
+                                        vt.     遮蔽; 尾随; 预示; 使朦胧
+                                        vi.     渐变; 变阴暗
+                                        adj.    影子内阁的
+unconscious     /ʌn'kɑːnʃəs/            adj.    失去知觉的; 不知道的,未察觉的; 无意识地(做出或说出的)
+                                        n.      <心>潜意识
+subconscious    /ˌsʌb'kɑːnʃəs/          adj.    下意识的; 潜意识的
+desire          /dɪ'zaɪər/              n.      欲望; 要求,心愿; 性欲
+                                        vt.     要求; 想要; 希望得到…
+                                        vi.     渴望
 
+===> P110 <===
+pay             /peɪ/                   n.      工资,薪水; 付款
+                                        vi.     付款; 偿还
+substantial     /səb'stænʃl/            adj.    坚固的,结实的; 大量的,可观的; 重大的,重要的; 实质的,基本的,大体上的
+tie to                                          与……挂钩; 与……相关联
+performance     /pər'fɔːrməns/          n.      表演,演出; 工作情况,表现; （投资的）业绩; 执行,履行; （机器的）性能; （语言学）语言表现,言语行为
+issue           /'ɪʃuː/                 n.      流出；发行物；问题；期号
+                                        v.      vt. 发行，发布；放出，排出；发给  vi. 发行；流出；造成…结果；传下
+anticipate      /æn'tɪsɪpeɪt/           vt.     先于…行动; 预感, 期望
+steep           /stiːp/                 adj     陡峭的；夸大的；不合理的；急剧升降的
+                                        v.      vi. 泡；沉浸  vt. 浸；泡；使…充满
+lobby           /'lɑːbi/                n.      前厅, 厅堂; 议会休息室; 游说议员的团体
+                                        vt.&vi. 向…进行游说[疏通]                                        
+concrete        /'kɑːnkriːt/            adj.    混凝土制的; 确实的，具体的（而非想象或猜测的）; 有形的；实在的
+                                        v.      用混凝土覆盖
+                                        n.      混凝土
+meadow          /'medoʊ/                n.      草地；牧场
+visible         /'vɪzəbl/               adj.    明显的；看得见的；可得到的；现有的
+                                        n.      可见物；进出口贸易中的有形项目
+positive        /'pɑːzətɪv/             adj.    确实的，明确的; 积极的；肯定的; 表现得有信心和有希望的，确信的; 〈数〉〈电〉正的，阳性的; 完全的；纯粹的
+                                        n.      〈语〉原级形容词; 确实；正量，正数; 正片
+peer            /pɪr/                   v.      vi. 凝视，盯着看；窥视  vt. 封为贵族；与…同等
+                                        n.      贵族；同等的人
+exert           /ɪɡ'zɜːrt/              vt.     运用，发挥；施以影响
+enormous        /ɪ'nɔːrməs/             adj.    巨大的, 极大的, 庞大的
+addict          /'ædɪkt/                n.      （尤指对有害之物）有瘾的人，入迷的人; 吸毒成瘾的人
+                                        v.      使沉溺；使上瘾；使自己沾染（某些恶习）
+addicted        /ə'dɪktɪd/              adj.    沉溺于某种（尤其是不良的）嗜好的；入了迷的，上了瘾的
+                                        v.      使…上瘾（addict的过去分词）
+addicted to                                     沉迷于；上瘾
+alcohol         /'ælkəhɔːl/             n.      酒; 酒精; 含酒精的饮料
