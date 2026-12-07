@@ -1053,57 +1053,57 @@ No.   	Word                	POS     	IPA                     	Common Chinese Def
 1025  	contrary            	adj.    	/'kɒntrәri/             	相反的, 相违的
 1026  	contrary            	n.      	/'kɒntrәri/             	相反, 反面, 对立面
 1027  	contributor         	n.      	/kәn'tribjutә/          	贡献者, 捐助者, 赠送者, 投稿者, 促成因素
-1028  	conversion          	n.      	/kәn'vә:ʃәn/            	转变, 转换, 改变宗教信仰, 换位法
-1029  	convict             	v.      	/kәn'vikt/              	宣告有罪, 使知罪
-1030  	conviction          	n.      	/kәn'vikʃәn/            	定罪, 信服, 坚信
-1031  	cooperate           	v.      	/kәu'ɒpәreit/           	合作, 协力, 配合
-1032  	cooperative         	adj.    	/kәu'ɔpәrәtiv/          	合作的; 合作社的
-1033  	coordinate          	v.      	/kәu'ɒ:dineit/          	(使)协调
-1034  	coordination        	n.      	/kәuˌɒ:di'neiʃәn/       	同等, 协调
+1028  	conversion          	n.      	/kәn'vә:ʃәn/            	变换, 转化; (宗教、信仰等)彻底改变; 皈依
+1029  	convict             	v.      	/kәn'vikt/              	宣判有罪  n. 囚犯
+1030  	conviction          	n.      	/kәn'vikʃәn/            	确信, 坚定的信仰; 定罪, 判罪
+1031  	cooperate           	v.      	/kәu'ɒpәreit/           	合作; 配合, 协助
+1032  	cooperative         	adj.    	/kәu'ɔpәrәtiv/          	合作的, 协作的; 合作进行的
+1033  	coordinate          	v.      	/kәu'ɒ:dineit/          	使协调; 使调和
+1034  	coordination        	n.      	/kәuˌɒ:di'neiʃәn/       	协调, 和谐
 1035  	coordinator         	n.      	/kәu'ɒ:dineitә/         	协调者, 同等的人或物
 1036  	cop                 	n.      	/kɒp/                   	警官
-1037  	copper              	n.      	/'kɒpә/                 	铜, 警察
+1037  	copper              	n.      	/'kɒpә/                 	铜; 铜币; [俚]警察
 1038  	copyright           	n.      	/'kɒpirait/             	版权, 著作权
-1039  	correction          	n.      	/kә'rekʃәn/             	订正, 改正, 改正的地方
-1040  	correlate           	v.      	/'kɒrәleit/             	使有相互关系, 相关
+1039  	correction          	n.      	/kә'rekʃәn/             	改〔纠〕正; 修改; 纠正; 有待改正
+1040  	correlate           	v.      	/'kɒrәleit/             	使有相互关系, 相关, 有相关性
 1041  	correlation         	n.      	/ˌkɒrә'leiʃәn/          	相互关系, 相关, 关联
-1042  	correspond          	v.      	/ˌkɒri'spɒnd/           	符合, 通信, 相当
-1043  	correspondence      	n.      	/ˌkɒri'spɒndәns/        	相符, 通信, 信件
-1044  	correspondent       	n.      	/ˌkɒri'spɒndәnt/        	通讯记者, 通信者
-1045  	corresponding       	adj.    	/ˌkɒri'spɒndiŋ/         	相当的, 一致的, 通信的
-1046  	corrupt             	adj.    	/kә'rʌpt/               	腐败的, 贪污的, 讹误充斥的
-1047  	corruption          	n.      	/kә'rʌpʃәn/             	腐败, 堕落, 贪污
+1042  	correspond          	v.      	/ˌkɒri'spɒnd/           	相符合, 相一致; 相当, 相类似; 通信
+1043  	correspondence      	n.      	/ˌkɒri'spɒndәns/        	信件, 函件; 通信, 通信联系; 一致, 相似
+1044  	correspondent       	n.      	/ˌkɒri'spɒndәnt/        	通讯员, 记者; 通信者
+1045  	corresponding       	adj.    	/ˌkɒri'spɒndiŋ/         	相当的, 对应的; 符合的, 一致的
+1046  	corrupt             	adj.    	/kә'rʌpt/               	腐败的, 贪污的; 堕落的
+1047  	corruption          	n.      	/kә'rʌpʃәn/             	腐烂, 腐化; 腐败, 堕落; 贿赂
 1048  	costly              	adj.    	/'kɒstli/               	昂贵的, 奢华的, 费用大的
 1049  	councillor          	n.      	/'kaunsilә/             	地方议会成员, 议会委员, 顾问, 评议员, 参赞
-1050  	counselling         	n.      	/ˈkaʊnsəlɪŋ/            	咨询; 辅导（尤指心理、教育等方面）
-1051  	counsellor          	n.      	/'kaunsәlә/             	顾问, 辅导员, 律师
-1052  	counter             	v.      	/'kauntә/               	反驳; 反对; 抵制
-1053  	counterpart         	n.      	/'kauntәpɑ:t/           	副本, 复本, 配对物, 相应物
+1050  	counselling         	n.      	/ˈkaʊnsəlɪŋ/            	咨询; 辅导（尤指心理、教育等方面）; (尤指行家的)意见
+1051  	counsellor          	n.      	/'kaunsәlә/             	(为社会、心理等问题提供咨询的)顾问, 辅导员
+1052  	counter             	v.      	/'kauntә/               	反对, 驳回; 抵消, 取消; 报复, 反击
+1053  	counterpart         	n.      	/'kauntәpɑ:t/           	与对方地位相当的人, 与另一方作用相当的物
 1054  	countless           	adj.    	/'kauntlis/             	数不尽的, 无数的
-1055  	coup                	n.      	/'ku:/                  	砰然的一击, 妙计, 出乎意料的行动, 政变
-1056  	courtesy            	n.      	/'kә:tisi/              	礼貌, 谦恭, 好意
-1057  	craft               	v.      	/kræft/                 	精心制作
-1058  	crawl               	v.      	/krɒ:l/                 	爬行
-1059  	creator             	n.      	/kri:'eitә(r)/          	上帝, 创造者, 创作者
-1060  	credibility         	n.      	/ˌkredi'biliti/         	可信用, 确实性, 可靠
-1061  	credible            	adj.    	/'kredәbl/              	可信的, 可靠的
-1062  	creep               	v.      	/kri:p/                 	爬, 蔓延, 潜行
-1063  	critique            	n.      	/kri'ti:k/              	评论文章, 评论
-1064  	crown               	n.      	/kraun/                 	王冠, 王权, 顶点
-1065  	crude               	adj.    	/kru:d/                 	天然的, 未成熟的, 粗糙的, 粗鲁的
-1066  	crush               	v.      	/krʌʃ/                  	压破, 征服, 塞, 弄皱, 榨出, 被压碎, 起皱, 挤
-1067  	crystal             	n.      	/'kristl/               	水晶, 水晶装饰品, 结晶
-1068  	cult                	n.      	/kʌlt/                  	膜拜, 礼拜式, 祭仪, 一群信徒
+1055  	coup                	n.      	/'ku:/                  	政变; 妙计; 出乎意料的行动; 砰然的一击
+1056  	courtesy            	n.      	/'kә:tisi/              	礼貌; 好意; 恩惠
+1057  	craft               	v.      	/kræft/                 	精巧地制作
+1058  	crawl               	v.      	/krɒ:l/                 	爬行; 匍匐行进
+1059  	creator             	n.      	/kri:'eitә(r)/          	创造者, 创作者
+1060  	credibility         	n.      	/ˌkredi'biliti/         	可靠性, 可信性
+1061  	credible            	adj.    	/'kredәbl/              	可靠的, 可信的
+1062  	creep               	v.      	/kri:p/                 	爬行; 慢慢地移动; 起鸡皮疙瘩; 蔓延
+1063  	critique            	n.      	/kri'ti:k/              	批评; 评论文章
+1064  	crown               	n.      	/kraun/                 	王冠; 王权; 花冠; 顶点
+1065  	crude               	adj.    	/kru:d/                 	粗糙的; 粗鲁的; 天然的, 未加工的; 粗略的
+1066  	crush               	v.      	/krʌʃ/                  	压碎, 压坏; 挤进, 挤入; 镇压, 消灭, 击溃
+1067  	crystal             	n.      	/'kristl/               	水晶; 结晶, 晶体; 水晶饰品
+1068  	cult                	n.      	/kʌlt/                  	狂热; 异教团体; 宗教信仰; 膜拜仪式; 时髦的人（或事物）; 信徒
 1069  	cult                	adj.    	/kʌlt/                  	受特定群体狂热追捧的; 狂热崇拜的
-1070  	cultivate           	v.      	/'kʌltiveit/            	培养, 耕作
-1071  	curiosity           	n.      	/ˌkjuәri'ɒsiti/         	好奇心, 新奇的事物, 珍品
-1072  	custody             	n.      	/'kʌstәdi/              	监护, 拘留, 监禁
-1073  	cutting             	n.      	/'kʌtiŋ/                	切断, 切下, 路堑
-1074  	cynical             	adj.    	/'sinikәl/              	愤世嫉俗的, 讽刺的, 冷嘲的
-1075  	dam                 	n.      	/dæm/                   	水坝, 障碍
-1076  	damaging            	adj.    	/'dæmidʒiŋ/             	破坏性的, 损害的
-1077  	dawn                	n.      	/dɒ:n/                  	破晓, 黎明
-1078  	debris              	n.      	/'deibri:/              	碎片, 残骸
+1070  	cultivate           	v.      	/'kʌltiveit/            	耕作, 种植; 陶冶思想[感情]; 培养(友谊)
+1071  	curiosity           	n.      	/ˌkjuәri'ɒsiti/         	好奇心, 爱打听的癖性; 奇人, 奇物, 珍品
+1072  	custody             	n.      	/'kʌstәdi/              	保管; 拘留; 监护; [法]抚养权
+1073  	cutting             	n.      	/'kʌtiŋ/                	切断; 剪辑; 开凿
+1074  	cynical             	adj.    	/'sinikәl/              	愤世嫉俗的; 冷嘲的
+1075  	dam                 	n.      	/dæm/                   	坝, 堤
+1076  	damaging            	adj.    	/'dæmidʒiŋ/             	有破坏性的, 损害的; 诽谤的
+1077  	dawn                	n.      	/dɒ:n/                  	拂晓, 破晓, 黎明; 开端; 曙光; 萌芽
+1078  	debris              	n.      	/'debriː/                 	散落的碎片, 残骸
 1079  	debut               	n.      	/'deibju:/              	初次登台, 开张
 1080  	decision-making     	n.      	/dɪˈsɪʒən ˌmeɪkɪŋ/      	决策
 1081  	decisive            	adj.    	/di'saisiv/             	决定性的, 坚定的, 果断的
